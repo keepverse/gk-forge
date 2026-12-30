@@ -7,6 +7,7 @@ from ._stub import StubAdapter
 from .actions import ActionsAdapter
 from .creatures import CreaturesAdapter
 from .dungeon import DungeonAdapter
+from .fantasy import FantasyAdapter
 from .items import ItemsAdapter
 
 ADAPTERS: "dict[str, type]" = {
@@ -15,6 +16,7 @@ ADAPTERS: "dict[str, type]" = {
     "creatures": CreaturesAdapter,
     "actions": ActionsAdapter,
     "dungeon": DungeonAdapter,
+    "fantasy": FantasyAdapter,
 }
 
 
