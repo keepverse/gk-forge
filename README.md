@@ -19,7 +19,7 @@ code → `gk-forge` (its output → a data repo). Code that emits `src/**` →
 
 ## The rule that matters most
 
-**Generated seed data is never hand-edited.** A file carrying
+**Generated seed data is never hand-edited — in API mode.** A file carrying
 `_meta.model` / `promptVersion` / `batch` is a tool's output. Fix the tool,
 regenerate, commit the diff. Editing the file forks the corpus from its
 generator: the next run reverts you, the ledger stops describing the file, and
@@ -27,6 +27,12 @@ the bug is invisible to every other consumer.
 
 Author by hand only where the shape says content is authored: registries,
 exemplars, and hand-authored kinds.
+
+**Sole exception (owner ruling 2026-10-02): Seedsmith delegated mode.** When a run is
+explicitly delegated (`--mode delegated`, or the harness procedure in
+`.agents/skills/seedsmith-delegated/`), the delegated sub-agent may hand-edit seed data
+within its assigned brief — Seedsmith plans the work and deterministic validators judge
+the result. API mode and every other generated tree keep the ban in full.
 
 ## Determinism
 

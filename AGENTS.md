@@ -9,13 +9,20 @@ Docs live in `../docs/`. This file is emitted by kvsplit; change its template in
 
 ## Rules specific to this repo
 
-- **Generated seed data is never hand-edited.** A file carrying `_meta.model` /
+- **Generated seed data is never hand-edited — in API mode.** A file carrying `_meta.model` /
   `promptVersion` / `batch` provenance is this repo's tools' output. Fix the tool,
   regenerate, commit the diff. Editing the file forks the corpus from its
   generator: the next run reverts you, the ledger stops describing the file, and
   the defect is invisible to every other consumer.
   Author by hand only where the shape says content is authored: `**/_registry/**`,
   `**/_exemplars/**`, and hand-authored kinds.
+  **Sole exception (owner ruling 2026-10-02): in Seedsmith delegated mode** — an explicit
+  `--mode delegated` / `SEEDSMITH_LLM_MODE=delegated` run, or the harness procedure in
+  `.agents/skills/seedsmith-delegated/` — the delegated sub-agent MAY hand-edit seed data
+  within its assigned brief, because Seedsmith plans the work and deterministic validators
+  judge the result. The lift is scoped to delegated mode; API mode and every other
+  generated tree keep generate-and-regenerate in full, and delegated mode itself never
+  triggers as a fallback (no endpoint ⇒ refusal, never a sub-agent).
 - **`data/tuning/**` is never hand-edited in place.** It belongs to `gk-core` and
   is published as `v{n+1}` through the publish tool.
 - **Every generator has a `--check` mode and CI runs it.** A generator that
