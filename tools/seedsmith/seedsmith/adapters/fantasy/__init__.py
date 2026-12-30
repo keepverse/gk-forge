@@ -13,7 +13,7 @@ from ..base import Dimension, KindSpec, RegistrySet
 LEGION_UNIT = KindSpec(
     kind="legion-unit", directory="legion", namespace="legion-unit",
     required=frozenset({"id", "tier"}),
-    optional=frozenset({"name", "role", "size", "flying", "basicAttack", "actions", "abilities"}),
+    optional=frozenset({"name", "role", "size", "flying", "basicAttack", "actions", "abilities", "artCreature"}),
 )
 LEGION_ACTION = KindSpec(
     kind="legion-action", directory="legion", namespace="legion-action",
