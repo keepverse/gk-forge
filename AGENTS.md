@@ -2,10 +2,7 @@
 
 Content generation: seedsmith and the `tools/*Gen` family. **Public.**
 
-The binding rules for every Keepverse repository are in the workspace root:
-`../AGENTS.md` (loaded automatically for any agent working inside this folder).
-Docs live in `../docs/`. This file is emitted by kvsplit; change its template in
-`tools/kvsplit/rules/templates/`, not here.
+Workspace rules: `../AGENTS.md`. Docs: `../docs/`.
 
 ## Rules specific to this repo
 
@@ -43,8 +40,3 @@ python -m pip install -r requirements.lock
 python -m seedsmith check data/seed/items --adapter items
 python -m pytest tests/ -q
 ```
-
-## Status
-
-Empty; not staged yet. The ownership rule for this repo exists but `apply` has not
-run.
