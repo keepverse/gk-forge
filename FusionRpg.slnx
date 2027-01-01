@@ -12,12 +12,10 @@
     <Project Path="tools/CreatureRecipeReconcileInput/CreatureRecipeReconcileInput.csproj" />
     <Project Path="tools/CreatureSpeciesGen/CreatureSpeciesGen.csproj" />
     <Project Path="tools/CreatureSpeciesImport/CreatureSpeciesImport.csproj" />
-    <Project Path="tools/DominanceBaseline/DominanceBaseline.csproj" />
     <Project Path="tools/ElementEnumGen/ElementEnumGen.csproj" />
     <Project Path="tools/FamilyExpandGen/FamilyExpandGen.csproj" />
     <Project Path="tools/ItemSeedValidator/ItemSeedValidator.csproj" />
     <Project Path="tools/PassiveTreeRosterGen/PassiveTreeRosterGen.csproj" />
-    <Project Path="tools/ProveHubCombat/ProveHubCombat.csproj" />
     <Project Path="tools/TreeBinder/TreeBinder.csproj" />
     <Project Path="tools/_TempSeedSpecies/_TempSeedSpecies.csproj" />
   </Folder>
