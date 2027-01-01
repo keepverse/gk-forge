@@ -319,7 +319,7 @@ static StandingHonestyResult ProveDodgeCooldownRaisesStanding_ThetaAloneDoesNot(
     var specimenA = outcomeA!.Specimens[0].Profile.InstanceId;
     var actorA = store.GetUniqueActor(specimenA)!;
     if (actorA.Level < 1) throw new InvalidOperationException("a real summon must produce a real, nonzero level");
-    var thetaOnlyStanding = UniqueActorHubCompose.ProjectSheet(store, actorA).Standing;
+    var thetaOnlyStanding = ActorSheetProjection.ProjectSheet(store, actorA).Standing;
     var thetaAloneIsZero =
         thetaOnlyStanding.Offense == 0 && thetaOnlyStanding.Survivability == 0 && thetaOnlyStanding.Control == 0;
 
@@ -338,11 +338,11 @@ static StandingHonestyResult ProveDodgeCooldownRaisesStanding_ThetaAloneDoesNot(
         playerB, SummonBannerCatalog.StandardRift, 1, "c-prove-hub-combat-2b", rngSeed: 3, focusElementId: null);
     if (!okB) throw new InvalidOperationException("summon refused: " + reasonB);
     var specimenB = outcomeB!.Specimens[0].Profile.InstanceId;
-    var bare = UniqueActorHubCompose.ProjectSheet(store, store.GetUniqueActor(specimenB)!).Standing;
+    var bare = ActorSheetProjection.ProjectSheet(store, store.GetUniqueActor(specimenB)!).Standing;
 
     store.SaveAllocation(AllocationScope.Commander, AptitudeEndpoints.ScopeKey(playerB),
         AptitudeAllocation.Single(AllocationScope.Commander, cooldownEdge.Source, 100));
-    var geared = UniqueActorHubCompose.ProjectSheet(store, store.GetUniqueActor(specimenB)!).Standing;
+    var geared = ActorSheetProjection.ProjectSheet(store, store.GetUniqueActor(specimenB)!).Standing;
 
     var cooldownMovedStanding =
         geared.Offense != bare.Offense || geared.Survivability != bare.Survivability || geared.Control != bare.Control;

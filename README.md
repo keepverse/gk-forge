@@ -40,7 +40,6 @@ Every generator has a `--check` mode, and CI runs it. A generator that cannot
 reproduce its own output byte-identically is a defect, not a flake — the
 committed corpus is the contract.
 
-## Status
+## Contributing
 
-Empty. `kvsplit` has not staged seedsmith here yet; its ownership rule exists
-(`tools/seedsmith/**` → `gk-forge`) but `apply` has not run.
+Issues and pull requests are welcome: [contributing guide](https://github.com/keepverse/gestatome-workspace/blob/main/CONTRIBUTING.md).

@@ -76,10 +76,6 @@ public class StatusRosterCheckTests
 
     static string LiveSeedPath(params string[] segments)
     {
-        var dir = new DirectoryInfo(Directory.GetCurrentDirectory());
-        while (dir is not null && !File.Exists(Path.Combine(dir.FullName, "CONTRIBUTING.md")))
-            dir = dir.Parent;
-        var root = dir?.FullName ?? throw new System.InvalidOperationException("repo root not found");
         return Path.Combine(new[] { KeepverseRoots.Content(), "data", "seed" }.Concat(segments).ToArray());
     }
 }
@@ -190,10 +186,6 @@ public class AtomVocabCheckTests
 
     static string LiveSeedPath(params string[] segments)
     {
-        var dir = new DirectoryInfo(Directory.GetCurrentDirectory());
-        while (dir is not null && !File.Exists(Path.Combine(dir.FullName, "CONTRIBUTING.md")))
-            dir = dir.Parent;
-        var root = dir?.FullName ?? throw new System.InvalidOperationException("repo root not found");
         return Path.Combine(new[] { KeepverseRoots.Content(), "data", "seed" }.Concat(segments).ToArray());
     }
 }

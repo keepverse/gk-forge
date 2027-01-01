@@ -40,8 +40,24 @@ jobs:
     # Generators here walk the whole creature corpus, so this is bounded rather than generous on
     # purpose: a hang should fail fast instead of idling toward the runner's own default.
     timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: gk-forge
     steps:
       - uses: actions/checkout@v4
+        with:
+          path: gk-forge
+
+      # The tools compile against gk-core and read the corpus from gk-data, each found as a sibling folder.
+      - uses: actions/checkout@v4
+        with:
+          repository: keepverse/gk-core
+          path: gk-core
+
+      - uses: actions/checkout@v4
+        with:
+          repository: keepverse/gk-data
+          path: gk-data
 
       - name: Setup .NET
         uses: actions/setup-dotnet@v4
