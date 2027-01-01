@@ -70,16 +70,16 @@ def test_env_override_wins(monkeypatch, tmp_path):
 
 def test_workspace_layout(tmp_path):
     (tmp_path / "gk-core" / "src").mkdir(parents=True)
-    (tmp_path / "gk-data" / "packs" / "fusion" / "data" / "seed").mkdir(parents=True)
+    (tmp_path / "gk-data" / "packs" / "sunpetal" / "data" / "seed").mkdir(parents=True)
     start = tmp_path / "gk-core" / "src"
     assert wr.core_root(start) == tmp_path / "gk-core"
     assert wr.workspace_root(start) == tmp_path
-    assert wr.content_root(start) == tmp_path / "gk-data" / "packs" / "fusion"
+    assert wr.content_root(start) == tmp_path / "gk-data" / "packs" / "sunpetal"
 
 
 def test_pack_env_selects_the_pack_and_a_missing_pack_throws(monkeypatch, tmp_path):
     (tmp_path / "gk-core").mkdir()
-    (tmp_path / "gk-data" / "packs" / "fusion").mkdir(parents=True)
+    (tmp_path / "gk-data" / "packs" / "sunpetal").mkdir(parents=True)
     monkeypatch.setenv("KEEPVERSE_PACK", "keepverse")
     with pytest.raises(wr.RootNotFound):
         wr.content_root(tmp_path / "gk-core")

@@ -242,7 +242,7 @@ class ValidatorProjectResolutionTests(unittest.TestCase):
             project = Path(forge) / "tools" / "ItemSeedValidator" / "ItemSeedValidator.csproj"
             project.parent.mkdir(parents=True)
             project.write_text("<Project />", encoding="utf-8")
-            corpus = Path(pack) / "packs" / "fusion" / "data" / "seed" / "items"
+            corpus = Path(pack) / "packs" / "sunpetal" / "data" / "seed" / "items"
             corpus.mkdir(parents=True)
             with patch.object(repair_mod, "forge_root", return_value=Path(forge)):
                 found = repair_mod._default_validator_project(corpus)
