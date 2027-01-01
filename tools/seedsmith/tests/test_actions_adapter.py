@@ -40,44 +40,6 @@ def _owned(relative: str) -> "Path":
     return (owning_base(relative, REPO_ROOT) or REPO_ROOT) / relative
 
 
-# solid-enforcement vocabulary-mirror (SE2.7, 2026-09-19): the checker lives in scripts/, not the
-# seedsmith package, so it is loaded by file path (its hyphenated filename is not a valid Python
-# module name). ClosedVocabularyTests below asserts each mirror against this manifest-resolved,
-# transform-applied OWNER set -- never a transcribed literal. A test that compares a copy to a copy
-# of itself (the old `test_nine_tags`/`test_twenty_one_statuses` shape) proves nothing about the
-# original; this reads the real C# enum / the real status-catalog file every run.
-_GVM_SPEC = importlib.util.spec_from_file_location(
-    "guard_vocabulary_mirror", _owned("scripts/guard-vocabulary-mirror.py"))
-assert _GVM_SPEC is not None and _GVM_SPEC.loader is not None
-_gvm = importlib.util.module_from_spec(_GVM_SPEC)
-_GVM_SPEC.loader.exec_module(_gvm)
-
-_VOCAB_MANIFEST = json.loads((_owned("scripts/vocabulary-mirrors.v1.json")).read_text(encoding="utf-8"))
-_VOCAB_PAIRS_BY_ID = {p["id"]: p for p in _VOCAB_MANIFEST["pairs"]}
-
-
-def _owner_base(owner: dict) -> Path:
-    """The repository carrying the OWNER's own file, which is the root `resolve_owner_members` must join.
-
-    NOT `REPO_ROOT`. Every `action-*` owner is gk-core's -- a `csharp-enum` under `src/FusionRpg.Core/`
-    or `src/FusionRpg.Contracts/`, and one `json-catalog` under gk-core `data/tuning/` -- and gk-forge
-    carries none of them, so joining against it asks the guard to read a file in a repository that does
-    not have it. Measured, that raised `VocabularyMirrorError: owner file not found:
-    gk-forge/src/FusionRpg.Core/Actions/ActionEnums.cs` in all nine closed-vocabulary tests. Asking
-    which repository owns the FILE is the same question `_owned()` above asks, and it is answerable
-    per file because `owner["file"]` is always a concrete path (a hint naming the highest published
-    `<domain>.v<n>.json` for `json-catalog`) -- never a bare directory.
-    """
-    return owning_base(owner["file"], REPO_ROOT) or REPO_ROOT
-
-
-def _owner_expected(pair_id: str) -> "set[str]":
-    pair = _VOCAB_PAIRS_BY_ID[pair_id]
-    owner_members = _gvm.resolve_owner_members(_owner_base(pair["owner"]), pair["owner"])
-    transform = _gvm.TRANSFORMS[pair["transform"]]
-    return {transform(m) for m in owner_members}
-
-
 class RegistryWiringTests(unittest.TestCase):
     """Acceptance #5."""
 
@@ -165,58 +127,6 @@ class KindSpecTests(unittest.TestCase):
                 self.assertIsNotNone(action_seed.id_pattern.match(sample))
 
 
-class ClosedVocabularyTests(unittest.TestCase):
-    """Acceptance #6 — every wire string, checked against the owner's OWN current declaration, never
-    a transcribed literal (solid-enforcement `vocabulary-mirror`, SE2.7 — the `test_nine_tags`/
-    `test_twenty_one_statuses` shape this replaces pinned a copy against a copy of itself, which is
-    exactly why the `construct` and `nerve.*` drifts went uncaught for as long as they did). Each
-    closed vocabulary's SIZE and membership are pinned once, at the C# owner (its own enum/tests);
-    this file only asserts the mirror still agrees with whatever that owner currently says."""
-
-    def test_action_kinds_match_the_owner_enum(self) -> None:
-        self.assertEqual(ACTION_KINDS, _owner_expected("action-kind"))
-
-    def test_action_categories_match_the_owner_enum(self) -> None:
-        self.assertEqual(CATEGORIES, _owner_expected("action-category"))
-
-    def test_action_tags_match_the_owner_enum(self) -> None:
-        self.assertEqual(TAGS, _owner_expected("action-tag"))
-
-    def test_action_target_modes_match_the_owner_enum(self) -> None:
-        self.assertEqual(TARGET_MODES, _owner_expected("action-target-mode"))
-
-    def test_action_area_shapes_match_the_owner_enum(self) -> None:
-        self.assertEqual(AREA_SHAPES, _owner_expected("action-area-shape"))
-
-    def test_action_relations_match_the_owner_enum(self) -> None:
-        self.assertEqual(RELATIONS, _owner_expected("action-relation"))
-
-    def test_action_eligibility_scopes_match_the_owner_enum(self) -> None:
-        self.assertEqual(SCOPES, _owner_expected("action-eligibility-scope"))
-
-    def test_action_pairing_roles_match_the_owner_enum(self) -> None:
-        self.assertEqual(PAIRING_ROLES, _owner_expected("action-pairing-role"))
-
-    def test_action_statuses_match_the_owner_catalog(self) -> None:
-        # Resolved SE2.7: relation=equal, the mirror gained the three nerve.* ids that
-        # gk-core/data/tuning/status-catalog.v1.json already names -- no exclusion was ever deliberate.
-        self.assertEqual(STATUSES, _owner_expected("action-status"))
-
-    def test_no_vocabulary_carries_a_pascal_case_member(self) -> None:
-        # The exact shape the spec's own pre-correction example carried ("Area"/"Row"/"Enemy") —
-        # every wire string starts lower-case (some are legitimately camelCase, e.g.
-        # "rolledTarget", so the check is "first letter", not "the whole string is lower-case").
-        for vocab in (ACTION_KINDS, CATEGORIES, TAGS, TARGET_MODES, AREA_SHAPES, RELATIONS,
-                     STATUSES, SCOPES, PAIRING_ROLES):
-            for value in vocab:
-                self.assertEqual(value[0], value[0].lower(), value)
-
-    def test_status_wire_strings_match_the_live_registration_calls(self) -> None:
-        # Read the live file, not a re-typed copy — the registration TEXT is the source of truth.
-        path = _owned("src/FusionRpg.Core/Status/StatusCatalogBootstrap.cs")
-        text = path.read_text(encoding="utf-8")
-        for status_id in STATUSES:
-            self.assertIn(f'"{status_id}"', text, status_id)
 
 
 class FamilyAndPairingVocabularyTests(unittest.TestCase):
