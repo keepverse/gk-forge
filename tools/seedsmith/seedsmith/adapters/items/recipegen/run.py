@@ -1,7 +1,7 @@
 """seedsmith.adapters.items.recipegen.run — the run plan, ledger wiring, reconcile, and the
 container-backfill mechanism (`generator-harness`, acceptance #3/#4/#5).
 
-⭐ **Real finding, confirmed against the shipped `gk-data/packs/fusion/data/seed/items/recipes/recipes.json` while
+⭐ **Real finding, confirmed against the shipped `gk-data/packs/sunpetal/data/seed/items/recipes/recipes.json` while
 building this module (2026-09-07):**
 
 1. **Acceptance #3's own evidence, positive:** every one of the 30 real `operation` values already
@@ -13,7 +13,7 @@ building this module (2026-09-07):**
 
 2. **Corrected 2026-09-07 (was reported here as a real hard-reference gap; verified false):**
    `recipe.004`'s `outputRef` (`"item.plant-stem-b-001"`) DOES exist —
-   `gk-data/packs/fusion/data/seed/items/base-types/plant-stem-b.json` (role `core-guard`, frame `plant`, band `b`).
+   `gk-data/packs/sunpetal/data/seed/items/base-types/plant-stem-b.json` (role `core-guard`, frame `plant`, band `b`).
    `base_type_id_exists()`'s original check only tried the role-id-based filename
    (`plant-core-guard-b.json`), which is genuinely absent — but the real, shipped file for that
    partition was authored under the display word (`frameRoleName: "stem"`), a filename
@@ -145,7 +145,7 @@ def base_type_id_exists(entry_id: str, *, base_types_dir: "Path | None" = None) 
     own follow-up verification, going past this module's original report): `basetypegen.run.
     load_existing`'s own `_partition_file` builds exactly one filename,
     `{frame}-{role}-{band}.json` — but a real, shipped file this exact check needs to see,
-    `gk-data/packs/fusion/data/seed/items/base-types/plant-stem-b.json` (role `core-guard`, containing the real, valid
+    `gk-data/packs/sunpetal/data/seed/items/base-types/plant-stem-b.json` (role `core-guard`, containing the real, valid
     `item.plant-stem-b-001` `recipe.004`'s own `outputRef` names), was authored under the DISPLAY
     WORD (`stem`, `frame_role_name`) instead — a real, already-documented inconsistency
     `base-types-gen`'s own module (`tasks/item-seedgen-todo.md`, base-types-gen's real findings)

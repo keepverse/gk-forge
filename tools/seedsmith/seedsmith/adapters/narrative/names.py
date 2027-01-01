@@ -1,7 +1,7 @@
 """The names registry and the one loader every consumer reads (spec-names-registry.md, NS26).
 
 Publish the one file that maps story tokens to display strings in a locale, with closed grammatical
-feature tags: `gk-data/packs/fusion/data/seed/narrative/_registry/names.en.v1.json`, whose first rows are the three leads
+feature tags: `gk-data/packs/sunpetal/data/seed/narrative/_registry/names.en.v1.json`, whose first rows are the three leads
 (owner ruling R11). This is the file other programs consume directly — `identity-rename` points the
 shipped surfaces at it, `ip-censor` scans it before a release, the runtime's `narrative-text` renders
 from it, and `narrative-validators` reads it to refuse any literal name in generated text.

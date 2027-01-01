@@ -1,18 +1,18 @@
 """seedsmith.adapters.actions.generate_coverage_report — A-S5's entrypoint
 (spec-coverage-report.md). Reads:
 
-    gk-data/packs/fusion/data/seed/actions/ (via A-C1's load_committed)      the committed corpus (today: empty —
+    gk-data/packs/sunpetal/data/seed/actions/ (via A-C1's load_committed)      the committed corpus (today: empty —
                                                           A-S6 has never promoted anything)
     data/seed/actions/_rounds/round-<n>/survivors.json   A-S3's survivors for the round being
                                                           measured, if the round ran (today:
                                                           usually absent — A-S4/A-S3 have not run
                                                           for real; see module docstring below)
-    gk-data/packs/fusion/data/seed/actions/type-weights.json                  A-T1 — categoryMilli, for quota recompute
+    gk-data/packs/sunpetal/data/seed/actions/type-weights.json                  A-T1 — categoryMilli, for quota recompute
     gk-core/data/tuning/action-corpus-run.v1.json                round counts (generalCount/perFamilyCount/
                                                           perSpeciesCount) and mode
-    gk-data/packs/fusion/data/seed/creatures/species/**/*.json                      live species/family membership
-    gk-data/packs/fusion/data/seed/items/affix-families/*.json                the 98-family namespace
-    gk-data/packs/fusion/data/seed/actions/pairings.json                      read-only; today's 5 out-of-namespace ids
+    gk-data/packs/sunpetal/data/seed/creatures/species/**/*.json                      live species/family membership
+    gk-data/packs/sunpetal/data/seed/items/affix-families/*.json                the 98-family namespace
+    gk-data/packs/sunpetal/data/seed/actions/pairings.json                      read-only; today's 5 out-of-namespace ids
 
 and writes, through the A-C1 envelope:
 

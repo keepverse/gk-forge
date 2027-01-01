@@ -1,7 +1,7 @@
 """seedsmith.adapters.actions.generate_innate_picker — A-S6's entrypoint (spec-innate-picker.md).
 Reads:
 
-    gk-data/packs/fusion/data/seed/actions/ (excluding `_rounds/`)                the already-accepted corpus, via
+    gk-data/packs/sunpetal/data/seed/actions/ (excluding `_rounds/`)                the already-accepted corpus, via
                                                                 A-C1's own `load_committed`
                                                                 (`../load.py`)
     data/seed/actions/_rounds/round-<n>/survivors.json        A-S3's survivors for the round, if
@@ -9,16 +9,16 @@ Reads:
                                                                 absent — A-S4/A-S3 have not run for
                                                                 real; see `innate_picker/derive.py`'s
                                                                 own module docstring)
-    gk-data/packs/fusion/data/seed/actions/_generated/role-lean.json               A-S0 — leanOrder/leanSource/family/
+    gk-data/packs/sunpetal/data/seed/actions/_generated/role-lean.json               A-S0 — leanOrder/leanSource/family/
                                                                 motifs
-    gk-data/packs/fusion/data/seed/creatures/species/**/*.json                      the live roster, seed order + element
+    gk-data/packs/sunpetal/data/seed/creatures/species/**/*.json                      the live roster, seed order + element
                                                                 (parsed via `characteristic_pool.catalog`)
     gk-core/data/tuning/action-innate-picker.v1.json                  this module's OWN tuning file (the
                                                                 five `w_t`)
 
 and writes, through the A-C1 envelope:
 
-    gk-data/packs/fusion/data/seed/actions/species-innate.json      kind: "action-innate"
+    gk-data/packs/sunpetal/data/seed/actions/species-innate.json      kind: "action-innate"
 
 and, only when `_rounds/round-<n>/survivors.json` holds real (un-promoted) candidate rows,
 performs the promotion MOVE (spec §3.4 step 6b, review F14):

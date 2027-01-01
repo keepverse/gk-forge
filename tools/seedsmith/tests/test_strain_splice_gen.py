@@ -884,7 +884,7 @@ class StillBlockedReportTests(unittest.TestCase):
         but `_cmd_items_combination`'s own `ledger_root` still fell back to the REAL
         `authored_mod.COMBINATIONS_DIR` a few lines up (`Path(args.out_dir) if args.out_dir else
         authored_mod.COMBINATIONS_DIR`) — persisting the still-blocked report there would write
-        into the real `gk-data/packs/fusion/data/seed/items/combinations/` as a side effect of a run that touched
+        into the real `gk-data/packs/sunpetal/data/seed/items/combinations/` as a side effect of a run that touched
         NOTHING else. Guarded by checking `args.out_dir` too, not just `args.write`."""
         import tempfile
 

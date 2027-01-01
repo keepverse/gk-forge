@@ -12,11 +12,11 @@ and the vocabulary a run chose from.
 **What it reads, and from where.** Three committed artifact families, each the output of a different
 stage, never re-derived here:
 
-  - the PLAN (`gk-data/packs/fusion/data/seed/passive-tree/plan/<treeId>.v1.json`, `tree-plan`'s output) — the
+  - the PLAN (`gk-data/packs/sunpetal/data/seed/passive-tree/plan/<treeId>.v1.json`, `tree-plan`'s output) — the
     AUTHORITATIVE expected population (`nodes[]` carries `nodeClass`/`tier`/`branch` per node);
-  - the SEED (`gk-data/packs/fusion/data/seed/passive-tree/nodes/<treeId>.json`, `tree-language`'s output) — the chosen
+  - the SEED (`gk-data/packs/sunpetal/data/seed/passive-tree/nodes/<treeId>.json`, `tree-language`'s output) — the chosen
     `affixIds` and the accepted node set, used only to detect a generated node with no seed document;
-  - the BOUND report (`gk-data/packs/fusion/data/generated/passive-tree/<treeId>.json`, `tree-binder`'s output) — what
+  - the BOUND report (`gk-data/packs/sunpetal/data/generated/passive-tree/<treeId>.json`, `tree-binder`'s output) — what
     actually bound, refused, and priced.
 
 **Two different "missing node" states, never conflated.** A node in `bound`/`refused` that is absent

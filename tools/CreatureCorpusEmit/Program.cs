@@ -7,7 +7,7 @@ using FusionRpg.Core.Creatures.Generation;
 using FusionRpg.Data;
 
 // Dev-time emitter: CreatureSpeciesCatalog (committed) + almanac_seed + recipes (captured, via the
-// DAL — no SQL here) -> gk-data/packs/fusion/data/seed/creatures/*.json, committed. spec-creature-corpus-emit.md.
+// DAL — no SQL here) -> gk-data/packs/sunpetal/data/seed/creatures/*.json, committed. spec-creature-corpus-emit.md.
 // Usage: dotnet run --project gk-forge/tools/CreatureCorpusEmit -- <server data dir> [output root]
 if (args.Length < 1)
 {
@@ -150,7 +150,7 @@ static string RenderSeedFile(string partition, IReadOnlyList<CreatureCorpusEntry
     }
     // LF, never Environment.NewLine. Measured on net8.0: an INDENTED Utf8JsonWriter hardcodes \r\n
     // — it does not read Environment.NewLine — so this emitted CRLF on every platform into a tracked,
-    // LF-committed corpus (gk-data packs/fusion/data/seed/creatures/*.json). File.WriteAllText is
+    // LF-committed corpus (gk-data packs/sunpetal/data/seed/creatures/*.json). File.WriteAllText is
     // innocent: it writes the string verbatim, so the payload is the whole defect. CreatureCorpusDump's
     // DumpWriter.ToLfLineEndings already fixes the same idiom for the same corpus; this is its twin.
     return Encoding.UTF8.GetString(stream.ToArray()).ToLf();

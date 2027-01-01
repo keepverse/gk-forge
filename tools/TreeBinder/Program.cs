@@ -6,7 +6,7 @@ using FusionRpg.Tools.TreeBinder;
 using FusionRpg.Core.Workspace;
 
 // gk-forge/tools/TreeBinder (task D2, spec-tree-binder.md §Commands):
-//   dotnet run --project gk-forge/tools/TreeBinder -- --seed gk-data/packs/fusion/data/seed/passive-tree --out gk-data/packs/fusion/data/generated/passive-tree
+//   dotnet run --project gk-forge/tools/TreeBinder -- --seed gk-data/packs/sunpetal/data/seed/passive-tree --out gk-data/packs/sunpetal/data/generated/passive-tree
 //   dotnet run --project gk-forge/tools/TreeBinder -- --check
 //   dotnet run --project gk-forge/tools/TreeBinder -- --explain <nodeId>
 //
@@ -16,7 +16,7 @@ using FusionRpg.Core.Workspace;
 // wiring, and printing the report.
 //
 // 2026-09-06: `tree-language` (H9) now ships real content for 12 trees at
-// `gk-data/packs/fusion/data/seed/passive-tree/nodes/<treeId>.json` -- this CLI reads it via `PlanReader
+// `gk-data/packs/sunpetal/data/seed/passive-tree/nodes/<treeId>.json` -- this CLI reads it via `PlanReader
 // .ReadPlanNodesWithSeed` (`--seed`'s own `nodes/` subfolder, matched by tree id), the fix for the
 // gap the note below used to describe. A tree tree-language has not touched at all still refuses
 // every node, correctly -- and a PARTIALLY generated tree (most real trees today) binds every
@@ -42,7 +42,7 @@ for (var i = 0; i < args.Length; i++)
 }
 
     // One resolver, not a private copy. This tool needs TWO roots and used to assume they were one
-    // directory: gk-core/data/tuning is in gk-core, while gk-data/packs/fusion/data/seed and gk-data/packs/fusion/data/generated are in a gk-data pack,
+    // directory: gk-core/data/tuning is in gk-core, while gk-data/packs/sunpetal/data/seed and gk-data/packs/sunpetal/data/generated are in a gk-data pack,
     // and both are siblings of gk-forge after the split. A CONTRIBUTING.md walk therefore lands on the
     // workspace root and finds neither, which is why TreeBinder exited 2 on a gk-core/data/tuning path that
     // exists one level down in gk-core. Roots() answers [content, core] in a workspace and a single
@@ -52,7 +52,7 @@ for (var i = 0; i < args.Length; i++)
     // against, in order, deduplicated", and it says so deliberately: no convention is encoded there, so
     // trying content then core is correct FOR A PROBE. It adds authored content (gk-content) first, then
     // the corpus pack, then gk-core — so `detected[0]` was gk-content and `detected[1]` was
-    // gk-data/packs/fusion. This tool therefore read gk-core/data/tuning from inside the private pack and
+    // gk-data/packs/sunpetal. This tool therefore read gk-core/data/tuning from inside the private pack and
     // exited 2 on 202 files that exist. A data-flow search over all nine repositories found this to be the
     // ONLY positional claim on Roots(); the other thirteen call sites use roots[0] as try-order, which is
     // what the accessor is for.
@@ -173,12 +173,12 @@ return anyFail ? 1 : 0;
 
 static (IReadOnlyDictionary<string, AffixRow>, IReadOnlyDictionary<string, AtomRow>) LoadSeedContent(string contentRoot)
 {
-    // 2026-09-06 real-run finding: `gk-data/packs/fusion/data/seed/effects/affixes/all.json` is a DIFFERENT subsystem's
+    // 2026-09-06 real-run finding: `gk-data/packs/sunpetal/data/seed/effects/affixes/all.json` is a DIFFERENT subsystem's
     // vocabulary entirely (the Delve "elite affix" system -- 10 entries, ids like
     // `affix.authored.affix-draw-000`; see `gk-core/src/FusionRpg.Core/Delve/Encounter/EliteAffix.cs`), never
     // the passive-tree affix-family system tree-language actually draws its `affixIds[]` from
     // (confirmed: it contains zero of the ~109 real family ids, e.g. `atom.might`). The real,
-    // GENERATED atom rows for those families live under `gk-data/packs/fusion/data/seed/atoms/generated/` (E43's
+    // GENERATED atom rows for those families live under `gk-data/packs/sunpetal/data/seed/atoms/generated/` (E43's
     // `FamilyExpandGen`, one `family-expand.<stem>.json` per source family file) -- globbed here
     // instead of the wrong fixed path.
     var generatedDir = Path.Combine(contentRoot, "data", "seed", "atoms", "generated");

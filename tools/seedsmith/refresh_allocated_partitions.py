@@ -4,7 +4,7 @@
 Why this file exists at all: `adapters/items/registries.partition_kind_map` resolves a partition's
 kind without a runtime `dotnet` dependency, by reading a committed snapshot. Its `_meta.regenerate`
 has always named the source (`dotnet run --project gk-forge/tools/ItemSeedValidator -- --list-partitions
-gk-data/packs/fusion/data/seed/items`), but that command prints a HUMAN table, so the JSON was assembled by hand and
+gk-data/packs/sunpetal/data/seed/items`), but that command prints a HUMAN table, so the JSON was assembled by hand and
 drifted: the 2026-08-23 capture still mapped `socket-words -> socket-word`, a kind SSH2.6 retired for
 real (found by lane `seed-corpus`, ISG7-F2, 2026-09-21).
 

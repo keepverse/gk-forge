@@ -1,17 +1,17 @@
 """seedsmith.adapters.items.setgen.themes — the theme bridge, one-way.
 
 ⛔ **Creatures publish; items consume; nothing here writes a creature** (`spec-creature-themes.md` §2.2). This
-module opens `gk-data/packs/fusion/data/seed/creatures/_registry/themes.v1.json` for reading and opens nothing under
-`gk-data/packs/fusion/data/seed/creatures/` for writing — `nothing_in_the_generator_writes_the_creatures_corpus` asserts that
+module opens `gk-data/packs/sunpetal/data/seed/creatures/_registry/themes.v1.json` for reading and opens nothing under
+`gk-data/packs/sunpetal/data/seed/creatures/` for writing — `nothing_in_the_generator_writes_the_creatures_corpus` asserts that
 structurally rather than by promise.
 
 Three populations of `themeKey`, collision-free by prefix:
 
 | prefix | population | source |
 |---|---|---|
-| `theme.` | 13 legacy, 5 in use | `gk-data/packs/fusion/data/seed/items/_registry/themes.v1.json` (frozen) |
-| `creature.` | one per species | `gk-data/packs/fusion/data/seed/creatures/_registry/themes.v1.json` (published) |
-| `build.` | 36, aptitude x archetype | `gk-data/packs/fusion/data/seed/items/_registry/build-themes.v1.json` (new, D-ruled 2026-09-04) |
+| `theme.` | 13 legacy, 5 in use | `gk-data/packs/sunpetal/data/seed/items/_registry/themes.v1.json` (frozen) |
+| `creature.` | one per species | `gk-data/packs/sunpetal/data/seed/creatures/_registry/themes.v1.json` (published) |
+| `build.` | 36, aptitude x archetype | `gk-data/packs/sunpetal/data/seed/items/_registry/build-themes.v1.json` (new, D-ruled 2026-09-04) |
 
 ⚠ **D34's enrichment precondition remains visible here.** `theme-refresh` now reads the complete
 almanac dump and appends themes for the full shipped roster. Themes whose source remains
@@ -216,7 +216,7 @@ def _species_ids_from_index(doc) -> "frozenset[str]":
 
     ⛔ **The shape that matters, and the one a filename count gets wrong.** `_index.json` is a flat
     `{speciesId: "plant/family.json"}` map — the *files* under `species/` are FAMILY files holding
-    many species each, so `ls gk-data/packs/fusion/data/seed/creatures/species/{plant,zombie} | wc -l` counts families, not
+    many species each, so `ls gk-data/packs/sunpetal/data/seed/creatures/species/{plant,zombie} | wc -l` counts families, not
     species. Re-measured 2026-09-06: **502 family files, 840 species** (was 496 files on 2026-09-04 —
     the concurrent stream keeps rewriting the tree, and the species count has held across every
     re-measure). Anything comparing the theme registry against the file count is comparing against the

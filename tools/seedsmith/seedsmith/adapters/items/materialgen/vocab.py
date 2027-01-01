@@ -60,7 +60,7 @@ from seedsmith.ladders import RARITY_LADDER as RARITY_RUNGS
 from ..trophyplan.run import REGISTRY_PATH as TROPHY_REGISTRY_PATH
 from ..trophyplan.run import load_registry as _load_trophy_registry
 
-#: The declaring read — gk-data/packs/fusion/data/seed/rarity/ladder.v1.json via seedsmith.ladders
+#: The declaring read — gk-data/packs/sunpetal/data/seed/rarity/ladder.v1.json via seedsmith.ladders
 #: (tier-propagation-contract T-2). Chaff (weakest) first, Almanac (strongest) last.
 #: Ordinal IS rank; never re-sort this alphabetically or by any other key
 #: (CreatureRarity.cs's own hard warning).
@@ -246,6 +246,6 @@ def require_issuable(runtime_id: str) -> MaterialId:
 def missing_from(existing_runtime_ids: "set[str] | frozenset[str]") -> "tuple[MaterialId, ...]":
     """The issuable ids NOT already present in a corpus snapshot, in `ISSUABLE`'s own order —
     the real content gap this generator exists to close (measured 2026-09-07: all ten rarity-ladder
-    shard rungs are missing from `gk-data/packs/fusion/data/seed/items/materials/materials.json` today; only the four
+    shard rungs are missing from `gk-data/packs/sunpetal/data/seed/items/materials/materials.json` today; only the four
     legacy shard ids it carries are shard entries at all)."""
     return tuple(m for m in ISSUABLE if m.runtime_id not in existing_runtime_ids)

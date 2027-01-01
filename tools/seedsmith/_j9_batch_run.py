@@ -11,8 +11,8 @@ historical underscore so that launcher and the runbook's Verify line stay valid.
                                                              # full-run launcher's own call shape)
     python gk-forge/tools/seedsmith/_j9_batch_run.py                  # the whole roster
 
-Real output goes to the real paths (`gk-data/packs/fusion/data/seed/passive-tree/nodes/<speciesId>.json`,
-`gk-data/packs/fusion/data/seed/passive-tree/species/<speciesId>.json`); per-species results go to
+Real output goes to the real paths (`gk-data/packs/sunpetal/data/seed/passive-tree/nodes/<speciesId>.json`,
+`gk-data/packs/sunpetal/data/seed/passive-tree/species/<speciesId>.json`); per-species results go to
 `tools/seedsmith/_j9_batch_run_results.json`. `assign_favour_cells` is called ONCE over the FULL
 roster (matching what the production pass computes), so a bounded run's committed content stays valid
 input to a later, larger continuation — nothing is wasted or redone.
@@ -29,7 +29,7 @@ resolved `codexSummary` or a named failure record, never a silent gap, and the p
 are printed at the end of the run as a reading (recorded in `tasks/reports/`, never asserted).
 
 Resume safety is the SHARED ledger (`run_language_stage` never regenerates a subject already recorded
-in `gk-data/packs/fusion/data/seed/passive-tree/_runs/tree-language.ledger.json`), not a flag here.
+in `gk-data/packs/sunpetal/data/seed/passive-tree/_runs/tree-language.ledger.json`), not a flag here.
 """
 from __future__ import annotations
 

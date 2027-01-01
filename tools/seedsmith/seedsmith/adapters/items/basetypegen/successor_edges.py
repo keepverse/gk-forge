@@ -11,7 +11,7 @@ per the repo's own rule that registries (unlike generated corpora) are authored.
 mechanism changes nothing in the corpus until an edge is authored.
 
 **Authoring and regeneration (T37, 2026-09-21).** The armour ladders' values were authored in
-`gk-data/packs/fusion/data/seed/items/_registry/successor-edges.v1.json` (see its own `note` for the pairing rule and the
+`gk-data/packs/sunpetal/data/seed/items/_registry/successor-edges.v1.json` (see its own `note` for the pairing rule and the
 one named gap), and the EMITTED corpus is brought onto them by this module's mechanical re-stamp —
 `python -m seedsmith.adapters.items.basetypegen.successor_edges --dry-run` → `--write` — the same
 shape `resocket.py` uses for `socketMax`: no model call, no formula, one `_meta.amendments` record

@@ -1,4 +1,4 @@
-"""seedsmith.adapters.items — the real item feature, wired to `gk-data/packs/fusion/data/seed/items/`.
+"""seedsmith.adapters.items — the real item feature, wired to `gk-data/packs/sunpetal/data/seed/items/`.
 
 Confirmed fresh 2026-08-23 against the live corpus and `gk-forge/tools/ItemSeedValidator`'s own
 `--list-partitions` output (not carried over from an earlier session's numbers, which had

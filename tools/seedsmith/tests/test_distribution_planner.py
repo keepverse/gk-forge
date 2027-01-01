@@ -12,7 +12,7 @@ build (see generate_distribution_planner.py's own module docstring for the full 
 decision).** Every test below that needs a REACHABLE payoff family therefore reads from a
 SYNTHETIC pairing fixture built from two real ids in the 98-family namespace
 (`atom.freezing`/`atom.venomous`, both `g-affliction.json`) -- never from the real, unmodified
-`gk-data/packs/fusion/data/seed/actions/pairings.json`, whose two shipped keys exist in none of the three namespaces
+`gk-data/packs/sunpetal/data/seed/actions/pairings.json`, whose two shipped keys exist in none of the three namespaces
 measured by the spec (§2) and so can never be reachable. This mirrors the spec's own testing-
 strategy row, adapted: it says the planted-payoff test reads "from the rewritten pairings.json at
 test time" -- that file does not exist in this checkout, so this suite reads from its own

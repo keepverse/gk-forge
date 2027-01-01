@@ -1,5 +1,5 @@
 """seedsmith.adapters.items.channels — the 14 primaryChannel families from
-`gk-data/packs/fusion/data/seed/items/_registry/bands.v1.json`'s `powerBand.channelFamilyGroups.primaryChannel`,
+`gk-data/packs/sunpetal/data/seed/items/_registry/bands.v1.json`'s `powerBand.channelFamilyGroups.primaryChannel`,
 each wired to a `reference_base` that mirrors
 `gk-core/src/FusionRpg.Core/Battle/BattleModels.cs`'s `BattleRuleset` formulas (transcribed with citation
 below — there is no JSON export of that C# class to read instead).

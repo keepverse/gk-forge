@@ -7,7 +7,7 @@ this package.** There is no JSON export of `AtomKindRegistry.cs`'s per-kind op e
 programmatically from Python — the same situation `adapters.items.channels` already documents for
 `BattleRuleset`'s formulas ("there is no JSON export of that C# class to read instead"). This
 module follows that exact precedent: copy the real values, cite the exact lines, and let a test
-assert the shipped seed corpus (`gk-data/packs/fusion/data/seed/items/affix-families/*.json`) never uses an op outside
+assert the shipped seed corpus (`gk-data/packs/sunpetal/data/seed/items/affix-families/*.json`) never uses an op outside
 what is transcribed here — so a future registry change that silently drifts is caught by the
 corpus itself disagreeing with this table, not by trusting the transcription forever.
 
@@ -23,8 +23,8 @@ Real evidence, read directly from `gk-core/src/FusionRpg.Core/Effects/Atoms/Atom
   derived side." Four legal ops: `Flat`, `Increased`, `Replace`, `Flag`.
 
 Real, shipped seed content confirms the exact casing used on disk (PascalCase, not lowercase):
-`gk-data/packs/fusion/data/seed/items/affix-families/g-attack.json` uses `"op": "Flat"` / `"Increased"` / `"More"` for
-three `stat.modify` entries; `gk-data/packs/fusion/data/seed/items/affix-families/g-precision.json` uses `"Flat"` /
+`gk-data/packs/sunpetal/data/seed/items/affix-families/g-attack.json` uses `"op": "Flat"` / `"Increased"` / `"More"` for
+three `stat.modify` entries; `gk-data/packs/sunpetal/data/seed/items/affix-families/g-precision.json` uses `"Flat"` /
 `"Replace"` / `"Flag"` for `stat.derived` entries. The spec's own Acceptance #3 prose spells the
 vocabulary in lowercase (`flat`/`increased`/`replace`/`flag`, `flat`/`increased`/`more`) — this is
 the spec's own shorthand for the SET, not the literal on-disk casing; this module treats the
@@ -100,7 +100,7 @@ def is_supported_kind(kind_id: str) -> bool:
 def canonical_op(kind_id: str, op: str) -> str:
     """The shipped PascalCase spelling for a legal `op`, regardless of the caller's casing —
     `emit.py` uses this so a model answer spelled `"flat"` still lands in the corpus as `"Flat"`,
-    matching the casing every real entry in `gk-data/packs/fusion/data/seed/items/affix-families/*.json` already uses.
+    matching the casing every real entry in `gk-data/packs/sunpetal/data/seed/items/affix-families/*.json` already uses.
     Raises `IllegalOpError` (not a silent pass-through) if `op` is not legal for `kind_id` — the
     canonicalization step is exactly where Acceptance #3's guarantee is enforced, not merely
     documented."""

@@ -20,7 +20,7 @@ in real source material rather than padded with invented filler to hit a number 
 dumped count was smaller. See `tasks/base-defense-todo.md` 24.1/24.2's own evidence for the full
 accounting.
 
-**File shape**, one per row under ``gk-data/packs/fusion/data/seed/structures/<role-lowercase>/<structureId>.json``,
+**File shape**, one per row under ``gk-data/packs/sunpetal/data/seed/structures/<role-lowercase>/<structureId>.json``,
 matching ``seedsmith.corpus.Corpus.load``'s own generic ``{"kind", "_meta", "entries"}`` contract
 (the shared corpus-loading SDK already used by the actions adapter — Law 1: no second loader)::
 

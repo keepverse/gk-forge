@@ -103,7 +103,7 @@ class MechanicalFavourWeightsMilliTests(unittest.TestCase):
             self.assertEqual(1000, sum(weights.values()))
 
     def test_the_real_axis_rosters_give_1728_cells_summing_to_1000(self) -> None:
-        # Against the REAL committed gk-data/packs/fusion/data/seed/{aptitudes,elements,statuses}/roster.json mirrors —
+        # Against the REAL committed gk-data/packs/sunpetal/data/seed/{aptitudes,elements,statuses}/roster.json mirrors —
         # 12 aptitudes x 6 elements x 24 statuses, confirmed directly before writing this module.
         cells, weights = plan.mechanical_favour_weights_milli(_targets())
         self.assertEqual(12 * 6 * 24, len(cells))

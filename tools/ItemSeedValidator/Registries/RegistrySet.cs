@@ -23,7 +23,7 @@ public sealed class RegistrySet
 
     /// <summary>
     /// The `build.*` themeKey population (item module 13, set-charm-gen): 12 aptitudes x 3
-    /// archetypes, derived from gk-data/packs/fusion/data/seed/aptitudes/roster.json rather than authored. Optional
+    /// archetypes, derived from gk-data/packs/sunpetal/data/seed/aptitudes/roster.json rather than authored. Optional
     /// on purpose — every check that reads it degrades to the legacy population when it is
     /// absent, so an older tree still validates.
     /// </summary>
@@ -149,7 +149,7 @@ public sealed class RegistrySet
     public IReadOnlySet<string> Retired { get; private set; } = new HashSet<string>();
 
     /// <summary>
-    /// Every `speciesId` the creature theme registry carries (`gk-data/packs/fusion/data/seed/creatures/_registry/
+    /// Every `speciesId` the creature theme registry carries (`gk-data/packs/sunpetal/data/seed/creatures/_registry/
     /// themes.v2.json`), read independently of <see cref="RegistryDir"/> by walking up from the
     /// process's own working directory — the discovery `SetRuleCheck`'s species-binding guard
     /// established first (species-gear-chain T28), centralized here so every check (namespace
@@ -169,7 +169,7 @@ public sealed class RegistrySet
     public bool CreatureSpeciesRegistryFound { get; private set; }
 
     /// <summary>
-    /// Every affix-family id already claimed as a KEY in `gk-data/packs/fusion/data/seed/actions/pairings.json`
+    /// Every affix-family id already claimed as a KEY in `gk-data/packs/sunpetal/data/seed/actions/pairings.json`
     /// (`EnablerPayoffPairings`, a different corpus this tool otherwise never reads) — read
     /// independently of <see cref="RegistryDir"/> by walking up from the working directory, the
     /// same cross-corpus pattern <see cref="CreatureSpeciesIds"/> already established.
@@ -187,7 +187,7 @@ public sealed class RegistrySet
     /// </summary>
     public IReadOnlySet<string> EnablerPayoffPairingFamilyIds { get; private set; } = new HashSet<string>();
 
-    /// <summary>False when `gk-data/packs/fusion/data/seed/actions/pairings.json` was not found above the working
+    /// <summary>False when `gk-data/packs/sunpetal/data/seed/actions/pairings.json` was not found above the working
     /// directory (or failed to parse) — degrades the same way <see cref="CreatureSpeciesRegistryFound"/>
     /// does.</summary>
     public bool EnablerPayoffPairingsRegistryFound { get; private set; }

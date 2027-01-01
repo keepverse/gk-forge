@@ -44,7 +44,7 @@ def other_corpus_names(items_dir: Path, skip: Path) -> "dict[str, list[str]]":
     simply not one.
 
     `skip` must be the file the caller is about to WRITE, resolved. The call site that got this wrong passed
-    `items_dir / "gk-data/packs/fusion/data/seed/items/materials/materials.json"` - a repo-relative constant joined onto the items
+    `items_dir / "gk-data/packs/sunpetal/data/seed/items/materials/materials.json"` - a repo-relative constant joined onto the items
     root, a path that cannot exist - so the exclusion was a silent no-op, all 3,633 material names joined
     `owners`, and the KEPT half of every within-corpus duplicate pair was reported as colliding with its own
     refused twin: 181 reported against 13 real. A skip path that does not exist is worse than no skip path,

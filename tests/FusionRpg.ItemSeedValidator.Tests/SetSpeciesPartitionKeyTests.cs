@@ -20,7 +20,7 @@ namespace FusionRpg.ItemSeedValidator.Tests;
 ///
 /// <para><b>What these assert.</b> The contract, never a population: each case names a REAL member of
 /// the shipped species roster (<c>RegistrySet.CreatureSpeciesIds</c> reads
-/// <c>gk-data/packs/fusion/data/seed/creatures/_registry/themes.v2.json</c> by walking up from the test process, the
+/// <c>gk-data/packs/sunpetal/data/seed/creatures/_registry/themes.v2.json</c> by walking up from the test process, the
 /// convention <c>SetSpeciesBindingCheckTests</c> already establishes) and asserts its partition's
 /// SHAPE. None of them counts species, so none fails when a species ships — the rule this repo
 /// states for a derived population vs a closed vocabulary.</para>

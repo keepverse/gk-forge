@@ -20,7 +20,7 @@ __all__ = [
     "RARITY_LADDER", "RARITY_ORDINAL", "TRAIT_POOL", "COMBAT_TRAITS", "PERSONALITY_TRAITS",
 ]
 
-# Re-exported declaring read — gk-data/packs/fusion/data/seed/rarity/ladder.v1.json via seedsmith.ladders
+# Re-exported declaring read — gk-data/packs/sunpetal/data/seed/rarity/ladder.v1.json via seedsmith.ladders
 # (tier-propagation-contract T-2). `catalog.py` re-exports this name further, so every existing
 # importer keeps working with zero restatements anywhere on the path.
 RARITY_ORDINAL = {rid: i for i, rid in enumerate(RARITY_LADDER)}

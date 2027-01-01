@@ -4,14 +4,14 @@ using FusionRpg.Core.Effects.Atoms.Power;
 using FusionRpg.Data.Seed;
 
 // `affix-metrics` (T3.8, effect-pipeline) "register with declared targets" — a report, and (with
-// --gate) a CI-safe gate, over the real committed gk-data/packs/fusion/data/seed/** tree. Never re-derives the metrics
+// --gate) a CI-safe gate, over the real committed gk-data/packs/sunpetal/data/seed/** tree. Never re-derives the metrics
 // themselves (ContentMetrics.FamilyCoverageOf/ContainerFillRatesOf, already built and tested) and
 // never re-implements collecting a seed tree (SeedImportRunner, the same member AtomImporter and the
 // server's own self-healing startup import both call) — this file is argument parsing and a report,
 // matching AtomImporter's/CreatureRecipeDistributionIndex's own division of labour exactly.
 //
 // Usage: dotnet run --project gk-forge/tools/AffixMetricsGate -- [--seed <dir>] [--gate]
-//        --seed   default: gk-data/packs/fusion/data/seed, found by walking up from the working directory
+//        --seed   default: gk-data/packs/sunpetal/data/seed, found by walking up from the working directory
 //        --tuning default: gk-core/data/tuning, found the same way
 //        --gate   exit 1 only if a finding's OWN gate is armed in affix-metrics.v{n}.json — the
 //                 same "measure vs. gate" split creatures metrics --gate already established

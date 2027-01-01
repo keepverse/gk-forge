@@ -12,7 +12,7 @@ namespace FusionRpg.AtomImporter.Tests;
 /// <summary>
 /// Which files an import sweeps (E14a).
 ///
-/// <para>The headline case is the collision that is already in the tree: <c>gk-data/packs/fusion/data/seed/items/</c>
+/// <para>The headline case is the collision that is already in the tree: <c>gk-data/packs/sunpetal/data/seed/items/</c>
 /// holds ~125 files in a different format read by <c>gk-forge/tools/ItemSeedValidator</c>. If the atom
 /// importer ever sweeps the seed root recursively it refuses every one of them and reports the
 /// import broken — a failure that looks like bad content and is not.</para>
@@ -185,7 +185,7 @@ public class SeedScannerTests : IDisposable
     public void The_real_sweep_finds_ratitys_seeded_ladder_item_ideal_rarity_bands_module_7()
     {
         // item-ideal.md, rarity-bands (module 7, 2026-09-04): rarity/ stopped being "empty on
-        // purpose" once the ten-rung ladder was seeded -- gk-data/packs/fusion/data/seed/rarity/README.md says so, and
+        // purpose" once the ten-rung ladder was seeded -- gk-data/packs/sunpetal/data/seed/rarity/README.md says so, and
         // this is the sweep-level pin that a future regression can't silently re-empty the folder
         // and have this suite stay green either way.
         var roots = SeedScanner.Roots(Path.Combine(KeepverseRoots.Content(), "data", "seed"), explicitRoot: false, Directory.Exists);
@@ -240,7 +240,7 @@ public class SeedScannerTests : IDisposable
 
     /// <summary>The exact same class of gap `effects/affixes`' own test above exists to catch,
     /// applied to `species-effects`' own writer — found live, 2026-09-06, while verifying real
-    /// generated content actually imports: `gk-data/packs/fusion/data/seed/creatures/species-effects/**` held real,
+    /// generated content actually imports: `gk-data/packs/sunpetal/data/seed/creatures/species-effects/**` held real,
     /// importer-clean content that nothing swept, because `creatures/species-effects` was never added
     /// to <see cref="SeedScanner.OwnedFolders"/> when the writer was built.</summary>
     [Fact]
@@ -300,7 +300,7 @@ public class SeedScannerTests : IDisposable
     {
         // "the seven folders are scanned" (D4.16's own Verify line): none exist under the real repo
         // today (confirmed separately), so this proves the WIRING end to end against a fixture root
-        // rather than the real, still-empty gk-data/packs/fusion/data/seed/dungeon/ tree -- absent, Roots skips them
+        // rather than the real, still-empty gk-data/packs/sunpetal/data/seed/dungeon/ tree -- absent, Roots skips them
         // (today's real behaviour); created, Roots includes them (the behaviour once content lands).
         var beforeRoots = SeedScanner.Roots(_root, explicitRoot: false, Directory.Exists);
         Assert.DoesNotContain(beforeRoots, r => r.Replace('\\', '/').EndsWith("dungeon/domains", StringComparison.Ordinal));

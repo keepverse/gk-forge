@@ -1,6 +1,6 @@
 """seedsmith.adapters.items.basetypegen.reslate — the D11 clause-1 corpus repair verb.
 
-⛔ **Why a generator verb and not a data edit.** `gk-data/packs/fusion/data/seed/items/base-types/**` is seedsmith
+⛔ **Why a generator verb and not a data edit.** `gk-data/packs/sunpetal/data/seed/items/base-types/**` is seedsmith
 OUTPUT (every file carries `_meta.model`). Hand-editing a row's `implicit.family` to satisfy D11
 would fork the corpus from its generator — the next run reverts it and the run ledger stops
 describing the file (AGENTS.md / CLAUDE.md hard rule; `gk-core/scripts/guard-generated-seed.py` blocks it).

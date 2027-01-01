@@ -48,7 +48,7 @@ public sealed record FamilyExpandManifest(
     public const string GeneratorName = "FamilyExpandGen";
     public const string RefusalPolicy = "reconcile-on-check";
 
-    // The manifest lives below gk-data/packs/fusion/data/seed/atoms, and several content tests deliberately feed every
+    // The manifest lives below gk-data/packs/sunpetal/data/seed/atoms, and several content tests deliberately feed every
     // *.json below that root through AtomSeedFile instead of first applying SeedScanner's underscore
     // exclusion. Give those existing closed-kind readers a valid, deliberately empty seed envelope:
     // `affix` is the nearest shipped table because this generator expands authored affix families,

@@ -16,7 +16,7 @@ back through the same deterministic vote/hash logic (`finalize_candidate` -> `ca
 `canonical_dump`) -- never a live call, and never `sample_draft`/`propose_general_action` (the two
 functions in this whole module that DO call a model, per their own docstrings).
 
-Real, live repo data (`gk-data/packs/fusion/data/seed/actions/_briefs/round-1.json`, A-S1's shipped output) is used for
+Real, live repo data (`gk-data/packs/sunpetal/data/seed/actions/_briefs/round-1.json`, A-S1's shipped output) is used for
 determinism/shape/permutation tests, matching every prior action-corpus module's own fixture
 discipline this session; synthetic, in-memory briefs are used for planted violations, vote
 resolution, and the anchor/slot raises, so those tests do not depend on today's real round
@@ -187,7 +187,7 @@ class SchemaAuditTests(unittest.TestCase):
 class NoAnchorRaiseTests(unittest.TestCase):
     def test_empty_anchor_key_does_not_raise(self):
         # A-S1's own shipped shape for every general-scope brief (measured against
-        # gk-data/packs/fusion/data/seed/actions/_briefs/round-1.json): the `anchor` KEY is always present, every
+        # gk-data/packs/sunpetal/data/seed/actions/_briefs/round-1.json): the `anchor` KEY is always present, every
         # sub-field null/empty. This must be legal, or every real brief would raise.
         build_context(make_brief(), sample_index=0)
 
@@ -322,7 +322,7 @@ class AtomFamilyGlossaryTests(unittest.TestCase):
 
 
 class RealFamilyGlossaryTests(unittest.TestCase):
-    """Against the real 98-family source (`gk-data/packs/fusion/data/seed/items/affix-families/*.json`), not a fixture --
+    """Against the real 98-family source (`gk-data/packs/sunpetal/data/seed/items/affix-families/*.json`), not a fixture --
     proves the real function this fix actually ships, not just the pure rendering above."""
 
     def test_real_glossary_covers_a_real_brief_own_allowed_pool(self):
@@ -435,8 +435,8 @@ class ScopeLabelTests(unittest.TestCase):
 
 
 class RealWorkedExampleTests(unittest.TestCase):
-    """Against the real pinned brief/answer pair (`gk-data/packs/fusion/data/seed/actions/_briefs/round-1.json`
-    briefId `brief.general.general.004`, `gk-data/packs/fusion/data/seed/actions/_fixtures/general/round-1.json`
+    """Against the real pinned brief/answer pair (`gk-data/packs/sunpetal/data/seed/actions/_briefs/round-1.json`
+    briefId `brief.general.general.004`, `gk-data/packs/sunpetal/data/seed/actions/_fixtures/general/round-1.json`
     candidateId `candidate.general.003`), not a synthetic fixture -- proves the real function this
     probe actually ships, not just the pure rendering above. The answer is read from the tracked
     fixture because the pipeline's own `_candidates/` scratch is gitignored and absent from a fresh

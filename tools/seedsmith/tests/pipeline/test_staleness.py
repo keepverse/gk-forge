@@ -1,7 +1,7 @@
 """Task 2 (seedsmith-content-standard) — the shared staleness-key function, proven against a REAL
 passive-tree fixture, not synthetic data (plan's own Checkpoint 0 requirement).
 
-`gk-data/packs/fusion/data/seed/passive-tree/nodes/ferocity.json` is real, committed content whose own recorded
+`gk-data/packs/sunpetal/data/seed/passive-tree/nodes/ferocity.json` is real, committed content whose own recorded
 `_provenance.promptVersion` is `"tree-language/1"` while the current code's
 `nodegen.brief.PROMPT_VERSION` is `"tree-language/2"` — a genuinely already-stale real record,
 found by this test rather than manufactured for it. It doubles as the worked example

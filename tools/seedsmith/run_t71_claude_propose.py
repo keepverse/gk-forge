@@ -30,7 +30,7 @@ from seedsmith.adapters.effects.affix.generate_affixes import (
 )
 
 # Real eligible atom ids -> a real, considered name + bundle. Chosen for thematic coherence against
-# each atom's own real effect (read from gk-data/packs/fusion/data/seed/atoms/*.json, not guessed) and, where relevant,
+# each atom's own real effect (read from gk-data/packs/sunpetal/data/seed/atoms/*.json, not guessed) and, where relevant,
 # using the naming register the existing 2 pilot affixes already set (elemental/nature-flavored,
 # noun-phrase names). Never reuses an existing committed bundle's exact ref set.
 REASONED_DRAWS: "list[tuple[str, list[str]]]" = [

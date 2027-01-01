@@ -1,7 +1,7 @@
 """Legacy Delve event regeneration — the READ-ONLY planning half (NS13, spec-dungeon-generator-repair §8).
 
 The §8 run regenerates every committed legacy event **under its own id**: `eventPool` references in the wild
-rooms' files keep resolving (measured: `gk-data/packs/fusion/data/seed/dungeon/rooms/room.wild-air-001.json` names the four
+rooms' files keep resolving (measured: `gk-data/packs/sunpetal/data/seed/dungeon/rooms/room.wild-air-001.json` names the four
 committed `story` events), the `story` events keep their committed `chainRef` (which the legacy contract
 forces to dangle at the tail — owner ruling 2026-09-20), and the collision check must not compare an event
 against its own old name.
@@ -79,7 +79,7 @@ def plan_legacy_regen(events_dir: "Path | str | None" = None, *,
                       ids: "Sequence[str] | None" = None) -> RegenPlan:
     """Plan the run for the whole committed tree, or only for `ids`.
 
-    The batch keeps its COMMITTED ids (`gk-data/packs/fusion/data/seed/dungeon/rooms/*.json`'s `eventPool` entries, and the
+    The batch keeps its COMMITTED ids (`gk-data/packs/sunpetal/data/seed/dungeon/rooms/*.json`'s `eventPool` entries, and the
     legacy `chainRef` links between `story` events, both name them), and `existing_names` holds the names
     of every event OUTSIDE the batch — so a regenerated event is never compared against its own old name
     (spec §8) while still colliding against the rest of the tree.

@@ -5,8 +5,8 @@
 Model-free throughout — this module never calls a model, so no test needs to stub a transport.
 Determinism/shape/baseline tests run against the real, live repo data
 (`data/seed/actions/_candidates/**` when this machine has run the pipeline, else the tracked
-`gk-data/packs/fusion/data/seed/actions/_fixtures/**` minimal corpus -- see `derive._round_corpus_root`;
-`gk-data/packs/fusion/data/seed/items/affix-families/*.json` either way), matching every prior action-corpus module's own
+`gk-data/packs/sunpetal/data/seed/actions/_fixtures/**` minimal corpus -- see `derive._round_corpus_root`;
+`gk-data/packs/sunpetal/data/seed/items/affix-families/*.json` either way), matching every prior action-corpus module's own
 fixture discipline this session; synthetic in-memory rows are used for planted violations and the
 counting-rule tests, so those do not depend on today's real rounds happening to contain a case that
 exercises them.

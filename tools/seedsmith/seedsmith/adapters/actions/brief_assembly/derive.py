@@ -17,7 +17,7 @@ derive.plan_subject`'s own `avoidNeighbours` entries). Reusing `parse_candidate`
 "never assemble from unaccepted output" rule (spec §4) as a side effect: a reject/review row is a
 completely different shape (no `category`/`targetMode`/`atomFamilies`), so it fails inside
 `parse_candidate` before this module ever considers including it — the mechanism is the SAME
-closed-vocabulary parser that gated the row into `gk-data/packs/fusion/data/seed/actions/` in the first place, not a
+closed-vocabulary parser that gated the row into `gk-data/packs/sunpetal/data/seed/actions/` in the first place, not a
 second, independently-written acceptance check.
 """
 from __future__ import annotations

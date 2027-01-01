@@ -7,7 +7,7 @@ rule), id minting from a high-water mark (§1's "every id is PLANNED... the plan
 
 **Built 2026-09-07, previously deferred as needing a registry that turned out to already exist:**
 `select_planning_themes`/`allocate_event_targets`/`motif_brief_for_slot` — D1.10's own same-day
-correction found `gk-data/packs/fusion/data/seed/creatures/_registry/themes.v1.json` (904 rows today; the "84 rows" the
+correction found `gk-data/packs/sunpetal/data/seed/creatures/_registry/themes.v1.json` (904 rows today; the "84 rows" the
 original note cited was the old 84-species catalog size, unrelated to anything counted here — see
 spec-ladder-consistency-repair.md Defect 1) already shipped and wired
 into `adapters/dungeon/registries.py`'s `load_themes()`, which is what this module's own docstring

@@ -8,10 +8,10 @@ species' own committed output:
     mark_species_unique_nodes (§5.3 rule 3) -> codex-summary (§6)
 
 **A real, stated design decision, not an invented one**: the 40 generated NODES are written to the
-SAME shared `gk-data/packs/fusion/data/seed/passive-tree/nodes/<speciesId>.json` every other tree category already uses
+SAME shared `gk-data/packs/sunpetal/data/seed/passive-tree/nodes/<speciesId>.json` every other tree category already uses
 (`nodegen.emit.write_seed_document`, unchanged, category-agnostic) — species trees reuse the node
 RECORD verbatim (§1's own table), and reusing its STORAGE location too needs no new code at all.
-`gk-data/packs/fusion/data/seed/passive-tree/species/<speciesId>.json` (spec's own Project structure table) is this
+`gk-data/packs/sunpetal/data/seed/passive-tree/species/<speciesId>.json` (spec's own Project structure table) is this
 module's own NEW, small, species-SPECIFIC supplement — `codexSummary`, the resolved favour lock, and
 the marked namespace-affix node ids — never a second copy of the 40 nodes already committed above.
 
@@ -54,7 +54,7 @@ def species_metadata_document(species_id: str, resolved_cell: FavourCell,
                               codex_summary: "str | None",
                               codex_unresolved_reason: "str | None" = None,
                               codex_attempts: int = 1) -> dict:
-    """The species-metadata document `gk-data/packs/fusion/data/seed/passive-tree/species/<speciesId>.json` holds.
+    """The species-metadata document `gk-data/packs/sunpetal/data/seed/passive-tree/species/<speciesId>.json` holds.
 
     Defined ONCE, here, because two callers write it: `run_species_tree` (the resolved sentence it
     just voted) and the J9 batch driver's bounded retry (`_j9_batch_run.py`, which re-draws the

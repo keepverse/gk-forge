@@ -1,5 +1,5 @@
 """Tests for seedsmith.adapters.trees.nodegen.emit (task H1) — `nameKey` grammar; `NodeKeyRefused`,
-never sanitised; the `gk-data/packs/fusion/data/seed/passive-tree/nodes/<treeId>.json` writer.
+never sanitised; the `gk-data/packs/sunpetal/data/seed/passive-tree/nodes/<treeId>.json` writer.
 """
 from __future__ import annotations
 

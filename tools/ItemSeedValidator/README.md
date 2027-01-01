@@ -11,7 +11,7 @@ scans `src/`, so `tools/` is on the honour system and this tool stays on the rig
 ## Running it
 
 ```powershell
-dotnet run --project gk-forge/tools/ItemSeedValidator                       # defaults to gk-data/packs/fusion/data/seed/items
+dotnet run --project gk-forge/tools/ItemSeedValidator                       # defaults to gk-data/packs/sunpetal/data/seed/items
 dotnet run --project gk-forge/tools/ItemSeedValidator -- <seed root>
 dotnet run --project gk-forge/tools/ItemSeedValidator -- <seed root> --warnings-as-errors
 ```
@@ -29,7 +29,7 @@ starts.
 ## Layout it expects
 
 ```
-gk-data/packs/fusion/data/seed/items/
+gk-data/packs/sunpetal/data/seed/items/
   _registry/          core.v1.json bands.v1.json tags.v1.json themes.v1.json
                       classes.v1.json naming.v1.json  [words.v1.json] [retired-ids.json]
   base-types/         affix-families/  gems/  materials/  curves/  attributes/     (stage 1a)

@@ -1,4 +1,4 @@
-"""seedsmith.adapters.items.registries — reads `gk-data/packs/fusion/data/seed/items/_registry/*.json` fresh on every
+"""seedsmith.adapters.items.registries — reads `gk-data/packs/sunpetal/data/seed/items/_registry/*.json` fresh on every
 call. Registry facts are read, never transcribed (tasks/seedsmith-plan.md verification
 discipline) — the one exception is the allocated-partitions ledger, which is a DERIVED fact
 sourced from `gk-forge/tools/ItemSeedValidator --list-partitions` (see `_registry_snapshot/`'s own
@@ -11,7 +11,7 @@ from pathlib import Path
 
 from ...workspace_roots import owning_base  # noqa: E402
 
-# `data/seed/**` is the CONTENT PACK's tree - gk-data/packs/fusion/data/seed - and gk-forge owns the
+# `data/seed/**` is the CONTENT PACK's tree - gk-data/packs/sunpetal/data/seed - and gk-forge owns the
 # GENERATOR, not the corpus. The split left generator inputs beside their generator, so a path walked
 # up from this file lands on gk-forge and every registry read asked gk-forge/data/seed/items/_registry,
 # a directory that does not exist. Measured, not assumed: owning_base() answers for this relative path
@@ -204,7 +204,7 @@ ATOMS_DIR = _seed_root("data/seed/atoms")
 def load_atom_families() -> frozenset[str]:
     """`unique.fixedAtoms[].family` / `unique.varianceSlot.family`'s real VALIDATED vocabulary
     (spec-unique-pipeline.md §1). The one function in this module that reads OUTSIDE
-    `gk-data/packs/fusion/data/seed/items/_registry/` -- deliberately, mirroring `load_theme_keys`'s own precedent of
+    `gk-data/packs/sunpetal/data/seed/items/_registry/` -- deliberately, mirroring `load_theme_keys`'s own precedent of
     a single named exception rather than pretending the boundary is absolute: no atom-specific
     seedsmith adapter exists to own this loader instead, and `unique` is the only items kind that
     references the atom catalog by family id at all (D4.24's own finding: 144 unique anchors name
@@ -226,7 +226,7 @@ AFFIX_FAMILIES_DIR = _seed_root("data/seed/items/affix-families")
 
 def load_materialised_affix_family_ids() -> "frozenset[str]":
     """The authored affix families `FamilyExpansion.Expand` ACTUALLY materialises — authored ids
-    intersected with the families present in `gk-data/packs/fusion/data/seed/atoms/generated/**` (`gk-forge/tools/FamilyExpandGen`'s
+    intersected with the families present in `gk-data/packs/sunpetal/data/seed/atoms/generated/**` (`gk-forge/tools/FamilyExpandGen`'s
     committed output).
 
     ⛔ **Why this is not `load_authored_affix_family_ids()`.** That loader returns every authored
@@ -252,10 +252,10 @@ def load_materialised_affix_family_ids() -> "frozenset[str]":
 
 
 def load_authored_affix_family_ids() -> "frozenset[str]":
-    """Every family id actually AUTHORED in `gk-data/packs/fusion/data/seed/items/affix-families/*.json` — the set a
+    """Every family id actually AUTHORED in `gk-data/packs/sunpetal/data/seed/items/affix-families/*.json` — the set a
     unique's `fixedAtoms[]`/`varianceSlot` family can reference and have it actually RESOLVE
     (`ReferenceCheck.ResolveReference` looks it up in `ctx.ById`, populated from authored entries),
-    unlike `load_atom_families()`'s broader runtime atom catalog under `gk-data/packs/fusion/data/seed/atoms/**` (which
+    unlike `load_atom_families()`'s broader runtime atom catalog under `gk-data/packs/sunpetal/data/seed/atoms/**` (which
     names many families no items-side content has authored yet — this repo's own prior finding,
     "144 unique anchors name 68 atom families, the real catalog has only 28"). A repair that offers
     a runtime-catalog-only family as a replacement mints a NEW `ReferenceUnresolved` finding instead
@@ -273,10 +273,10 @@ def load_authored_affix_family_ids() -> "frozenset[str]":
 
 def load_atom_family_frames() -> "dict[str, frozenset[str]]":
     """familyId -> the frames that family may sit on, read from
-    `gk-data/packs/fusion/data/seed/items/affix-families/*.json`'s own `frames` array -- the EXACT source
+    `gk-data/packs/sunpetal/data/seed/items/affix-families/*.json`'s own `frames` array -- the EXACT source
     `UniqueFrameCheck.cs` checks a unique's `fixedAtoms[].family`/`varianceSlot.family` against
     (ssot-uniques.md §3.5's physics carve-out: "a channel that only exists on the other side" is a
-    dead line, not a daring one). Deliberately NOT `gk-data/packs/fusion/data/seed/atoms/**`
+    dead line, not a daring one). Deliberately NOT `gk-data/packs/sunpetal/data/seed/atoms/**`
     (`load_atom_families()`'s own source) -- that answers a different question, "does this family
     exist in the real atom catalog", not "which frames can it sit on". A family absent from this
     map has no frame restriction, matching the C# check's own "a family with no frames list ... is

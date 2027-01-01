@@ -4,7 +4,7 @@
 pipeline scores a species' *traits* against the closed 14-member `CreatureTraitCatalog` pool
 (`TRAIT_POOL` in `catalog.py`, and `_TRAIT_CATEGORY` in `derive.py`). That was correct when the
 roster was the 84-row `CreatureSpeciesCatalog.Generated.cs`, whose `TraitPool` arrays held those
-exact 14 ids. The roster is now the live seed folder (`gk-data/packs/fusion/data/seed/creatures/species/**/*.json`), whose
+exact 14 ids. The roster is now the live seed folder (`gk-data/packs/sunpetal/data/seed/creatures/species/**/*.json`), whose
 `traits` field is **open, free-form flavor text** — measured 2026-09-11: **2,312 distinct tokens**
 across 904 species, of which exactly **one** (`guardian`, once) is a closed-pool member. Every
 other species therefore contributed **zero** trait signal, and the derivation collapsed: 673 of 904
@@ -20,7 +20,7 @@ vocabulary the live seed does not speak.
 
 **Why this reads the frozen `.cs` rather than a committed JSON projection.** There is no committed
 artifact carrying the curated pool — the curation runs in C# at snapshot-build time and is never
-written to `gk-data/packs/fusion/data/generated/`. The two inputs it needs are both frozen and committed:
+written to `gk-data/packs/sunpetal/data/generated/`. The two inputs it needs are both frozen and committed:
 `CreatureSpeciesLegacyTraitPoolOverlap.Generated.cs` (its own header: "Never regenerated from that
 source again — it is gone. This file is now itself the frozen source of truth for this one-time
 port.") and the FNV-1a fallback algorithm. `catalog.py` already establishes the precedent of

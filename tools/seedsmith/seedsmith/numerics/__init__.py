@@ -1,7 +1,7 @@
 """seedsmith.numerics — resolves bands to magnitudes (spec-numerics.md). P1's home: a model never
 picks a number, and no number is ever stored in a seed file.
 
-Depends on `adapter.channels()`, not on `gk-data/packs/fusion/data/seed/items/` directly (spec-foundation §7.1, B2) —
+Depends on `adapter.channels()`, not on `gk-data/packs/sunpetal/data/seed/items/` directly (spec-foundation §7.1, B2) —
 the locked SHAPE constants below (`MAGNITUDE_RATIO`, band width, `DURATION_RATIO`) are transcribed
 once from `bands.v1.json`'s `tierScaling` block, with citation, exactly like
 `adapters.items.channels` transcribes `BattleRuleset`; this module never opens that file itself,

@@ -11,7 +11,7 @@ using FusionRpg.Core.Workspace;
 namespace FusionRpg.TreeBinder.Tests;
 
 /// <summary>Task D2 (and its 2026-09-07 real-corpus fix) — `ReportWriter` (gk-forge/tools/TreeBinder), the
-/// binder's own committed run output (`gk-data/packs/fusion/data/generated/passive-tree/&lt;treeId&gt;.json`). Proves the
+/// binder's own committed run output (`gk-data/packs/sunpetal/data/generated/passive-tree/&lt;treeId&gt;.json`). Proves the
 /// shape is BOTH the original audit trail (verdict, total unspent budget, bound atoms, refused slots)
 /// AND the real `tree-catalog` `TreeRecord`/`NodeRecord` shape `PassiveTreeCatalogLoader` actually
 /// reads — the gap a real live-boot proof found: nothing had ever written a catalog document this
@@ -271,7 +271,7 @@ public class ReportWriterTests
     public void The_real_ferocity_seeds_name_and_flavor_round_trip_through_PassiveTreeCatalogLoader()
     {
         // Task 14's own real proof, end to end: the exact real content committed in
-        // gk-data/packs/fusion/data/seed/passive-tree/nodes/ferocity.json survives ReportWriter -> the generated catalog
+        // gk-data/packs/sunpetal/data/seed/passive-tree/nodes/ferocity.json survives ReportWriter -> the generated catalog
         // JSON -> PassiveTreeCatalogLoader -> NodeRecord, unchanged.
         var bound = new BoundNode("skill.ferocity-def-t1-n0", new[]
         {

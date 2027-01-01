@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 from typing import Mapping
 
-#: `gk-data/packs/fusion/data/generated/creatures/_fusion-recipes.json` — underscore-prefixed, ONE committed file (spec §4:
+#: `gk-data/packs/sunpetal/data/generated/creatures/_fusion-recipes.json` — underscore-prefixed, ONE committed file (spec §4:
 #: recipes are far smaller than a full species stat block, so `species-generator`'s
 #: one-file-per-species shape is the wrong precedent here — `redistribution-plan`'s single-file
 #: shape is the right one).

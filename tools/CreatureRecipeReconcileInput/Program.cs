@@ -20,7 +20,7 @@ using FusionRpg.Data;
 // place: CreatureRecipeCatalog.cs).
 //
 // Usage: dotnet run --project gk-forge/tools/CreatureRecipeReconcileInput -- [--seed <dir>] [--max-rungs <n>]
-//   --seed       default: gk-data/packs/fusion/data/seed/creatures/species, found by walking up from the working directory
+//   --seed       default: gk-data/packs/sunpetal/data/seed/creatures/species, found by walking up from the working directory
 //   --max-rungs  how many POPULATED rungs below a deficit output to include (default 3, spec §2)
 //
 // Output: one JSON object to stdout (see the record types below for the exact shape). Exit 2 on a

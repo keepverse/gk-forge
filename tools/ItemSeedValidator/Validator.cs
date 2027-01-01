@@ -31,7 +31,7 @@ public static class Validator
     /// <summary>
     /// species-gear-chain T34 (manager finding, 2026-09-20): `_meta.kind` values that mark a file as
     /// GENERATED REGISTRY output — a closed catalog of ids a tool minted (here, the deterministic
-    /// trophy planner's `gk-data/packs/fusion/data/seed/items/materials/trophy-registry.json`, 3600 rows), never authored
+    /// trophy planner's `gk-data/packs/sunpetal/data/seed/items/materials/trophy-registry.json`, 3600 rows), never authored
     /// seed content. It has no `id`/`nameKey`/`name` per row and no top-level `kind`/`schemaVersion`
     /// (seed-contract.md §9 is an AUTHORED-entry contract; this is a flat id list), so scanning it
     /// through <see cref="Checks.OwnershipCheck"/> read every `slot` integer as an author-typed

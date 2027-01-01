@@ -4,11 +4,11 @@ using FusionRpg.Data;
 using FusionRpg.Data.Seed;
 using FusionRpg.Tools.AtomImporter;
 
-// The seed importer (E14a). Reads gk-data/packs/fusion/data/seed/**.json, validates everything, and writes it in one
+// The seed importer (E14a). Reads gk-data/packs/sunpetal/data/seed/**.json, validates everything, and writes it in one
 // transaction — or writes nothing and says why.
 //
 // Usage: dotnet run --project gk-forge/tools/AtomImporter -- [seed root] [--db <dir>] [--check] [--validate]
-//        seed root   default: gk-data/packs/fusion/data/seed, found by walking up from the working directory
+//        seed root   default: gk-data/packs/sunpetal/data/seed, found by walking up from the working directory
 //        --db        default: $FUSIONRPG_DATA, else dist/FusionRpg.Server/data beside the repo root
 //        --check     validate against the real catalog and roll back — writes nothing
 //        --validate  also run E14b's content checks (lint + power drift) over the imported batch

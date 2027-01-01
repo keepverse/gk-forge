@@ -8,7 +8,7 @@ public sealed record AtomVocabMirror(
     IReadOnlyList<(string Id, bool Authorable)> Triggers);
 
 /// <summary>
-/// Whether `gk-data/packs/fusion/data/seed/passive-tree/vocabulary.json` still agrees with the shipped
+/// Whether `gk-data/packs/sunpetal/data/seed/passive-tree/vocabulary.json` still agrees with the shipped
 /// <see cref="AttachPoint"/> enum, <see cref="AtomKindRegistry"/> and <see cref="AtomTriggers"/>
 /// (task A3) — 9 attach points, 18 kinds, 13 triggers (11 authorable — `OnGranted`/`OnRemoved` are
 /// runtime lifecycle states, never authorable, per `AtomTriggers.Lifecycle`'s own doc comment).

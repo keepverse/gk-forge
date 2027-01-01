@@ -220,7 +220,7 @@ public static class SeedFixture
         """;
 
     /// <summary>A complete, conforming `item-category` file — item-seed-regen coordinator item 3
-    /// (2026-09-20). Real shape transcribed from `gk-data/packs/fusion/data/seed/items/_seed/item-category.v1.json`:
+    /// (2026-09-20). Real shape transcribed from `gk-data/packs/sunpetal/data/seed/items/_seed/item-category.v1.json`:
     /// no `id`/`nameKey`/`name` at all, `categoryId` is the row's own identity field.</summary>
     public static string ItemCategoryFile(params string[] entries) => $$"""
     {
@@ -249,7 +249,7 @@ public static class SeedFixture
         """;
 
     /// <summary>A complete, conforming `rare-name-words` file — item-seed-regen coordinator item 3
-    /// (2026-09-20). Real shape transcribed from `gk-data/packs/fusion/data/seed/items/rare-names/rare-names.json`: `id`
+    /// (2026-09-20). Real shape transcribed from `gk-data/packs/sunpetal/data/seed/items/rare-names/rare-names.json`: `id`
     /// present, but no `nameKey`/`name`.</summary>
     public static string RareNameWordsFile(params string[] entries) => $$"""
     {

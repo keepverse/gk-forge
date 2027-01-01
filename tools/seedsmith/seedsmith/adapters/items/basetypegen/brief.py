@@ -65,7 +65,7 @@ def load_partition_context(role: str, frame: str, band: str, *,
                            core_path: "Path | None" = None,
                            classes_path: "Path | None" = None) -> PartitionContext:
     """Reads the real, current partition file for `(role, frame, band)` if one already exists
-    (`gk-data/packs/fusion/data/seed/items/base-types/{frame}-{role}-{band}.json`), and the role's closed vocabularies
+    (`gk-data/packs/sunpetal/data/seed/items/base-types/{frame}-{role}-{band}.json`), and the role's closed vocabularies
     fresh from the registries. A partition with no shipped file yet is legal — `existing_ids` and
     `existing_names` are simply empty, and `emit.next_entry_id` starts the sequence at 1."""
     if frame not in tuning.FRAMES:

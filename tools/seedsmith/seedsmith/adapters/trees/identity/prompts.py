@@ -25,7 +25,7 @@ def build_identity_context(
     sample_nodes: "Sequence[tuple[str, str]]",
 ) -> "dict[str, Any]":
     """`sample_nodes`: up to 6 real `(name, flavor)` pairs from the tree's OWN already-generated
-    nodes (`gk-data/packs/fusion/data/seed/passive-tree/nodes/<treeId>.json`) — the tree's own real content is what
+    nodes (`gk-data/packs/sunpetal/data/seed/passive-tree/nodes/<treeId>.json`) — the tree's own real content is what
     grounds this brief, mirroring `build_codex_context`'s own "read the anchor's real fields,
     never invent" discipline."""
     return {

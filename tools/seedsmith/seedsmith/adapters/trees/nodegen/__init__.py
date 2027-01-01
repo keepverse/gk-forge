@@ -12,13 +12,13 @@ wired, which later task closes the gap:
 | module | side | what it owns |
 |---|---|---|
 | `tuning` | deterministic | thin re-export of A2's `passive-tree-targets.v2.json` parser — one loader, not two |
-| `vocab` | deterministic | the affix pick vocabulary (98 families, 3 tag values), **counted** fresh from `gk-data/packs/fusion/data/seed/items/affix-families/` |
+| `vocab` | deterministic | the affix pick vocabulary (98 families, 3 tag values), **counted** fresh from `gk-data/packs/sunpetal/data/seed/items/affix-families/` |
 | `quota` | the boundary | axis-marginal apportionment via the shared `largest_remainder_count`, PLUS (task H3) the per-slot cell walk, hard-constraint override and step-5 return-to-pool rebalance (spec §4.2 steps 4-5 / spec-tree-plan.md §8), refusing an overdrawn cell (`OverdrawnQuota`) rather than rebalancing it silently; `quota_for_plan`/`permitted_ids_for_cell` wire a real `plan_read.TreePlan` straight through |
 | `plan_read` | deterministic | reads `tree-plan`'s committed plan for one tree; refuses an unfilled hole rather than defaulting |
 | `brief` | the boundary | the per-node §6.2 brief text; permutation seeded from ``nodeId|field|sampleIndex``, reusing `creatures.anchor.permute.order_for` |
 | `schema` | the boundary | the closed-enum §6.3 response schema, `audit_schema`-clean by construction; `schema_for_call` fills the enum per call |
 | `run` | the boundary | `plan_run` (H1) over one tree's committed plan → `RunPlan{subjects, held, already_done}`, plus H2's real gate runner on top: `generate_node` (one node — base call, the `affixIds` vote, persist-time re-gate) and `run_language_stage` (a whole tree, idempotent, byte-identical on a forced rerun) |
-| `emit` | the boundary | writes `gk-data/packs/fusion/data/seed/passive-tree/nodes/<treeId>.json`; refuses a malformed `nameKey` or a within-tree id collision rather than sanitising one; composes `printedText` (task H3) from the accepted response's own `exclusion` object |
+| `emit` | the boundary | writes `gk-data/packs/sunpetal/data/seed/passive-tree/nodes/<treeId>.json`; refuses a malformed `nameKey` or a within-tree id collision rather than sanitising one; composes `printedText` (task H3) from the accepted response's own `exclusion` object |
 | `dedup` | deterministic | local exact Jaccard over TIER SIBLINGS (never the shared MinHash — same over-report defect `items/setgen/dedup.py` measured) |
 | `exclusion` | deterministic | the form ladder and `propertyKeys` membership against the plan's own `propertyVocabulary`; `compose_printed_text` (task H3) makes "both sides name the same winner" a property of a pure `(form, propertyKeys, role)` template rather than a runtime cross-node check — the real cross-node CENSUS is `tree-review`'s (spec-tree-review.md §6.4 rule 2), not this stage's |
 | `verdict` | deterministic | wraps A2's `GATING_METRICS`/`missing_thresholds` with the `items/setgen/verdict.py`-shaped `RunReport`; H2 adds `hard_gate_ids`/`assert_exactly_one_hard_gate` (§7.1, read off a real `MetricRegistry`, never off `GATING_METRICS`); the real corpus metrics that feed it are H4's `metrics/passive_tree.py` |

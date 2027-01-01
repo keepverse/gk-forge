@@ -1,20 +1,20 @@
 """seedsmith.adapters.actions.generate_distribution_planner — A-S1 "Engine 1"'s entrypoint
 (spec-distribution-planner.md). Reads:
 
-    gk-data/packs/fusion/data/seed/actions/_generated/role-lean.json       (A-S0 — species anchor + family membership)
-    gk-data/packs/fusion/data/seed/creatures/species/**/*.json                      (live species and family fields)
-    gk-data/packs/fusion/data/seed/actions/type-weights.json                (A-T1 — categoryMilli/targetModeMilli/...)
+    gk-data/packs/sunpetal/data/seed/actions/_generated/role-lean.json       (A-S0 — species anchor + family membership)
+    gk-data/packs/sunpetal/data/seed/creatures/species/**/*.json                      (live species and family fields)
+    gk-data/packs/sunpetal/data/seed/actions/type-weights.json                (A-T1 — categoryMilli/targetModeMilli/...)
     gk-core/data/tuning/action-rungs.v4.json                   (the 10-row rung table)
     gk-core/data/tuning/action-corpus-run.v1.json              (this module's OWN new tuning file)
     gk-core/data/tuning/action-dedup.v1.json                   (A-S3's -- read, never written; MISSING in
                                                           this checkout, see distribution_planner/
                                                           tuning.py's own docstring for the default)
-    gk-data/packs/fusion/data/seed/items/affix-families/*.json              (the 98-family namespace)
-    gk-data/packs/fusion/data/seed/actions/pairings.json                    (read-only; 0 real hits today, see §2)
+    gk-data/packs/sunpetal/data/seed/items/affix-families/*.json              (the 98-family namespace)
+    gk-data/packs/sunpetal/data/seed/actions/pairings.json                    (read-only; 0 real hits today, see §2)
 
 and writes, through the A-C1 envelope:
 
-    gk-data/packs/fusion/data/seed/actions/_briefs/round-1.json             kind: "action-brief"
+    gk-data/packs/sunpetal/data/seed/actions/_briefs/round-1.json             kind: "action-brief"
 
 **Zero model calls** — every value here is read from a shipped table or derived from one; the
 `--dry-run` flag previews the summary without writing, and `--full` alone never authorizes a full

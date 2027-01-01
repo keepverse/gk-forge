@@ -1,7 +1,7 @@
 """The two tier ladders' declaring reads (tier-propagation-contract T-2).
 
 T-2 bans restating a ladder's ids in code. The rarity ladder's declaring file is
-`gk-data/packs/fusion/data/seed/rarity/ladder.v1.json` (entries carry `id` + `ordinal`; its own `_meta.sourceRef`
+`gk-data/packs/sunpetal/data/seed/rarity/ladder.v1.json` (entries carry `id` + `ordinal`; its own `_meta.sourceRef`
 cites ssot-rarity.md §3.3) and the threat ladder's is the CURRENT published
 `data/tuning/creature-threat.v{n}.json` (`thresholds` carry `rung` + `id`). Every seedsmith module
 reads the ladders from here — never a transcribed tuple — so a widening touches the declaring
@@ -41,7 +41,7 @@ from .workspace_roots import content_root, core_root
 #: That is the failure this fixes, and it was invisible for the same reason fourteen check wrappers
 #: were: the wrappers were reporting green without running, so nothing had asked this module for a
 #: rarity rung since the split. The docstring one line below already named the post-split path
-#: (`gk-data/packs/fusion/data/seed/rarity/ladder.v1.json`) while the code above it still walked up
+#: (`gk-data/packs/sunpetal/data/seed/rarity/ladder.v1.json`) while the code above it still walked up
 #: from gk-forge - the same docstring-right/code-stale shape as prove_actor_hud_live.py's WEB_DIR.
 #:
 #: `REPO_ROOT` SURVIVES, and it now means gk-core rather than gk-forge.
@@ -69,7 +69,7 @@ def _read_ids(path: Path, rows_key: str, order_key: str, id_key: str) -> "tuple[
 
 
 def rarity_ladder() -> "tuple[str, ...]":
-    """The ten rarity rung ids, weakest first — `gk-data/packs/fusion/data/seed/rarity/ladder.v1.json` order."""
+    """The ten rarity rung ids, weakest first — `gk-data/packs/sunpetal/data/seed/rarity/ladder.v1.json` order."""
     return _read_ids(RARITY_LADDER_FILE, "entries", "ordinal", "id")
 
 

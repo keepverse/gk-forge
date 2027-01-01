@@ -83,7 +83,7 @@ def load_family_roster_or_pending(seed_root: "Path | None" = None) -> "tuple[tup
     is `True` only when the mirror file itself is missing (a malformed one still raises, same as
     every other roster read, since that is a real data defect and not a declared absence).
 
-    Reads `gk-data/packs/fusion/data/seed/creatures/_registry/families.v1.json`'s `families` map, keyed by canonical key —
+    Reads `gk-data/packs/sunpetal/data/seed/creatures/_registry/families.v1.json`'s `families` map, keyed by canonical key —
     the same registry the creature program already ships (19 entries as of 2026-09)."""
     root = _seed_root(seed_root)
     path = root / "creatures" / "_registry" / "families.v1.json"

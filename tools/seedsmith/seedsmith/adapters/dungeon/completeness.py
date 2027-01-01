@@ -8,11 +8,11 @@ Two real, separate gaps this module closes — both confirmed by reading the cod
    (`corpus/model.py:183-186`: `if not kind or not isinstance(raw_entries, list): continue`).
    Dungeon's own `emit.py` docstring states the deliberate opposite convention: "One object per
    file... unlike the creatures anchor's per-family list" (`emit.py:1-5`) — every real file under
-   `gk-data/packs/fusion/data/seed/dungeon/<dir>/*.json` (bar each directory's own `_index.json`) IS one bare entry
+   `gk-data/packs/sunpetal/data/seed/dungeon/<dir>/*.json` (bar each directory's own `_index.json`) IS one bare entry
    object, no `kind`/`entries` wrapper. So `Corpus.load()` silently skips every dungeon file today:
    registering a `CompletenessSpec` for dungeon alone would be reachable in the registry and inert
    in practice, because `ctx.corpus.by_kind("dungeon-event")` would return `[]` even against the
-   real, full `gk-data/packs/fusion/data/seed/dungeon` root. `load_dungeon_corpus` below is dungeon's OWN local corpus
+   real, full `gk-data/packs/sunpetal/data/seed/dungeon` root. `load_dungeon_corpus` below is dungeon's OWN local corpus
    builder — it reuses the real `Corpus`/`Entry` classes UNCHANGED (`content-completeness-core`'s
    own boundary: a shared module is never edited for one domain's storage convention) and walks the
    one-object-per-file directories per `kinds.KINDS`'s own `directory -> kind` map.
@@ -49,7 +49,7 @@ DUNGEON_EVENT_KIND = "dungeon-event"
 
 #: `kinds.py`'s own per-kind id field name — each is `f"{namespace}Id"` except the one kind whose
 #: own identity IS a cross-corpus reference (`dungeon-supply-ext`'s `consumableRef`, confirmed by
-#: reading a real committed file: `gk-data/packs/fusion/data/seed/dungeon/supplies/consumable.k1-001.json` has no
+#: reading a real committed file: `gk-data/packs/sunpetal/data/seed/dungeon/supplies/consumable.k1-001.json` has no
 #: `supply-extId` field at all, only `consumableRef`).
 _ID_FIELD_BY_KIND: "dict[str, str]" = {
     "dungeon-domain": "domainId",
@@ -63,7 +63,7 @@ _ID_FIELD_BY_KIND: "dict[str, str]" = {
 
 
 def load_dungeon_corpus(root: Path) -> Corpus:
-    """Read every real dungeon seed file under `root` (e.g. `gk-data/packs/fusion/data/seed/dungeon`) into a `Corpus`,
+    """Read every real dungeon seed file under `root` (e.g. `gk-data/packs/sunpetal/data/seed/dungeon`) into a `Corpus`,
     bridging the one-object-per-file convention `corpus.model.Corpus.load()` cannot parse (see the
     module docstring's finding 1). `_index.json` is an id->filename lookup table, never content —
     skipped by name, matching `emit.write_index`'s own contract for what it writes."""

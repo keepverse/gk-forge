@@ -5,7 +5,7 @@ passive-tree nodes that named the now-retired `progression.bonus.atk` channel as
 Mirrors `recipegen.migrate_legacy_shards`'s own shape exactly (detect / fix / apply-to-real-corpus /
 CLI), the established pattern for "a mechanical id rewrite over an already-committed corpus, no
 model call, no prompt involved" (that module's own `main()` docstring). The one real difference:
-that corpus is ONE file; this one is 16 tree-scoped files under `gk-data/packs/fusion/data/seed/passive-tree/nodes/`, so
+that corpus is ONE file; this one is 16 tree-scoped files under `gk-data/packs/sunpetal/data/seed/passive-tree/nodes/`, so
 `apply_to_real_corpus` walks the whole directory rather than taking one path.
 
 **Never a re-quota.** `quota.quota_for_plan` draws `channelFamily` from a weighted pool sized by
@@ -100,7 +100,7 @@ def migrate_retired_quota_cells(doc: "Mapping[str, Any]") -> "tuple[dict, list[R
 
 
 def apply_to_tree_file(path: Path) -> "list[RetiredQuotaCellHit]":
-    """Read one `gk-data/packs/fusion/data/seed/passive-tree/nodes/<treeId>.json`, migrate, and — only if anything
+    """Read one `gk-data/packs/sunpetal/data/seed/passive-tree/nodes/<treeId>.json`, migrate, and — only if anything
     changed — write back via `canonical_json_bytes` (the SAME writer `nodegen.emit.write_seed_document`
     uses), so an untouched tree is byte-for-byte identical and a touched one keeps the shipped
     formatting exactly. `_provenance` (including `planHash`, a hash of the GENERATING plan, not of
@@ -116,7 +116,7 @@ def apply_to_tree_file(path: Path) -> "list[RetiredQuotaCellHit]":
 
 def apply_to_real_corpus(nodes_dir: "Path | None" = None) -> "dict[str, list[RetiredQuotaCellHit]]":
     """Walks every `*.json` under `nodes_dir` (default: the real shipped
-    `gk-data/packs/fusion/data/seed/passive-tree/nodes/`), fixing each in place. Returns `{treeId: [hit, ...]}` for
+    `gk-data/packs/sunpetal/data/seed/passive-tree/nodes/`), fixing each in place. Returns `{treeId: [hit, ...]}` for
     every tree that had at least one retired cell — a tree with none is simply absent from the
     result (and left byte-for-byte untouched on disk), the same "clean corpus, no rewrite at all"
     guarantee `apply_to_tree_file` gives per file."""
@@ -132,7 +132,7 @@ def apply_to_real_corpus(nodes_dir: "Path | None" = None) -> "dict[str, list[Ret
 def main(argv=None) -> int:
     """`python -m seedsmith.adapters.trees.nodegen.migrate_retired_atk [--check]`.
 
-    Default: apply the fix to the real shipped `gk-data/packs/fusion/data/seed/passive-tree/nodes/` corpus. `--check`:
+    Default: apply the fix to the real shipped `gk-data/packs/sunpetal/data/seed/passive-tree/nodes/` corpus. `--check`:
     report only, exit 1 if any retired cell is found, 0 if the corpus is already clean — for
     CI/pre-flight use (mirrors `migrate_legacy_shards.main`'s own `--check` contract)."""
     import argparse

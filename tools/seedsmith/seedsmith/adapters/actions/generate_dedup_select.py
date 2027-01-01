@@ -4,7 +4,7 @@ Reads:
     <candidates>                                        A-S4's accepted output for this round,
                                                           an A-C1 `action-seed` envelope -- path
                                                           supplied by the caller, see below
-    gk-data/packs/fusion/data/seed/actions/ (excluding `_rounds/`)            the already-accepted corpus, via A-C1's
+    gk-data/packs/sunpetal/data/seed/actions/ (excluding `_rounds/`)            the already-accepted corpus, via A-C1's
                                                           own `load_committed` (`../load.py`)
     gk-core/data/tuning/action-dedup.v1.json                     this module's OWN tuning file (k,
                                                           similarityThresholdMilli, t2FieldDistance)

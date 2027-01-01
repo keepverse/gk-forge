@@ -2,8 +2,8 @@
 (spec-characteristic-pool.md). Reads the committed, offline inputs spec §2 names and writes both
 of this module's two outputs through A-C1's envelope:
 
-    gk-data/packs/fusion/data/seed/actions/_generated/role-lean.json          kind: "action-role-lean"
-    gk-data/packs/fusion/data/seed/actions/_generated/characteristic-pool.json kind: "action-characteristic-pool"
+    gk-data/packs/sunpetal/data/seed/actions/_generated/role-lean.json          kind: "action-role-lean"
+    gk-data/packs/sunpetal/data/seed/actions/_generated/characteristic-pool.json kind: "action-characteristic-pool"
 
 Lives one level above `characteristic_pool/` (rather than inside it) for the same reason
 `generate_motifs.py` sits beside `motifs.py` rather than inside a `motifs/` package: the

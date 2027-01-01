@@ -117,7 +117,7 @@ public static class RoleFamilyCheck
     /// surviving hybrid-core hosts while every other `sense`-legal family sits at 3.
     ///
     /// <para>The relocation table is DERIVED (`_meta.source`: "computed from
-    /// gk-data/packs/fusion/data/seed/items/affix-families/**"), so its completeness is a corpus fact, not an authoring
+    /// gk-data/packs/sunpetal/data/seed/items/affix-families/**"), so its completeness is a corpus fact, not an authoring
     /// choice — which makes it checkable rather than a matter of taste. Same `isLikelyFullSweep` guard
     /// as above: a scoped run loads a handful of families and must not be told its own partial corpus
     /// is missing rows.</para>

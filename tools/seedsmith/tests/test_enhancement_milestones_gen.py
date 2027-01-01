@@ -4,7 +4,7 @@
 Three groups:
 1. Vocabulary/schema/emit unit tests — the closed op/channel vocabularies, id/slug minting.
 2. Real-corpus regression tests — assertions made directly against the shipped
-   `gk-data/packs/fusion/data/seed/items/enhancement-milestones/milestones.json`, not a fixture, so a drift in the real
+   `gk-data/packs/sunpetal/data/seed/items/enhancement-milestones/milestones.json`, not a fixture, so a drift in the real
    data is caught here.
 3. Harness integration tests — `RunLedger` resume/reconcile/overwrite wired through this module's
    own `run.py`, all against a `tmp_path` ledger/corpus, never the real repo files.

@@ -14,7 +14,7 @@ CHEAPER instrument, not a model-based one: this is mechanically checkable, so it
 
 ⛔ **The second, opposite defect this now also exists for (found 2026-09-08, `seedsmith-content-
 standard` audit).** A committed dungeon event
-(`gk-data/packs/fusion/data/seed/dungeon/events/event.bargain-creature.allpeater-001.json`) has real, shipped English
+(`gk-data/packs/sunpetal/data/seed/dungeon/events/event.bargain-creature.allpeater-001.json`) has real, shipped English
 motifs, yet its own `flavor` field contains stray Chinese fragments mid-English-sentence — the
 ORIGINAL check's own guard clause (`if not motifs or not any(<the CJK range>.search(m) for m in
 motifs): return []` — the range itself was removed by `script-check`, NS7) cannot see this, because it only ever fires when the subject's own INPUT motifs are

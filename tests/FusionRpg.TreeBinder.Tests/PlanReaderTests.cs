@@ -219,7 +219,7 @@ public class ReadPlanNodesWithSeedTests
     public void The_real_committed_ferocity_seed_overlays_its_own_real_name_and_flavor()
     {
         // The real proof Task 14 asks for: an actual committed node from
-        // gk-data/packs/fusion/data/seed/passive-tree/nodes/ferocity.json round-trips through ReadPlanNodesWithSeed with
+        // gk-data/packs/sunpetal/data/seed/passive-tree/nodes/ferocity.json round-trips through ReadPlanNodesWithSeed with
         // its exact real content, not a hand-typed stand-in.
         var repoRoot = FindRepoRoot();
         var seedJson = File.ReadAllText(Path.Combine(KeepverseRoots.Content(), "data", "seed", "passive-tree",

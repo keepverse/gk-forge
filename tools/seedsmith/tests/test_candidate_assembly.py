@@ -6,7 +6,7 @@ for its own `ByteIdenticalToRealRound1Tests`:
   real A-P1/A-P2 round-row (`entry_for`'s own shape) and a real A-S1 brief
   (`distribution_planner.derive.plan_subject`'s own shape).
 - `RealContentTests` reads the actual, real accepted candidates from this session's own smoke batch
-  (`data/seed/actions/_candidates/{general,family}/round-1.json`, `gk-data/packs/fusion/data/seed/actions/_briefs/
+  (`data/seed/actions/_candidates/{general,family}/round-1.json`, `gk-data/packs/sunpetal/data/seed/actions/_briefs/
   round-1.json`) and proves all four ("Brace"/"Kinetic Repulsion"/"Fickle Decay"/"Undead Volley")
   reach a real, gated, well-shaped `action-seed` row through this module alone -- the actual proof
   the gap this module exists to close is closed, not a synthetic stand-in for it.

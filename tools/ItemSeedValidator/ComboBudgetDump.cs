@@ -55,7 +55,7 @@ public static class ComboBudgetDump
         var strainSplice = StrainSpliceTuning.Parse(
             File.ReadAllText(LatestRevision(tuningDir, "strain-splice")), sockets);
 
-        // Atoms and the rarity ladder through the importer's own reader: `gk-data/packs/fusion/data/seed/atoms/**` carries
+        // Atoms and the rarity ladder through the importer's own reader: `gk-data/packs/sunpetal/data/seed/atoms/**` carries
         // the generated rows and `data/seed/rarity/ladder.v{n}.json` the ten rungs.
         var collected = AtomSeedFile.Collect(
             SeedFiles(Path.Combine(seedDir, "atoms")).Concat(SeedFiles(Path.Combine(seedDir, "rarity"))));
@@ -241,8 +241,8 @@ public static class ComboBudgetDump
         _ => throw new ArgumentOutOfRangeException(nameof(lever), lever, null),
     };
 
-    /// <summary>The seed root's grandparent: `gk-data/packs/fusion/data/seed/items` → the repo root (tuning lives in
-    /// `gk-core/data/tuning`, the atom and rarity seeds in `gk-data/packs/fusion/data/seed`).</summary>
+    /// <summary>The seed root's grandparent: `gk-data/packs/sunpetal/data/seed/items` → the repo root (tuning lives in
+    /// `gk-core/data/tuning`, the atom and rarity seeds in `gk-data/packs/sunpetal/data/seed`).</summary>
     static string RepoRootOf(string seedRoot)
     {
         var data = Directory.GetParent(seedRoot)?.Parent

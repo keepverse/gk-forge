@@ -91,7 +91,7 @@ def test_truncated_dump_refuses_never_asks(tmp_path: Path):
 
 def test_hash_matches_the_real_committed_dump():
     # No fixture — this module's hash algorithm must agree byte-for-byte with the C#
-    # DumpWriter.ComputeContentHash that actually wrote gk-data/packs/fusion/data/seed/creatures/_dump.
+    # DumpWriter.ComputeContentHash that actually wrote gk-data/packs/sunpetal/data/seed/creatures/_dump.
     result = check_2_dump_is_current(DEFAULT_DUMP_DIR)
     assert result.ok is True, result
 

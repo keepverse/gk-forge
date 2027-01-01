@@ -6,7 +6,7 @@
 non-excluded species has exactly `perSpecies` ids, every family exactly `perFamily`; scope keys join
 back; ids are unique; no scope outside `{species, family}`; totals are PRINTED by `run.py`, never
 asserted here as a literal — `RealCorpusReconciliationTests` proves this against the real, committed
-`gk-data/packs/fusion/data/seed/items/materials/trophy-registry.json` by re-deriving the expected counts from the same
+`gk-data/packs/sunpetal/data/seed/items/materials/trophy-registry.json` by re-deriving the expected counts from the same
 inputs the planner reads, never from a hard-coded number.
 """
 from __future__ import annotations

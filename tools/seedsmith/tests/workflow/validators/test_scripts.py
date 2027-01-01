@@ -52,7 +52,7 @@ FOREIGN_UNDER_LATIN = {
 
 #: The REAL committed text of the 2026-09-08 dungeon defect, the same fixture
 #: `test_language.py` carries (kept separate so either module's own fixture can move independently):
-#: `gk-data/packs/fusion/data/seed/dungeon/events/event.bargain-creature.allpeater-001.json` before its regeneration.
+#: `gk-data/packs/sunpetal/data/seed/dungeon/events/event.bargain-creature.allpeater-001.json` before its regeneration.
 REAL_DUNGEON_DEFECT_FLAVOR = (
     "A towering silhouette of smoke and embers coalesces in the center of the chamber. It offers "
     "to bolster your party's offensive火力, turning your strikes into torrents of hellfire, but it "

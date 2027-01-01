@@ -3,7 +3,7 @@
 
 Measures how evenly the three propose pipelines (`general_propose`/`family_propose`/
 `signature_propose`) actually draw from the 98 authored atom/affix families
-(`gk-data/packs/fusion/data/seed/items/affix-families/*.json`). Nothing else in this repo does this:
+(`gk-data/packs/sunpetal/data/seed/items/affix-families/*.json`). Nothing else in this repo does this:
 `coverage_report.derive.atom_family_namespace_findings` validates that a picked family id is one of
 the 98 -- it has never tallied how OFTEN each one is picked, which is the question this module
 answers. Measured directly, 2026-09-06, over every real committed round: 216 accepted candidates,

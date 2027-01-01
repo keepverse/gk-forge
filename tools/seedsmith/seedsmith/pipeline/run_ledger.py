@@ -26,7 +26,7 @@ from . import atomic_replace
 @dataclass
 class RunLedger:
     """One ledger file, one corpus. `path` is the caller's own choice — each generator module gets
-    its own ledger under `gk-data/packs/fusion/data/seed/items/_runs/<module-id>.ledger.json`, matching `setgen`'s own
+    its own ledger under `gk-data/packs/sunpetal/data/seed/items/_runs/<module-id>.ledger.json`, matching `setgen`'s own
     convention (`set-charm-gen.ledger.json`)."""
 
     path: Path

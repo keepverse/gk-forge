@@ -1,5 +1,5 @@
 """seedsmith.adapters.items.recipegen.emit — ids, mechanical derivations, and the final entry
-shape, matching the real shipped corpus (`gk-data/packs/fusion/data/seed/items/recipes/recipes.json`) field for field.
+shape, matching the real shipped corpus (`gk-data/packs/sunpetal/data/seed/items/recipes/recipes.json`) field for field.
 
 Three things are derived here, never authored (P1, restated for this corpus's own shape):
 
@@ -164,7 +164,7 @@ def _resolve_output_ref(operation: str, output_kind: str, validated_cost_lines: 
 def assemble_entry(answer: Mapping[str, Any], *, seq: int,
                    forge_target: "ForgeTarget | None" = None) -> "dict[str, Any]":
     """Validates `answer` and returns one entry dict shaped exactly like a real
-    `gk-data/packs/fusion/data/seed/items/recipes/recipes.json` entry. Raises on the first violation found."""
+    `gk-data/packs/sunpetal/data/seed/items/recipes/recipes.json` entry. Raises on the first violation found."""
     name = answer["name"]
     operation = opvocab.require_supported_operation(answer["operation"])
     if operation == "forge-gem":

@@ -10,17 +10,17 @@ using FusionRpg.Core.Workspace;
 
 // E43 family-expand generator (spec-family-expand.md §3.1, decided 2026-09-03 — the CreatureSpeciesGen
 // --check pattern). Reads every authored affix-family definition
-// (gk-data/packs/fusion/data/seed/items/affix-families/*.json) and the tier-bands balance surface
+// (gk-data/packs/sunpetal/data/seed/items/affix-families/*.json) and the tier-bands balance surface
 // (data/seed/items/_tuning/tier-bands.v{n}.json, LATEST version — TierBandsFile.FindLatestPath, fixed
 // 2026-09-08 after this literally hardcoded "v1.json" and silently ignored two real, already-published
-// later versions), and writes one atom seed file PER SOURCE FAMILY FILE under gk-data/packs/fusion/data/seed/atoms/generated/
+// later versions), and writes one atom seed file PER SOURCE FAMILY FILE under gk-data/packs/sunpetal/data/seed/atoms/generated/
 // — a directory already inside AtomImporter's SeedScanner.OwnedFolders "atoms" root, so the importer
 // sweeps the GENERATED rows and never parses a family file itself. The definitions stay exactly where
 // the item program put them and never move.
 //
 // Usage: dotnet run --project gk-forge/tools/FamilyExpandGen -- [--seed <dir>] [--out <dir>] [--check]
-//        --seed   default: gk-data/packs/fusion/data/seed/items, found by walking up from the working directory
-//        --out    default: gk-data/packs/fusion/data/seed/atoms/generated
+//        --seed   default: gk-data/packs/sunpetal/data/seed/items, found by walking up from the working directory
+//        --out    default: gk-data/packs/sunpetal/data/seed/atoms/generated
 //        --check  regenerate in memory, diff byte-for-byte against what's on disk, and reconcile the
 //                 underscore-prefixed refusal/provenance manifest; write nothing; exit 1 on any
 //                 generated output, refusal baseline, input hash, or provenance drift
@@ -174,7 +174,7 @@ if (File.Exists(v3Path))
 
 PowerTuningHub.Configure(baseTuning);
 
-// gk-data/packs/fusion/data/seed/items/.. -> gk-data/packs/fusion/data/seed, then atoms/generated — the shipped "atoms" root SeedScanner
+// gk-data/packs/sunpetal/data/seed/items/.. -> gk-data/packs/sunpetal/data/seed, then atoms/generated — the shipped "atoms" root SeedScanner
 // already sweeps (SeedScanner.cs OwnedFolders), never a second, unswept location.
 var outRoot = outOverride ?? Path.GetFullPath(Path.Combine(itemsRoot, "..", "atoms", "generated"));
 
@@ -445,8 +445,8 @@ return 0;
 /// roots before walking up from the working directory.
 ///
 /// <para><b>Why the roots come first.</b> Before the Keepverse split the walk alone was a complete
-/// answer, because <c>gk-core/data/tuning</c> and <c>gk-data/packs/fusion/data/seed</c> sat beside this tool. After the split
-/// <c>gk-core/data/tuning</c> is in gk-core and <c>gk-data/packs/fusion/data/seed</c> is in a gk-data pack, both siblings of
+/// answer, because <c>gk-core/data/tuning</c> and <c>gk-data/packs/sunpetal/data/seed</c> sat beside this tool. After the split
+/// <c>gk-core/data/tuning</c> is in gk-core and <c>gk-data/packs/sunpetal/data/seed</c> is in a gk-data pack, both siblings of
 /// gk-forge, so the walk from here reaches the workspace root and finds neither. That is why these
 /// generators exit 2 with "could not locate gk-core/data/tuning" in the split layout while the corpus they
 /// read is present and correct. <see cref="KeepverseRoots.Roots"/> is the single place that knows

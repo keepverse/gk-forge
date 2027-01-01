@@ -81,7 +81,7 @@ public static class ReferenceCheck
                 // species-gear-chain T37/T38: `successorOf` is the upgrade tree's authored edge between
                 // two base types, and a base type's successor is BY DESIGN a peer in the same authoring
                 // stage (1b) — the field is authored as a reviewed table
-                // (`gk-data/packs/fusion/data/seed/items/_registry/successor-edges.v1.json`) after the corpus exists, and its
+                // (`gk-data/packs/sunpetal/data/seed/items/_registry/successor-edges.v1.json`) after the corpus exists, and its
                 // resolution + same-frame closure is enforced by the generator's own gate
                 // (`basetypegen/successor_edges.py::violations_in_corpus`, run before any emit). The
                 // reference is still resolved here, so a typo is `ReferenceUnresolved` as usual; only

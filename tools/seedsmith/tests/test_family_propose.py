@@ -16,8 +16,8 @@ back through the same deterministic vote/hash logic (`finalize_candidate` -> `ca
 `canonical_dump`) -- never a live call, and never `sample_draft`/`propose_family_action` (the two
 functions in this whole module that DO call a model, per their own docstrings).
 
-Real, live repo data (`gk-data/packs/fusion/data/seed/actions/_briefs/round-1.json`, A-S1's shipped output, and
-`gk-data/packs/fusion/data/seed/creatures/_generated/family-assignments.json`) is used for determinism/shape/permutation/
+Real, live repo data (`gk-data/packs/sunpetal/data/seed/actions/_briefs/round-1.json`, A-S1's shipped output, and
+`gk-data/packs/sunpetal/data/seed/creatures/_generated/family-assignments.json`) is used for determinism/shape/permutation/
 roster tests, matching every prior action-corpus module's own fixture discipline this session;
 synthetic, in-memory briefs are used for planted violations, vote resolution, and the anchor/slot
 raises, so those tests do not depend on today's real round happening to contain a matching case.
@@ -94,7 +94,7 @@ def raising_call(*args, **kwargs):
 
 # ---------------------------------------------------------------------------------------------
 # Synthetic fixture -- a family-scope brief shaped exactly like A-S1's own shipped envelope
-# (measured against `gk-data/packs/fusion/data/seed/actions/_briefs/round-1.json`), kept self-contained so vote/
+# (measured against `gk-data/packs/sunpetal/data/seed/actions/_briefs/round-1.json`), kept self-contained so vote/
 # validator/planted-violation tests do not depend on today's real round happening to contain a
 # matching case.
 # ---------------------------------------------------------------------------------------------

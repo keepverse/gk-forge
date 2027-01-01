@@ -48,7 +48,7 @@ def _owned(relative: str) -> "Path":
 
 OUTPUT_PATH = _owned("data/seed/items/enhancement-milestones/milestones.json")
 #: Matches `RunLedger`'s own documented convention: "each generator module gets its own ledger under
-#: `gk-data/packs/fusion/data/seed/items/_runs/<module-id>.ledger.json`, matching `setgen`'s own convention."
+#: `gk-data/packs/sunpetal/data/seed/items/_runs/<module-id>.ledger.json`, matching `setgen`'s own convention."
 DEFAULT_LEDGER_PATH = _owned("data/seed/items/_runs/enhancement-milestones-gen.ledger.json")
 
 PROMPT_VERSION = brief_mod.PROMPT_VERSION

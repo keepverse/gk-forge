@@ -6,8 +6,8 @@ This module compares two snapshots of ONE tree and classifies what changed, per 
 
 **Real data checked before writing this, not assumed** — and a real design correction made from
 what that check found, not from what seemed reasonable in the abstract. The first draft compared
-only `gk-data/packs/fusion/data/seed/passive-tree/nodes/<treeId>.json` (language content — `name`/`flavor`/`affixIds`).
-Read directly, `gk-data/packs/fusion/data/generated/passive-tree/<treeId>.json` (`tree-binder`'s own bound output)
+only `gk-data/packs/sunpetal/data/seed/passive-tree/nodes/<treeId>.json` (language content — `name`/`flavor`/`affixIds`).
+Read directly, `gk-data/packs/sunpetal/data/generated/passive-tree/<treeId>.json` (`tree-binder`'s own bound output)
 carries only `nodeId` and `atoms[].kMicro/kindId/channelId/op/...` — NO content fields at all. This
 matters for `"magnitude-retune"` specifically: a retune (`gk-core/data/tuning/` only) never touches the
 language seed, so seed-only diffing can only ever report a retuned node as `"unchanged"` — true, but
@@ -84,8 +84,8 @@ def _content_equal(old: "Mapping", new: "Mapping", content_fields: "tuple[str, .
 def diff_tree(tree_id: str, old_nodes: "Mapping[str, Mapping]", new_nodes: "Mapping[str, Mapping]",
              *, content_fields: "tuple[str, ...]" = LANGUAGE_CONTENT_FIELDS) -> TreeDiff:
     """`old_nodes`/`new_nodes` are `{nodeId: nodeRecord}` — the same shape the committed
-    `gk-data/packs/fusion/data/seed/passive-tree/nodes/<treeId>.json`'s own node list uses by default (each record keyed
-    by its own `id`), or `gk-data/packs/fusion/data/generated/passive-tree/<treeId>.json`'s own bound output when called
+    `gk-data/packs/sunpetal/data/seed/passive-tree/nodes/<treeId>.json`'s own node list uses by default (each record keyed
+    by its own `id`), or `gk-data/packs/sunpetal/data/generated/passive-tree/<treeId>.json`'s own bound output when called
     with `content_fields=()` (see module docstring for why that combination is what makes
     `"magnitude-retune"` real). Read twice (before/after) by the caller, never re-derived here. This
     function is pure: it takes two snapshots and returns a verdict, with no file I/O of its own —

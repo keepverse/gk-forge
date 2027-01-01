@@ -1,4 +1,4 @@
-"""seedsmith.adapters.dungeon.registries — reads `gk-data/packs/fusion/data/seed/dungeon/_registry/*.json` fresh on
+"""seedsmith.adapters.dungeon.registries — reads `gk-data/packs/sunpetal/data/seed/dungeon/_registry/*.json` fresh on
 every call (D1.5, spec-dungeon-registries.md "The seedsmith side"): "the `dungeon` adapter reads
 ... fresh on every call, the `adapters/items/registries.py:1-6` discipline ('read, never
 transcribed'), and never the `adapters/creatures/registries.py:3-9` shape (a mirror of C# enums,
@@ -37,7 +37,7 @@ REGISTRY_DIR = _owned("data/seed/dungeon/_registry")
 #: `` `themes.v1.json` (84 rows) `` — stale count from the old 84-species catalog, 904 rows today and
 #: unrelated to the 84 retired rarity ids T16 migrated (spec-ladder-consistency-repair.md Defect 1);
 #: `party-dungeon-ideal.md:838`: "the frozen theme registry
-#: under `gk-data/packs/fusion/data/seed/creatures/_registry/`") — a frozen CROSS-PROGRAM input the dungeon adapter reads,
+#: under `gk-data/packs/sunpetal/data/seed/creatures/_registry/`") — a frozen CROSS-PROGRAM input the dungeon adapter reads,
 #: never authors (`spec-dungeon-seed-contract.md:143`'s own "frozen inputs" list names
 #: `themes/motifs/families` alongside `registries.v1`), the same shape `dropBand` already crosses
 #: from the item registry into `dungeon-loot` on the C# side. Second-reader propagation of
@@ -147,14 +147,14 @@ def load_theme_ids() -> "frozenset[str]":
 
 
 def load_motifs() -> "frozenset[str]":
-    """The flat union of every theme's own motifs (`gk-data/packs/fusion/data/seed/creatures/_registry/motifs.v1.json`) —
+    """The flat union of every theme's own motifs (`gk-data/packs/sunpetal/data/seed/creatures/_registry/motifs.v1.json`) —
     the vocabulary `dungeon-seed-contract.md`'s own planner motif briefs (D1.9) partition per cell,
     never re-derived from `load_themes()`'s own per-theme lists here (the committed file is
     already the union, kept in sync by the creature program's own `generate_motifs.py`)."""
     return frozenset(_load_creatures("motifs.v1.json")["motifs"])
 
 
-#: `gk-data/packs/fusion/data/seed/atoms/` — outside both `REGISTRY_DIR` and `CREATURES_REGISTRY_DIR`, the SAME frozen
+#: `gk-data/packs/sunpetal/data/seed/atoms/` — outside both `REGISTRY_DIR` and `CREATURES_REGISTRY_DIR`, the SAME frozen
 #: cross-program vocabulary `spec-dungeon-seed-contract.md:143`'s own "frozen inputs" list already
 #: names alongside `themes/motifs` ("registries.v1 (7) · species (threatBand) · themes/motifs/
 #: families · consumables"). `adapters/items/registries.py:128-143`'s `load_atom_families()` is the
@@ -205,7 +205,7 @@ def load_grantable_atom_families() -> "frozenset[str]":
     return frozenset(grantable - bound)
 
 
-#: `gk-data/packs/fusion/data/seed/items/_registry/bands.v1.json`'s own top-level `powerBand` key — a THIRD frozen
+#: `gk-data/packs/sunpetal/data/seed/items/_registry/bands.v1.json`'s own top-level `powerBand` key — a THIRD frozen
 #: cross-program input (alongside themes/motifs and atom families), confirmed by direct read: the
 #: dungeon-native `bands.v1.json` (`REGISTRY_DIR`) has no `powerBand` member at all (checked
 #: directly — its twenty owned bands are `branchiness/countBand/dangerBand/deltaBand/density/
@@ -225,7 +225,7 @@ def load_power_bands() -> "frozenset[str]":
     return frozenset(doc["powerBand"]["enum"])
 
 
-#: `gk-data/packs/fusion/data/seed/zomboss/patterns.json` — a FOURTH frozen cross-program input (alongside themes/
+#: `gk-data/packs/sunpetal/data/seed/zomboss/patterns.json` — a FOURTH frozen cross-program input (alongside themes/
 #: motifs/atom-families/powerBand). `ZombossPatterns.cs`'s own doc comment states this file's exact
 #: purpose: "a checked-in MIRROR for tooling that cannot reference this assembly, not the source of
 #: truth" — seedsmith is precisely that tooling (Python, no access to the C# `ZombossPatterns.All`
@@ -242,7 +242,7 @@ def load_zomboss_pattern_ids() -> "frozenset[str]":
     return frozenset(e["id"] for e in doc["entries"])
 
 
-#: `gk-data/packs/fusion/data/seed/creatures/_registry/families.v1.json` — a FIFTH frozen cross-program input (alongside
+#: `gk-data/packs/sunpetal/data/seed/creatures/_registry/families.v1.json` — a FIFTH frozen cross-program input (alongside
 #: themes/motifs/atom-families/powerBand). A species-lineage grouping (`canonicalKey`+
 #: `nativeLabels`, e.g. `bucket`/`cactus`/`cherry`), unrelated to a species anchor's own free-text
 #: `family` array (`BloverUmbrella.family == ["aerial flora"]`, confirmed by direct read of a real
@@ -251,7 +251,7 @@ def load_zomboss_pattern_ids() -> "frozenset[str]":
 # Per file for the same reason as `_load_creatures`: the directory name is shared, its contents are not.
 CREATURE_FAMILIES_PATH = seed_root() / "creatures/_registry/families.v1.json"
 
-#: The real species corpus — `gk-data/packs/fusion/data/seed/creatures/species/**/*.json`, the SAME tree
+#: The real species corpus — `gk-data/packs/sunpetal/data/seed/creatures/species/**/*.json`, the SAME tree
 #: `check_boss_species.py`-style direct scans already read this session. Not under
 #: `CREATURES_REGISTRY_DIR` (that is frozen vocabulary files, not per-species anchors).
 CREATURE_SPECIES_DIR = _owned("data/seed/creatures/species")

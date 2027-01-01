@@ -345,7 +345,7 @@ def _cmd_check_family(args: argparse.Namespace) -> int:
         # H5's own real acceptance gap (spec-tree-review.md §7): `HiddenFileCountMetric` was fully
         # built and tested but had ZERO real call site, `tree_seed_roots` always defaulting to `()`
         # everywhere outside its own test. A single root here already covers every category's own
-        # seed tree via `rglob` (species's `gk-data/packs/fusion/data/seed/passive-tree/species/`,
+        # seed tree via `rglob` (species's `gk-data/packs/sunpetal/data/seed/passive-tree/species/`,
         # spec-species-tree.md §2.1 rule 2's own requirement, included for free the moment anything
         # is committed under it — no second root needed).
         tree_seed_roots=(resolved_seed / "passive-tree",))
@@ -848,7 +848,7 @@ def _cmd_items_write(args: argparse.Namespace, *, plan, tuning, vocabulary) -> i
 
     Empty `--out-dir` / `--endpoint` fall through to `.env` defaults (`SEEDSMITH_ALLOW_PRODUCTION_TREE`,
     production kind dirs, `SEEDSMITH_LLM_*`) via `_apply_items_write_defaults` /
-    `resolve_live_transport`. A path inside `gk-data/packs/fusion/data/seed/items/` still needs allow-production.
+    `resolve_live_transport`. A path inside `gk-data/packs/sunpetal/data/seed/items/` still needs allow-production.
     """
     from ..adapters.items.setgen import authored as authored_mod
     from ..adapters.items.setgen import answers as answers_mod
@@ -1060,7 +1060,7 @@ def _cmd_items_repair_ledger(args: argparse.Namespace) -> int:
     sets_dir = Path(args.sets_dir) if args.sets_dir else seedfile_mod.ITEM_SEED_ROOT / "sets"
     # Beside the corpus, not `run_mod.DEFAULT_LEDGER`. That constant resolves to
     # `data/seed/items/_runs/set-charm-gen.ledger.json`, which does not exist; the real ledgers are
-    # `gk-data/packs/fusion/data/seed/items/sets/set-charm-gen.ledger.json` and `.../charms/...`. The first run of this command
+    # `gk-data/packs/sunpetal/data/seed/items/sets/set-charm-gen.ledger.json` and `.../charms/...`. The first run of this command
     # inherited the constant and the module's own missing-ledger refusal caught it — which is the refusal
     # earning its place, since reporting "the ledger is clean" for a file that never existed is the worst
     # answer this command could give. Deriving from `sets_dir` also means `--sets-dir` moves the ledger
@@ -1931,7 +1931,7 @@ def _cmd_items_combination(args: argparse.Namespace) -> int:
     # `authored_mod.COMBINATIONS_DIR` a few lines up -- persisting there would write to the REAL
     # production tree as a side effect of a REFUSED run that touched nothing else. Real bug, found
     # by `CliTests.test_write_is_refused_rather_than_writing_nothing`: without this check that test
-    # left an untracked `combination-still-blocked.json` in `gk-data/packs/fusion/data/seed/items/combinations/` on
+    # left an untracked `combination-still-blocked.json` in `gk-data/packs/sunpetal/data/seed/items/combinations/` on
     # every pytest run.
     if args.write and args.out_dir:
         _persist_combination_still_blocked_report(
@@ -2546,7 +2546,7 @@ def cmd_trees(args: argparse.Namespace) -> int:
 def _every_planned_tree_id(seed_root: Path | None = None) -> list[str]:
     """Every tree id with a committed plan under `<seed_root>/passive-tree/plan/*.v1.json` —
     `seed_root` is the SAME parameter `plan_read.load`'s own `seed_root` takes (defaults to
-    `gk-data/packs/fusion/data/seed`), so a caller passes one root to both this function and `plan_read.load`."""
+    `gk-data/packs/sunpetal/data/seed`), so a caller passes one root to both this function and `plan_read.load`."""
     from ..adapters.trees.plan import emit as plan_emit
     from ..workspace_roots import seed_root as resolve_seed_root
 
@@ -3113,7 +3113,7 @@ def _parse_set_pairs(pairs: list[str]) -> dict[str, float]:
 
 def _cmd_numerics_rebalance(args: argparse.Namespace) -> int:
     """`seedsmith numerics rebalance --set channelWeight.<id>=<value> [--publish]` — the command
-    `gk-data/packs/fusion/data/seed/items/_tuning/tier-bands.v1.json`'s own `_meta.rebalance` line has named since the
+    `gk-data/packs/sunpetal/data/seed/items/_tuning/tier-bands.v1.json`'s own `_meta.rebalance` line has named since the
     file shipped, and which did not exist until now (the `numerics` package was library-only).
 
     Dry by default: it prints what would move and exits without touching disk, matching

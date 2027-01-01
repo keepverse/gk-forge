@@ -170,7 +170,7 @@ def might_tree_spec(seed_root: "Path | None" = None) -> TreeSpec:
     production carrier: `PointBudget.PointsFor(AllocationScope.Commander, ...)`).
 
     task C2: `gateState` is READ from the checked-in evidence file
-    (`gk-data/packs/fusion/data/seed/passive-tree/gate-evidence.v1.json`), never hand-typed here — this function used to
+    (`gk-data/packs/sunpetal/data/seed/passive-tree/gate-evidence.v1.json`), never hand-typed here — this function used to
     write `gate_state="carrier"` as a literal, which is exactly the "the planner resolves a
     quantity itself" defect §7.1 forbids."""
     root = seed_root or default_seed_root()
@@ -225,7 +225,7 @@ def elemental_tree_spec(element_id: str, seed_root: "Path | None" = None) -> Tre
     """J1 (spec-tree-plan.md §7 table's `elemental` row, D51: 6 trees): the mechanical extension
     `primary_tree_spec` already generalized `might_tree_spec` into once — same shape, a different
     roster tuple and a different `gateIndexKind`/`gateQuantity` family. `element_id` is the roster's
-    OWN id (already lowercase — `gk-data/packs/fusion/data/seed/elements/roster.json`, generated from the real
+    OWN id (already lowercase — `gk-data/packs/sunpetal/data/seed/elements/roster.json`, generated from the real
     `ElementTypeId` enum, e.g. "fire"), used as-is for both the tree id and the `<id>` inside
     `gate_quantity` — never re-cased, since the roster mirror already IS the canonical casing the
     real `GateQuantityId.SubjectId` parser expects.
@@ -257,7 +257,7 @@ def elemental_tree_spec(element_id: str, seed_root: "Path | None" = None) -> Tre
 def status_tree_spec(status_id: str, seed_root: "Path | None" = None) -> TreeSpec:
     """J1 (spec-tree-plan.md §7 table's `status` row, D51: 24 trees, was 21): the same mechanical
     extension as `elemental_tree_spec` above, over `roster.statuses` instead. `status_id` is the
-    roster's own id (already lowercase — `gk-data/packs/fusion/data/seed/statuses/roster.json`, generated from the real
+    roster's own id (already lowercase — `gk-data/packs/sunpetal/data/seed/statuses/roster.json`, generated from the real
     `StatusCategoryRegistry`, e.g. "blight"), used as-is.
 
     D35's own rule, unchanged here: `gate_quantity` is `status_applied.<id>` with **no `@Scope`
@@ -301,7 +301,7 @@ def species_tree_spec(species_id: str, ordinal: int, mechanical_favour: "tuple[s
        recorded here rather than silently assumed.** §8.1's own investigation: specimen level (the
        quantity) is live and `AllocationScope.UniqueCreature` (the scope) is declared and rate-loaded,
        but "the caller that binds the two is ABSENT" — nothing in `src/` passes `UniqueCreature` to
-       `PointBudget.PointsFor`/`CheckScope`. `gk-data/packs/fusion/data/seed/passive-tree/gate-evidence.v1.json`'s own
+       `PointBudget.PointsFor`/`CheckScope`. `gk-data/packs/sunpetal/data/seed/passive-tree/gate-evidence.v1.json`'s own
        `aptitudePoints` row cites `PointBudget.PointsFor(AllocationScope.Commander, ...)` as its
        evidence — Commander, not UniqueCreature — so reusing that row's `"carrier"` state here is
        REUSING evidence that does not, strictly, cover this scope. §8.1 explicitly reasons this is
@@ -607,7 +607,7 @@ def _diff_json(a, b, path: str, out: "list[str]") -> None:
             out.append(f"{path}: {a!r} != {b!r}")
 
 
-# ── The manifest — `gk-data/packs/fusion/data/seed/passive-tree/plan.v1.json` (task C2) ─────────────────────────────
+# ── The manifest — `gk-data/packs/sunpetal/data/seed/passive-tree/plan.v1.json` (task C2) ─────────────────────────────
 #
 # One file per tree (`build_plan`/`emit`/`check` above, task B1/C1) plus ONE manifest indexing all
 # of them, `_provenance`, and `planHash` (spec-tree-plan.md's Manifest schema table + the
@@ -637,7 +637,7 @@ def _provenance_bases() -> "tuple[Path, ...]":
     goes LAST. `repo_bases` ends with `workspace_root` because a workspace-relative path is a
     reasonable answer when you only want to know which checkout you are in. For a committed
     provenance field it is the wrong answer, because it embeds the sibling directory name —
-    `gk-data/packs/fusion/data/seed/...` changes if the repository is renamed or cloned under a
+    `gk-data/packs/sunpetal/data/seed/...` changes if the repository is renamed or cloned under a
     different name. A pack-relative path (`data/seed/...`) is stable under any workspace layout and
     any checkout name, and is the form this field has always recorded.
     """
@@ -656,7 +656,7 @@ def _relative_or_absolute(path: Path, bases: "tuple[Path, ...] | None" = None) -
     PATHS INTO A COMMITTED ARTIFACT. Since the workspace split this generator lives in gk-forge
     while the content it plans lives in gk-data, so `path.relative_to(REPO_ROOT)` cannot succeed
     for any real input: every recorded path fell through to `path.as_posix()`, i.e.
-    `D:/.../gk-data/packs/fusion/data/seed/...`. That is a portability defect twice over — it
+    `D:/.../gk-data/packs/sunpetal/data/seed/...`. That is a portability defect twice over — it
     differs per machine and per checkout, so the same content regenerated in CI would not
     reproduce these bytes.
     """

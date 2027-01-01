@@ -9,7 +9,7 @@ only when the family has a per-element variant, which element this particular pi
 Two things this module deliberately does NOT ask the model, and why:
 
 - **`tags`** — a straight copy of the family's OWN authored, VALIDATED `tags` (read fresh from
-  `gk-data/packs/fusion/data/seed/items/affix-families/*.json`). Asking the model to re-derive them risks a value that
+  `gk-data/packs/sunpetal/data/seed/items/affix-families/*.json`). Asking the model to re-derive them risks a value that
   disagrees with the family's own combat-posture axis; the family already settled that question.
 - **`powerBand`** — `emit.resolve_power_band`'s deterministic rotation. `entry-shapes.md` §1's own
   finding — "a gem's id slot number is load-bearing only for collision-safety, never for content" —
@@ -60,7 +60,7 @@ def load_family_rows(directory: "Path | None" = None) -> "dict[str, dict]":
 
 def used_families(gems_dir: "Path | None" = None) -> "frozenset[str]":
     """Every `family` value already claimed by a shipped gem, read fresh from
-    `gk-data/packs/fusion/data/seed/items/gems/*.json` on every call — never hardcoded, so a hand edit or a prior run's
+    `gk-data/packs/sunpetal/data/seed/items/gems/*.json` on every call — never hardcoded, so a hand edit or a prior run's
     output is picked up on the very next call, matching `registries.py`'s own "read, never
     transcribe" discipline."""
     directory = gems_dir or (seed_root(setgen_vocab.REPO_ROOT) / "items" / "gems")

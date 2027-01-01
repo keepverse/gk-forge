@@ -132,7 +132,7 @@ public class ItemCategoryAndRareNameWordsKindTests
     public void A_family_id_already_a_key_in_the_real_enabler_payoff_pairings_table_is_exempt()
     {
         // item-seed-regen coordinator item 3 (2026-09-20): `atom.chill-punisher` is a real, KEY in
-        // the COMMITTED `gk-data/packs/fusion/data/seed/actions/pairings.json` (EnablerPayoffPairings.IsPayoff matches
+        // the COMMITTED `gk-data/packs/sunpetal/data/seed/actions/pairings.json` (EnablerPayoffPairings.IsPayoff matches
         // it by this exact literal string) -- confirmed live via RegistrySet.EnablerPayoffPairingFamilyIds,
         // not hardcoded here. Renaming it to fit atom.{stem}-{word} would silently orphan that
         // lookup, so IdentityCheck must accept it outside the ordinary namespace rule.

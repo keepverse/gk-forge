@@ -7,7 +7,7 @@ not separate. No model call anywhere in this package — everything here is a pu
 committed, offline inputs (spec §1's "Model calls: none").
 
 Layout, one concern per file:
-    catalog.py  — the live species roster, parsed from gk-data/packs/fusion/data/seed/creatures/species/**/*.json
+    catalog.py  — the live species roster, parsed from gk-data/packs/sunpetal/data/seed/creatures/species/**/*.json
                   (element, rarity, traits); the generated C# catalog is legacy-only
     anchors.py  — the classified species anchor tree (posture/reach/targetPreference), joined by
                   lowercased id; robust to the tree's own data-quality gaps (an index entry whose
@@ -17,7 +17,7 @@ Layout, one concern per file:
     pool.py     — the six closed groups (A-F) `characteristic-pool.json` ships, spec §2's inlined
                   table (never `action-corpus-ideal.md` §12 — that table is stale, see the spec)
 
-The entrypoint that reads these, writes both `gk-data/packs/fusion/data/seed/actions/_generated/role-lean.json` and
+The entrypoint that reads these, writes both `gk-data/packs/sunpetal/data/seed/actions/_generated/role-lean.json` and
 `.../characteristic-pool.json` through A-C1's envelope, is `generate_characteristic_pool.py`, one
 level up (module docstring there explains why the writer lives outside this package).
 """

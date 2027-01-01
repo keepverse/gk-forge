@@ -4,7 +4,7 @@
 
 Two kinds of test here on purpose, mirroring the plan's own split: unit-level tests against the
 adapter's structural claims (registry-shaped tests, no live corpus needed), and one integration
-test against the REAL `gk-data/packs/fusion/data/seed/items` corpus — the live corpus is the deliberate subject here,
+test against the REAL `gk-data/packs/sunpetal/data/seed/items` corpus — the live corpus is the deliberate subject here,
 not a violation of "fixtures are synthetic": S2's whole acceptance criterion (spec-foundation §6,
 CP-B) is "the tool independently rediscovers a defect in the real content," which cannot be
 proven any other way.

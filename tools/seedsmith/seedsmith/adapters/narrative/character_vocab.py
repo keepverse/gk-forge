@@ -5,7 +5,7 @@ Four closed lists a character seed is built from — roles, voices, line context
 
 - **Roles are the runtime's own nine**, pinned with the reason that a change is reviewed in both programs;
   `warlord` is the one antagonist role (R13 rule 1: an antagonist never grows from meeting the player).
-- **Bands come from the disposition file** (`gk-data/packs/fusion/data/seed/dungeon/_registry/disposition.v1.json`) — there is
+- **Bands come from the disposition file** (`gk-data/packs/sunpetal/data/seed/dungeon/_registry/disposition.v1.json`) — there is
   no second ladder.
 - **R13 rule 3**: an antagonist's pairs are relation and world-fact only, so no personal-history context
   (`thanks`, `refused`, `spared`, `betrayed`, `joins`) may appear on one; `joins` is never an antagonist

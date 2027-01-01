@@ -48,7 +48,7 @@ def _v2():
 
 def _private_corpus(tmp_path: Path) -> Path:
     """The two inputs `publish_v2` reads — `_registry/themes.v1.json` and the species anchors — in a
-    temp root, so no test in this module can write into `gk-data/packs/fusion/data/seed/creatures/**`. A committed corpus
+    temp root, so no test in this module can write into `gk-data/packs/sunpetal/data/seed/creatures/**`. A committed corpus
     file rewritten by a unit test is the substrate rule `docs/contributing/testing-standard.md`
     forbids, and it is what made this module's own idempotence assertion order-dependent."""
     root = tmp_path / "creatures"
@@ -83,7 +83,7 @@ def test_retired_inputs_map_forward_with_disagreements_reported():
 
 def test_publish_is_idempotent(tmp_path):
     """Two publications into the same private copy are byte-identical, and the writer emits LF — not
-    the OS default. Read-only with respect to `gk-data/packs/fusion/data/seed/creatures/**` by construction."""
+    the OS default. Read-only with respect to `gk-data/packs/sunpetal/data/seed/creatures/**` by construction."""
     root = _private_corpus(tmp_path)
     target = root / "_registry" / "themes.v2.json"
 

@@ -99,12 +99,12 @@ def _load_json(path: Path) -> dict:
 
 def load_family_ids() -> "frozenset[str]":
     """The 98 authored atom-family ids `atomFamilies` / `pairedPayoffFamily` draw from
-    (`gk-data/packs/fusion/data/seed/items/affix-families/*.json`, `entries[].id`) — read fresh every call, never
+    (`gk-data/packs/sunpetal/data/seed/items/affix-families/*.json`, `entries[].id`) — read fresh every call, never
     transcribed (spec-corpus-loader.md §2's "DECIDED" section; measured 2026-09-03: 15 files, 98
-    entries, zero overlap with the 17 demo families under `gk-data/packs/fusion/data/seed/atoms/`).
+    entries, zero overlap with the 17 demo families under `gk-data/packs/sunpetal/data/seed/atoms/`).
 
     <para>This is the GENERATOR POOL — the set a generated action-seed may SELECT from. It stays
-    affix-only: the 17 `gk-data/packs/fusion/data/seed/atoms/` families are never eligible for generation. The loader's
+    affix-only: the 17 `gk-data/packs/sunpetal/data/seed/atoms/` families are never eligible for generation. The loader's
     ACCEPTED namespace is a wider set (see <see cref="load_accepted_family_ids"/>) because a
     hand-authored row may legitimately name an fx family; keeping the two apart is what stops the
     generator from ever emitting one (AC-F1 amendment, 2026-09-24).</para>"""
@@ -145,7 +145,7 @@ def load_accepted_family_ids() -> "frozenset[str]":
 
 
 def load_pairing_keys() -> "frozenset[str]":
-    """The payoff-family keys of `gk-data/packs/fusion/data/seed/actions/pairings.json` — the only legal values for
+    """The payoff-family keys of `gk-data/packs/sunpetal/data/seed/actions/pairings.json` — the only legal values for
     `pairedPayoffFamily` (`EnablerPayoffPairings.IsPayoff`,
     `gk-core/src/FusionRpg.Core/Actions/Seeding/EnablerPayoffPairings.cs:26`). Read fresh — this loader
     must never touch that file, only read it (§4's first bullet)."""
@@ -187,7 +187,7 @@ def _humanize_display_template(template: "str | None") -> str:
 def load_family_glossary() -> "dict[str, str]":
     """One-line, magnitude-free gloss per atom family id -- `name` + `tags` + a humanized
     `displayTemplate` -- read fresh from the identical source `load_family_ids` reads
-    (`gk-data/packs/fusion/data/seed/items/affix-families/*.json`), never cached or transcribed. Exists so a propose
+    (`gk-data/packs/sunpetal/data/seed/items/affix-families/*.json`), never cached or transcribed. Exists so a propose
     pipeline's own brief can show `atom.swiftness: Swiftness [offensive] -- X faster zombie
     advance` instead of the bare id `atom.swiftness` -- see the module-level comment above for the
     real-call evidence this closes. Every one of the 98 real entries carries `name`/`tags`/
@@ -213,7 +213,7 @@ def load_family_glossary() -> "dict[str, str]":
 
 def load_family_map_keys() -> "frozenset[str]":
     """The family ids a `family`-scoped entry's `scopeKey` may name — the VALUES of
-    `gk-data/packs/fusion/data/seed/actions/_generated/family-map.json` (species -> family id list), A-S0's projection and
+    `gk-data/packs/sunpetal/data/seed/actions/_generated/family-map.json` (species -> family id list), A-S0's projection and
     §3 step 5's eleventh vocabulary. Returns an empty set if the file is absent so a caller in a
     checkout where A-S0 has not yet run degrades to "nothing known" rather than raising — but as of
     2026-09-11 the file is live: 904 species over 227 family ids. ⛔ **RE-MEASURED 2026-09-11:** this

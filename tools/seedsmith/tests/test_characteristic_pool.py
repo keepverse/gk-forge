@@ -10,7 +10,7 @@ deliberately:
   everything spec calls a MEASURED fact — join counts, weight-file shape, real output shape.
 - **Synthetic, in-memory fixtures** (`_species`, `_weights` helpers below) for everything that
   needs to be independent of a moving target — determinism, tie-break, planted violations,
-  overflow. This split exists because `gk-data/packs/fusion/data/seed/creatures/species/` (the anchor tree) is, AS
+  overflow. This split exists because `gk-data/packs/sunpetal/data/seed/creatures/species/` (the anchor tree) is, AS
   MEASURED DURING THIS MODULE'S OWN BUILD, under active concurrent modification from an unrelated
   creature-classification pass (`git status` showed it `M`odified-but-uncommitted, plus dozens of new
   untracked anchor files, and three separate measurements inside this same build session returned
@@ -726,7 +726,7 @@ class CurationParityTests(unittest.TestCase):
     The 2026-09-11 review's finding: `curated_traits` re-implements
     `CreatureTraitPoolCuration.PickFor` constant-for-constant (sub-pools, FNV salts, the Heirloom
     threshold, the Almanac top rung) with nothing binding the two. No committed artifact carries the
-    curated closed pool (`gk-data/packs/fusion/data/generated/creatures/*.json` holds the OPEN flavor text), so a value
+    curated closed pool (`gk-data/packs/sunpetal/data/generated/creatures/*.json` holds the OPEN flavor text), so a value
     oracle does not exist. These tests instead parse the C# source that owns each fact and assert the
     Python side agrees — so editing the C# arrays, salts, or ladder fails here rather than silently
     changing the trait pool the game grants while the corpus keeps scoring the old bridge.

@@ -4,7 +4,7 @@
 
 **Real drift found and fixed before any content shipped, not trusted from the spec's own prose**:
 `spec-dungeon-seed-contract.md`:76 cites `widthBand` as `narrow · regular · broad`, but the real,
-committed `gk-data/packs/fusion/data/seed/dungeon/_registry/bands.v1.json`'s own `widthBand` band is
+committed `gk-data/packs/sunpetal/data/seed/dungeon/_registry/bands.v1.json`'s own `widthBand` band is
 `narrow · mid · wide` — confirmed by reading the registry file directly, not assumed from the doc.
 `schema.py`'s own `build_layout_schema` reads `reg["bands"]["widthBand"]`, so the REGISTRY is the
 real contract; this module follows it, not the spec's stale prose.

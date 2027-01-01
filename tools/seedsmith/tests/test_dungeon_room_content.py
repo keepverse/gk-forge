@@ -1,4 +1,4 @@
-"""Validates the REAL shipped `dungeon-room` content (`gk-data/packs/fusion/data/seed/dungeon/rooms/*.json`) against the
+"""Validates the REAL shipped `dungeon-room` content (`gk-data/packs/sunpetal/data/seed/dungeon/rooms/*.json`) against the
 real room-kind registry, the real emitted encounter/event corpora, and the schema -- the
 authoritative gate for this kind, mirroring `test_dungeon_supply_ext_content.py`'s own established
 pattern. No full-anchor C# consumer exists for `dungeon-room` (`RoomPaletteEntry(RoomId, Kind,

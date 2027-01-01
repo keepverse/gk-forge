@@ -2,8 +2,8 @@ using System.Text.Json;
 using FusionRpg.Tools.PassiveTreeRosterGen;
 
 // Task A3 (tasks/passive-tree-todo.md) — the two roster mirrors `tree-plan` owes:
-//   gk-data/packs/fusion/data/seed/statuses/roster.json     (21 statuses, from StatusCategoryRegistry)
-//   gk-data/packs/fusion/data/seed/passive-tree/vocabulary.json (9 attach points / 18 kinds / 13 triggers, 11 authorable)
+//   gk-data/packs/sunpetal/data/seed/statuses/roster.json     (21 statuses, from StatusCategoryRegistry)
+//   gk-data/packs/sunpetal/data/seed/passive-tree/vocabulary.json (9 attach points / 18 kinds / 13 triggers, 11 authorable)
 //
 // Same --check/--emit contract as gk-forge/tools/ElementEnumGen: the mirror is GENERATED FROM the live C#
 // registry (which is authoritative); --check compares an existing mirror against the live registry

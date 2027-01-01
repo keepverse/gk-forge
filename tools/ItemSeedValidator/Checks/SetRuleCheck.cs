@@ -74,7 +74,7 @@ public static class SetRuleCheck
     /// a registry regeneration, or a hand-authored `speciesId` slipping past review.
     ///
     /// <para>⛔ Reads <see cref="RegistrySet.CreatureSpeciesIds"/> — the SAME source the Python
-    /// repair joins against (<c>gk-data/packs/fusion/data/seed/creatures/_registry/themes.v2.json</c>'s own
+    /// repair joins against (<c>gk-data/packs/sunpetal/data/seed/creatures/_registry/themes.v2.json</c>'s own
     /// <c>speciesId</c> column), never <c>CreatureSpeciesCatalog</c>: this tool "opens no database
     /// and issues no SQL" (its own header), and the catalog's compiled fallback
     /// (<c>CreatureSpeciesCatalog.Generated.cs</c>) is a stale, 84-species transitional fixture —

@@ -10,10 +10,10 @@ assembly helper. Reads:
                                   module's own total order re-sorts everything by scope/briefId/
                                   candidateId before minting a single id).
     <briefs>                     A-S1's own brief envelope for this round (`distribution_planner`'s
-                                  output, `kind: "action-brief"`, real shape: `gk-data/packs/fusion/data/seed/actions/
+                                  output, `kind: "action-brief"`, real shape: `gk-data/packs/sunpetal/data/seed/actions/
                                   _briefs/round-<n>.json`) -- or A-S2's `p3-briefs.json` for a round
                                   that includes signature-scope candidates. Indexed by `briefId`.
-    gk-data/packs/fusion/data/seed/actions/ (excluding `_rounds/`)   the already-committed corpus, via A-C1's own
+    gk-data/packs/sunpetal/data/seed/actions/ (excluding `_rounds/`)   the already-committed corpus, via A-C1's own
                                   `load_committed` -- read ONLY to seed each anchor's own next
                                   ordinal (`(scope, scopeKey) -> count of already-minted action-seed
                                   rows in that anchor`), never to gate or dedup (that stays A-S3's).

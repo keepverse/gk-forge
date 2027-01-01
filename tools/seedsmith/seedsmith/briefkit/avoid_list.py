@@ -1,6 +1,6 @@
 """seedsmith.briefkit.avoid_list — the one shared IP avoid-list helper (ip-censor IC-3/IC-4).
 
-Reads the committed registry data file (`gk-data/packs/fusion/data/seed/ip-censor/_registry/marks.v1.json`) and
+Reads the committed registry data file (`gk-data/packs/sunpetal/data/seed/ip-censor/_registry/marks.v1.json`) and
 renders every player-facing alias spelling as a single brief line. No model call, no retry, no
 answer-side refusal — the release scan stays the gate; this is only the free prompt half.
 

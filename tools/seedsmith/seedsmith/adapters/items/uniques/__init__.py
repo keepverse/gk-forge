@@ -21,7 +21,7 @@ writes magnitude" -- combogen's own precedent table, mirrored here):
   separately-tracked gap (dungeon-loot's own `DungeonLootTableGen`), not this package's job.
 - **No `source-locked` anchors in the first-ship batch.** A source-locked unique needs a REAL
   domain table to lock against (`dungeonBinding`, both fields refused `none`), and
-  `gk-data/packs/fusion/data/seed/dungeon/domains/` is empty -- authoring one now would mint a dangling reference to
+  `gk-data/packs/sunpetal/data/seed/dungeon/domains/` is empty -- authoring one now would mint a dangling reference to
   content that does not exist. The 30 new anchors use `acquisition: drop` at `firstseed` (rung 80,
   the only rung `drop` is legal at) and `acquisition: deterministic` at `sunwoven`/`almanac` (rung
   90/100) instead -- both legal with zero table reference required.

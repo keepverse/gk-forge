@@ -16,7 +16,7 @@ a rejected gloss is regenerated with the reviewer's reason named, never hand-typ
 every lookup refuses, which is the honest state.
 
 Read fresh on every call, never transcribed, and `gloss.maxWords` is read from the narrative generation
-budget (`gk-data/packs/fusion/data/seed/narrative/_plan/budget.v1.json`), never a code constant.
+budget (`gk-data/packs/sunpetal/data/seed/narrative/_plan/budget.v1.json`), never a code constant.
 """
 from __future__ import annotations
 

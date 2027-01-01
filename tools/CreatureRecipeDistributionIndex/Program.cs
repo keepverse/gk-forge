@@ -16,7 +16,7 @@ using FusionRpg.Data;
 // live (found running the catalog-runtime flip, 2026-09-05).
 //
 // Usage: dotnet run --project gk-forge/tools/CreatureRecipeDistributionIndex -- [--seed <dir>]
-//        --seed   default: gk-data/packs/fusion/data/seed/creatures/species, found by walking up from the working directory
+//        --seed   default: gk-data/packs/sunpetal/data/seed/creatures/species, found by walking up from the working directory
 //
 // Exit codes: 0 always (this is a report, never a gate — §1's own "closed-loop first" rule: a
 // shortfall here does not fail the run, it decides whether fusion-recipe-propose needs to run at all).

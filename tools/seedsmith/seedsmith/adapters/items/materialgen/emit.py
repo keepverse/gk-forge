@@ -2,7 +2,7 @@
 KindSpec declares.
 
 ⛔ **`nameKey`/`iconKey` are derived, never authored.** Every one of the 21 shipped entries in
-`gk-data/packs/fusion/data/seed/items/materials/materials.json` follows the exact same mechanical pattern:
+`gk-data/packs/sunpetal/data/seed/items/materials/materials.json` follows the exact same mechanical pattern:
 
     runtimeId "essence.fire"            -> nameKey "material.essence-fire"    -> iconKey "icon.material.essence-fire"
     runtimeId "substrate.humanoid.sound" -> nameKey "material.substrate-humanoid-sound" -> iconKey "icon.material.substrate-humanoid-sound"

@@ -13,7 +13,7 @@ namespace FusionRpg.TreeBinder.Tests;
 
 /// <summary>
 /// Task D2 — end-to-end wiring against the REAL committed content (`gk-core/data/tuning/power-scale.v2.json`,
-/// `gk-core/data/tuning/passive-tree.v1.json`, `gk-data/packs/fusion/data/seed/passive-tree/plan/might.v1.json`), the same files
+/// `gk-core/data/tuning/passive-tree.v1.json`, `gk-data/packs/sunpetal/data/seed/passive-tree/plan/might.v1.json`), the same files
 /// `gk-forge/tools/TreeBinder`'s `Program.cs` reads. `tree-language` has not shipped yet, so the real plan's
 /// nodes carry no `affixIds` today -- this test pins that HONEST state (every node refused, verdict
 /// `Fail`) rather than fabricating content that does not exist upstream. The moment `tree-language`
@@ -84,7 +84,7 @@ public class RealContentIntegrationTests
 
     /// <summary>seedsmith-content-standard, content-completeness-passive-tree (2026-09-08) — the
     /// real seed-to-DTO chain for name/flavor, using the exact real committed
-    /// `gk-data/packs/fusion/data/seed/passive-tree/nodes/ferocity.json` content (Task 14's own required real proof).
+    /// `gk-data/packs/sunpetal/data/seed/passive-tree/nodes/ferocity.json` content (Task 14's own required real proof).
     /// Deliberately does NOT go through `TreeBinderRun.BindTree`/`AffixComposer` — that layer
     /// resolves `affixIds` into atoms and is orthogonal to name/flavor, which this test's own real
     /// investigation found cannot currently run for `ferocity` at all: `AffixComposer.ParseAtom`

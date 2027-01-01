@@ -1,4 +1,4 @@
-"""Validates the REAL shipped `dungeon-domain` content (`gk-data/packs/fusion/data/seed/dungeon/domains/*.json`) against
+"""Validates the REAL shipped `dungeon-domain` content (`gk-data/packs/sunpetal/data/seed/dungeon/domains/*.json`) against
 the real registries and the sibling corpora it references -- the authoritative gate for this kind
 until a real C# consumer exists (no `dungeon_domain` SQL row is written yet, D4.16's own honest gap;
 `DomainRow`/`DomainCatalog.Load`, D4.15, already exist but have nothing to read from on disk today),

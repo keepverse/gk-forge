@@ -229,7 +229,7 @@ class ValidatorProjectResolutionTests(unittest.TestCase):
     """⛔ `findings()` is this module's only door onto real data, and it opens by locating
     `ItemSeedValidator`. Measured on the real workspace, that helper returned None and every call
     refused with `ItemSeedValidator project not found near
-    <gk-data>/packs/fusion/data/seed/items` -- while gk-forge's
+    <gk-data>/packs/sunpetal/data/seed/items` -- while gk-forge's
     `tools/ItemSeedValidator/ItemSeedValidator.csproj` was present and resolvable.
 
     The corpus root and the validator are in SIBLING repositories, so no number of `..` hops from

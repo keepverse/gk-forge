@@ -16,7 +16,7 @@ A shape with an `antagonist` role must set `antagonistRules`, and then owner rul
 flags only (no memory of an encounter), at most one antagonist role (no ranked cast), and no `recruit`
 choice against it (no growth). Each rule is its own function, so a failure names the rule.
 
-The link-count bounds are read from `gk-data/packs/fusion/data/seed/narrative/_plan/budget.v1.json` (`arc.linkCount`), never a
+The link-count bounds are read from `gk-data/packs/sunpetal/data/seed/narrative/_plan/budget.v1.json` (`arc.linkCount`), never a
 constant: a bound no file owns is the code-owned tunable this project forbids.
 
 Read fresh on every call, never transcribed.

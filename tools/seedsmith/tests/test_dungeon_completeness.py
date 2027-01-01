@@ -7,7 +7,7 @@ the REAL committed corpus, not a synthetic fixture:
 2. `ensure_completeness_registered` + `Content/FieldMissing`/`Content/LanguageContamination`
    (`metrics/content_completeness.py`) produce real findings against that real corpus, including a
    permanent regression proof that the ALREADY-FIXED live defect
-   (`gk-data/packs/fusion/data/seed/dungeon/events/event.bargain-creature.allpeater-001.json`) stays clean.
+   (`gk-data/packs/sunpetal/data/seed/dungeon/events/event.bargain-creature.allpeater-001.json`) stays clean.
 
     python -m pytest gk-forge/tools/seedsmith/tests/test_dungeon_completeness.py -v
 """

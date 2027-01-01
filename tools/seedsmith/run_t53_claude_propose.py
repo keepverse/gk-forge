@@ -4,7 +4,7 @@ LM Studio model (which this environment cannot reach) — same substitution patt
 
 A small, deliberate batch (3 species) over REAL committed anchors and the REAL 10-affix catalog,
 picked for thematic coherence against each species' own real aptitude/posture/element/traits (read
-from `gk-data/packs/fusion/data/seed/creatures/species/**/*.json`, not guessed) and each affix's own real effect. Submitted
+from `gk-data/packs/sunpetal/data/seed/creatures/species/**/*.json`, not guessed) and each affix's own real effect. Submitted
 as 3 unanimous "samples" per species through the REAL, unmodified `entry_for`/`fixed_core_within_band`
 — an honest single judgment call, not a fabricated stochastic spread (same framing the two precedents
 above already use).

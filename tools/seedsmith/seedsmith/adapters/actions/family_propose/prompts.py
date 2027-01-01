@@ -168,7 +168,7 @@ def schema_for_call(allowed_atom_families: Sequence[str],
 
 #: Group B, spec-distribution-planner.md SS3 step 2b's own family envelope -- present as KEYS on
 #: every `family`-scoped brief A-S1 emits (measured 2026-09-04 against
-#: `gk-data/packs/fusion/data/seed/actions/_briefs/round-1.json`, all 19 family entries). A brief whose `anchor`
+#: `gk-data/packs/sunpetal/data/seed/actions/_briefs/round-1.json`, all 19 family entries). A brief whose `anchor`
 #: carries this key ABSENT is a real A-S1 defect and raises (spec SS5 acceptance #5); a key
 #: present with an EMPTY list is legal (F15's own correction) -- see `_require_family_anchor`.
 _REQUIRED_FAMILY_DERIVATION_KEYS: "tuple[str, ...]" = (
@@ -495,7 +495,7 @@ def motifs_expressed_exclude_anti_motifs(draft: Mapping[str, Any],
 def entry_for(draft: Mapping[str, Any], *, candidate_id: str, brief_id: str,
               provenance: "Mapping[str, Any] | None" = None) -> "dict[str, Any]":
     """The candidate's own action-shaped payload -- NOT a committed seed entry (spec SS3: "Never
-    write into `gk-data/packs/fusion/data/seed/actions/`. Acceptance is A-S3's; persistence is A-S6's."). `candidate_id`
+    write into `gk-data/packs/sunpetal/data/seed/actions/`. Acceptance is A-S3's; persistence is A-S6's."). `candidate_id`
     is a scratch identifier for this run, never a minted `action.family.NNNN` id -- those are
     assigned downstream, after acceptance."""
     motifs = draft.get("motifsExpressed")

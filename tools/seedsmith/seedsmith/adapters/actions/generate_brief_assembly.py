@@ -19,7 +19,7 @@ and writes, through the A-C1 envelope:
 **No shipped default for either input.** A-P2 (`family-propose`) is not built, so there is no real
 accepted-round file anywhere in this checkout to point a default at -- the same "no shipped
 default" reasoning `generate_dedup_select.py`'s own docstring already states for its own
-`--candidates`. `<plan>` has a real shipped file today (`gk-data/packs/fusion/data/seed/actions/_briefs/round-1.json`)
+`--candidates`. `<plan>` has a real shipped file today (`gk-data/packs/sunpetal/data/seed/actions/_briefs/round-1.json`)
 but this module treats it the same way `generate_validate_heal.py` treats `--briefs`: named
 explicitly by the caller every time, never guessed, so this entrypoint works unchanged against any
 round's plan, not just round 1.

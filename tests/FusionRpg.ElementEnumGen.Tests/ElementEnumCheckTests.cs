@@ -13,7 +13,7 @@ namespace FusionRpg.ElementEnumGen.Tests;
 
 /// <summary>
 /// E23 (completeness-audit.md finding B2): does the hand-written <c>ElementTypeId</c> enum still
-/// agree with <c>gk-data/packs/fusion/data/seed/elements/roster.json</c>? <see cref="ElementEnumCheck"/> is the checker;
+/// agree with <c>gk-data/packs/sunpetal/data/seed/elements/roster.json</c>? <see cref="ElementEnumCheck"/> is the checker;
 /// this is its own test plus the seam proof against the real shipped roster.
 /// </summary>
 public class ElementEnumCheckTests

@@ -18,7 +18,7 @@ Two fixture strategies are used side by side, deliberately: SYNTHETIC in-memory 
 (`make_brief`) for planted violations, vote resolution and the anchor/slot raises, so those tests
 never depend on a real round happening to contain a matching case; and A-S2's OWN real functions
 (`brief_assembly.derive.assemble_briefs`), fed A-S1's real shipped plan
-(`gk-data/packs/fusion/data/seed/actions/_briefs/round-1.json`) plus a synthetic "accepted P2 round", to prove this
+(`gk-data/packs/sunpetal/data/seed/actions/_briefs/round-1.json`) plus a synthetic "accepted P2 round", to prove this
 stage's own absent-vs-empty contract and family-action-ordering guarantee against A-S2's REAL
 behaviour rather than an assumption about its shape (spec's own instruction: "verify this against
 A-S2's own real behavior"). Where the shipped corpus can no longer supply the case at all, the
@@ -106,7 +106,7 @@ def raising_call(*args, **kwargs):
 # ---------------------------------------------------------------------------------------------
 # Synthetic fixture -- a species-scope (signature) brief shaped exactly like A-S2's own real
 # assembled output (measured against `brief_assembly.derive.assemble_brief`'s own shape and
-# `gk-data/packs/fusion/data/seed/actions/_briefs/round-1.json`'s real species entries), kept self-contained so vote/
+# `gk-data/packs/sunpetal/data/seed/actions/_briefs/round-1.json`'s real species entries), kept self-contained so vote/
 # validator/planted-violation tests do not depend on a real A-P2 round existing.
 # ---------------------------------------------------------------------------------------------
 
@@ -336,7 +336,7 @@ class SpeciesAnchorRaiseTests(unittest.TestCase):
 # ---------------------------------------------------------------------------------------------
 # The absence-vs-empty contract verified against A-S2's OWN REAL behaviour, not a synthetic
 # assumption (the task's own instruction) -- A-S1's real shipped plan
-# (`gk-data/packs/fusion/data/seed/actions/_briefs/round-1.json`) run through `brief_assembly.derive.assemble_briefs`
+# (`gk-data/packs/sunpetal/data/seed/actions/_briefs/round-1.json`) run through `brief_assembly.derive.assemble_briefs`
 # (A-S2's real function), never a hand-rolled fixture pretending to be A-S2's output.
 #
 # One case PLANTS its corpus instead of reading the shipped one, and the distinction matters: the

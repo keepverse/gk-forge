@@ -1,7 +1,7 @@
 """One-off, real-model proof-of-concept for task J9's real prerequisite: does the FULL species-tree
 orchestration (favour-fit -> plan/quota -> node generation -> marking -> codex) actually work
 end-to-end for one REAL species, against the live local model? Never committed to the real
-gk-data/packs/fusion/data/seed tree -- writes to an isolated temp seed_root, matching this whole session's own established
+gk-data/packs/sunpetal/data/seed tree -- writes to an isolated temp seed_root, matching this whole session's own established
 "prove it for real, without touching the working tree" discipline (J7's affix PoC, J8's favour-fit/
 codex PoCs).
 """

@@ -20,7 +20,7 @@ input field.** Spec §3.2 defines `elementMatch` as comparing "a seed's declared
 against the species' catalog element, and constraint 1 (map §3) restates the same "declared
 element affinity" phrase. But no action-seed field carries one anywhere in the shipped shape: an
 atom family's own element is a per-roll `{variant}` template resolved at layer 4
-(`gk-data/packs/fusion/data/seed/items/affix-families/g-on-hit.json:29` etc — `"params": {"element": "{variant}"}`),
+(`gk-data/packs/sunpetal/data/seed/items/affix-families/g-on-hit.json:29` etc — `"params": {"element": "{variant}"}`),
 never fixed at seed time, and `kinds.py`'s own `ACTION_SEED_REQUIRED`/`ACTION_SEED_OPTIONAL`
 (spec-corpus-loader.md §3 step 4's own transcribed shape) name no `element`/`elementAffinity`
 field at all — confirmed by a direct read of `kinds.py`, not assumed. This module reads an

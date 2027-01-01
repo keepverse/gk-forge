@@ -89,7 +89,7 @@ def test_unsupported_kind_is_refused_not_guessed() -> None:
 
 def test_real_shipped_corpus_ops_are_all_within_opvocabs_closed_set() -> None:
     """Grounding check against the real 109-family corpus: every entry actually shipped in
-    `gk-data/packs/fusion/data/seed/items/affix-families/*.json` must use an op this module's transcribed vocabulary
+    `gk-data/packs/sunpetal/data/seed/items/affix-families/*.json` must use an op this module's transcribed vocabulary
     already covers — the corpus itself is the regression oracle for opvocab, not a second guess."""
     checked = 0
     for path in sorted(FAMILIES_DIR.glob("*.json")):
