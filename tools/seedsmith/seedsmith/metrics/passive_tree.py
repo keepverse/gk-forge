@@ -109,7 +109,7 @@ class PassiveTreePlanCtx:
     # in this family would ever read (the exact rule the H4 docstring above states for itself).
 
     #: H5 -- `tree-binder`'s own committed output, one entry per tree it bound
-    #: (`gk-data/packs/fusion/data/generated/passive-tree/<treeId>.json`, `ReportWriter.Serialize`'s exact shape):
+    #: (`gk-data/packs/sunpetal/data/generated/passive-tree/<treeId>.json`, `ReportWriter.Serialize`'s exact shape):
     #: `{treeId: {"treeId":.., "verdict":.., "bound": [{"nodeId":.., "atoms": [{"channelId":..,
     #: "kMicro":.., ...}]}], "refused": [...]}}`. Empty (its default) means "no bound reports were
     #: supplied" -- `TreeEqualValueMetric` reads that as "the content-side half was not asked to
@@ -1059,7 +1059,7 @@ class UnresolvedCountMetric(Metric):
     so an unresolved species was silently generated with ZERO stats. The same shape holds here: an
     `affixIds` vote that never resolves (`nodegen/run.py`'s `generate_node`, `vote.confidence ==
     "unresolved"`) produces a `NodeOutcome` with no `record` at all — the node is silently ABSENT
-    from `gk-data/packs/fusion/data/seed/passive-tree/nodes/<treeId>.json` rather than present with a broken effect,
+    from `gk-data/packs/sunpetal/data/seed/passive-tree/nodes/<treeId>.json` rather than present with a broken effect,
     which `tree-binder` has nothing to price and the tree ends up with a hole nobody flagged.
     Gating the RATE stops a run early — before the remaining thousands of calls — the moment a node
     class's brief has become systematically too ambiguous for its one voted field to converge,

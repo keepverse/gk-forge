@@ -7,8 +7,8 @@ using FusionRpg.Core.Workspace;
 // (SpeciesBuildPlanner), and writes the committed, canonically-serialised plan.
 //
 // Usage: dotnet run --project gk-forge/tools/CreatureBuildPlanGen -- [--seed <dir>] [--out <file>] [--check]
-//        --seed     default: gk-data/packs/fusion/data/seed/creatures/species, found by walking up from the working directory
-//        --out      default: gk-data/packs/fusion/data/generated/creatures/_species-build-plan.json
+//        --seed     default: gk-data/packs/sunpetal/data/seed/creatures/species, found by walking up from the working directory
+//        --out      default: gk-data/packs/sunpetal/data/generated/creatures/_species-build-plan.json
 //        --check    compare against what is on disk; write nothing; exit 1 if it differs or refuses
 //
 // Exit codes: 0 clean/written, 1 stale (--check) or the plan refuses (Phase 3, out-of-band), 2 could
@@ -140,7 +140,7 @@ if (resolved.Count == 0)
 // (904 species today) — this tool alone never followed, so 820 real, live, playable species have
 // been silently getting EMPTY aptitude shares (`SpeciesBuildPlanCatalog.SharesFor` returning
 // `EmptyShares`, indistinguishable from "not yet classified") this whole time. Fixed by reading the
-// SAME committed `gk-data/packs/fusion/data/generated/creatures/*.json` tree the live roster is actually built from, via
+// SAME committed `gk-data/packs/sunpetal/data/generated/creatures/*.json` tree the live roster is actually built from, via
 // the SQL-free `ConcreteSpeciesSeedReader`/`ConcreteSpeciesMapper` pair the Injector already uses
 // for exactly this reason (no SQL access, no `--db` needed) — never re-deriving the mapping by hand.
 var generatedCreaturesRoot = FindUp("data", "generated", "creatures");
@@ -179,7 +179,7 @@ if (duplicateAnchorKeys.Count > 0)
     return 2;
 }
 
-// A resolved anchor with no matching (Side, GameTypeId) in `gk-data/packs/fusion/data/generated/creatures` means
+// A resolved anchor with no matching (Side, GameTypeId) in `gk-data/packs/sunpetal/data/generated/creatures` means
 // `CreatureSpeciesGen` itself skipped it (some OTHER field is still unresolved, e.g. attackTempo) —
 // excluded from the plan entirely rather than written under its own unjoinable anchor text.
 // Historically this excluded most of the corpus (829 resolved anchors vs. 84 compiled-default
@@ -337,8 +337,8 @@ static void PrintCorpusShare(SpeciesBuildResult result)
 /// roots before walking up from the working directory.
 ///
 /// <para><b>Why the roots come first.</b> Before the Keepverse split the walk alone was a complete
-/// answer, because <c>gk-core/data/tuning</c> and <c>gk-data/packs/fusion/data/seed</c> sat beside this tool. After the split
-/// <c>gk-core/data/tuning</c> is in gk-core and <c>gk-data/packs/fusion/data/seed</c> is in a gk-data pack, both siblings of
+/// answer, because <c>gk-core/data/tuning</c> and <c>gk-data/packs/sunpetal/data/seed</c> sat beside this tool. After the split
+/// <c>gk-core/data/tuning</c> is in gk-core and <c>gk-data/packs/sunpetal/data/seed</c> is in a gk-data pack, both siblings of
 /// gk-forge, so the walk from here reaches the workspace root and finds neither. That is why these
 /// generators exit 2 with "could not locate gk-core/data/tuning" in the split layout while the corpus they
 /// read is present and correct. <see cref="KeepverseRoots.Roots"/> is the single place that knows

@@ -698,7 +698,7 @@ class ThemeBridgeTests(unittest.TestCase):
         self.assertEqual(coverage.orphaned, ())
 
     def test_the_species_count_is_the_index_not_the_file_count(self) -> None:
-        """⛔ The defect this module found. `ls gk-data/packs/fusion/data/seed/creatures/species/{plant,zombie} | wc -l`
+        """⛔ The defect this module found. `ls gk-data/packs/sunpetal/data/seed/creatures/species/{plant,zombie} | wc -l`
         counts FAMILY files; `_index.json` maps speciesId -> family path and is the species count.
         The two differ by more than a factor of one and a half."""
         species = len(themes_mod.shipped_species_ids())
@@ -1127,7 +1127,7 @@ class LedgerReconcileTests(unittest.TestCase):
     "reconcile".
 
     **Measured consequence on the real corpus:** all **60** `species-no-set-entry` subjects are claimed
-    done in `gk-data/packs/fusion/data/seed/items/sets/set-charm-gen.ledger.json` as `set-species-creature.<slug>`, and **0** of
+    done in `gk-data/packs/sunpetal/data/seed/items/sets/set-charm-gen.ledger.json` as `set-species-creature.<slug>`, and **0** of
     their 60 entry ids appear in any of the 885 shipped sets files (910 entry rows). Each has a
     `creature.` theme, so each is in the planning pool. `items fill --kind set --full --dry-run` therefore
     reports `toGenerate 0 | ledgered 937 | complete true` while the gap metric counts their partitions
@@ -1307,7 +1307,7 @@ class LedgerReconcileRepairTests(unittest.TestCase):
     """`items repair-ledger` — drop set ledger rows whose emitted row is not on disk.
 
     The measured need, in one line: all **60** `species-no-set-entry` subjects are claimed in
-    `gk-data/packs/fusion/data/seed/items/sets/set-charm-gen.ledger.json` as `set-species-creature.<slug>` while **0** of
+    `gk-data/packs/sunpetal/data/seed/items/sets/set-charm-gen.ledger.json` as `set-species-creature.<slug>` while **0** of
     their 60 entry ids appear in any of the 885 shipped sets files. Claimed, never written, and
     invisible from both directions — `items fill --kind set` reported `complete: true` while the gap
     metric counted the same partitions empty.

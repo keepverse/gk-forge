@@ -2,7 +2,7 @@
 whose `grants[]` names a family the production atom catalog cannot resolve (`ReferenceUnresolved`).
 
 **Generator defect, fixed separately.** `granted_family_vocabulary()` used to return
-`registries.load_atom_families()` — all of `gk-data/packs/fusion/data/seed/atoms/**`, including the hand-authored
+`registries.load_atom_families()` — all of `gk-data/packs/sunpetal/data/seed/atoms/**`, including the hand-authored
 `aura-content.json` (`atom.aura-*`) and `fx-*.json` (`atom.fx-*`) sources that no affix family
 carries. A combination grant resolves through `AtomRow.DeriveId(family, "", tier)` against the
 affix-family catalog expanded by `FamilyExpansion` (`spec-combo-bind.md` §1), so those families

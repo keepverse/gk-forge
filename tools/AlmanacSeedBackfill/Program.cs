@@ -6,12 +6,12 @@ using FusionRpg.Data;
 // back to "Creature {gameTypeId}" for every species on a database whose `almanac_seed` table has never
 // been populated — which only happens via live, incremental in-game almanac browsing
 // (RebuildAlmanacSeed's own source, type_almanac_dump). The committed corpus dump
-// (gk-data/packs/fusion/data/seed/creatures/_dump/almanac/{plant,zombie}.json, corpus-dump/module 1) already carries that same
+// (gk-data/packs/sunpetal/data/seed/creatures/_dump/almanac/{plant,zombie}.json, corpus-dump/module 1) already carries that same
 // already-parsed shape, captured once elsewhere. This tool loads it directly, once, so a database that
 // has never had a human browse the in-game almanac still gets real names instead of placeholders.
 //
 // Usage: dotnet run --project gk-forge/tools/AlmanacSeedBackfill -- [--dump <dir>] [--db <dir>]
-//        --dump   default: gk-data/packs/fusion/data/seed/creatures/_dump, found by walking up from the working directory
+//        --dump   default: gk-data/packs/sunpetal/data/seed/creatures/_dump, found by walking up from the working directory
 //        --db     default: $FUSIONRPG_DATA, else dist/FusionRpg.Server/data beside the repo root
 //
 // Exit codes: 0 written, 2 could not start.

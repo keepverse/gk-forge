@@ -3,7 +3,7 @@ using FusionRpg.Core.Workspace;
 using FusionRpg.Data;
 
 // Temporary, throwaway tool (NOT committed): seed the real dist DB's species roster directly from
-// the committed gk-data/packs/fusion/data/generated/creatures corpus, the SAME way RpgApiFactory.SeedSpeciesRoster
+// the committed gk-data/packs/sunpetal/data/generated/creatures corpus, the SAME way RpgApiFactory.SeedSpeciesRoster
 // (gk-core/tests/FusionRpg.E2E.Tests) does for E2E -- bypassing CreatureSpeciesImport's own re-derivation
 // staleness gate (which needs a full CreatureSpeciesGen regen this session has no reason to run).
 // Mirrors the exact tuning-configure prefix of FusionRpg.Server/Program.cs (everything RpgStore's

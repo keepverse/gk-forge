@@ -24,7 +24,7 @@ NAME_MAX_LEN = 64
 FLAVOR_MIN_LEN = 0
 FLAVOR_MAX_LEN = 240
 
-#: The real, closed cost-band vocabulary (`gk-data/packs/fusion/data/seed/items/_registry/bands.v1.json`, FROZEN v1;
+#: The real, closed cost-band vocabulary (`gk-data/packs/sunpetal/data/seed/items/_registry/bands.v1.json`, FROZEN v1;
 #: mirrored into the shipped materials tuning's own `costBandMultiplierPerMille`, read fresh by
 #: `load_cost_bands` below rather than hand-typed here — this tuple is only the fallback used when
 #: no tuning path is supplied, e.g. by a caller that has already loaded the tuning once).

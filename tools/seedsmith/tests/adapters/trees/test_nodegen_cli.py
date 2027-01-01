@@ -93,7 +93,7 @@ class CheckFamilyExitCodeTests(unittest.TestCase):
         test, so this metric never actually walked anything. `_cmd_check_family` now registers it
         locally (never in the shared `build_registry()`, which correctly still excludes it for every
         OTHER caller that has no seed root to give it) and wires `tree_seed_roots` to the real
-        `gk-data/packs/fusion/data/seed/passive-tree` directory it already resolved for everything else this command
+        `gk-data/packs/sunpetal/data/seed/passive-tree` directory it already resolved for everything else this command
         needs. This must print a real `visitedFileCount`, never silently skip the metric."""
         code, out = _run_captured(["check", "--family", "PassiveTree"])
         self.assertIn(code, (EXIT_CLEAN, EXIT_GAP))
@@ -163,9 +163,9 @@ class TreesGenerateDryRunTests(unittest.TestCase):
 
         `--plan-root`/`--ledger-path` both point at a fresh temp directory carrying a COPY of the
         real committed `might.v1.json` plan, never the real one — `write_seed_document`'s own
-        `seed_root` shares `--plan-root`'s root (both default to `gk-data/packs/fusion/data/seed`), so a test that left
+        `seed_root` shares `--plan-root`'s root (both default to `gk-data/packs/sunpetal/data/seed`), so a test that left
         `--plan-root` at its default would overwrite the real, committed
-        `gk-data/packs/fusion/data/seed/passive-tree/nodes/might.json` with fake test content. This is exactly the class
+        `gk-data/packs/sunpetal/data/seed/passive-tree/nodes/might.json` with fake test content. This is exactly the class
         of accidental-real-write this test exists to prevent while still exercising the real
         CLI-to-pipeline wiring end to end."""
         from seedsmith.adapters.trees.nodegen import plan_read as plan_read_mod

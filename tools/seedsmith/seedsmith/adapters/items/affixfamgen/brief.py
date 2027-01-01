@@ -19,7 +19,7 @@ asking the model to reason about ssot-charms itself.
 vocabulary.** `AtomKindRegistry.cs` names two real per-kind channel vocabularies: `PrimaryChannels`
 (a small, fixed set of real game channels for `stat.modify`, e.g. `atk`/`maxHp`/`hp`/`defense`/
 `arm1Max`/`arm2Max`) and `DerivedChannels` (267+ registered derived channels for `stat.derived`).
-Every real "NEW family" entry actually shipped in `gk-data/packs/fusion/data/seed/items/affix-families/*.json` reuses a
+Every real "NEW family" entry actually shipped in `gk-data/packs/sunpetal/data/seed/items/affix-families/*.json` reuses a
 channel a SIBLING family in the same partition already uses, on a different `op` — `atom.life-graft`
 reuses `hp` (already used by `mending`'s `Flat`); `atom.arm-hardening` reuses `defense` (already
 used by `warding`/`resilience`); `atom.prec-fixation` reuses `combat.accuracy.{variant}` (already
@@ -51,7 +51,7 @@ from .schema import affix_family_schema
 
 from ....workspace_roots import owning_base  # noqa: E402
 
-# `data/seed/**` is the CONTENT PACK's tree - gk-data/packs/fusion/data/seed - and gk-forge owns the
+# `data/seed/**` is the CONTENT PACK's tree - gk-data/packs/sunpetal/data/seed - and gk-forge owns the
 # GENERATOR, not the corpus. The split left generator inputs beside their generator, so a path walked
 # up from this file lands on gk-forge and every registry read asked gk-forge/data/seed/items/_registry,
 # a directory that does not exist. Measured, not assumed: owning_base() answers for this relative path
@@ -168,7 +168,7 @@ def free_channel_ops(partition: PartitionContext, kind_id: str) -> "tuple[tuple[
 def load_partition_context(group_id: str, *, families_dir: "Path | None" = None,
                            naming_path: "Path | None" = None) -> PartitionContext:
     """Reads the real, current partition file for `group_id` (e.g. `g.armour` ->
-    `gk-data/packs/fusion/data/seed/items/affix-families/g-armour.json`) and the group's registered stem. Raises
+    `gk-data/packs/sunpetal/data/seed/items/affix-families/g-armour.json`) and the group's registered stem. Raises
     `FileNotFoundError` if the partition has no shipped file yet — a genuinely new partition with
     zero existing families has no channel to constrain a NEW family to, which is exactly the
     out-of-scope case this brief's own docstring names, not a case to guess through."""

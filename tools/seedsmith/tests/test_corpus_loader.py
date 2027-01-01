@@ -9,7 +9,7 @@ tree. The three closed vocabularies this module reads fresh from data rather tha
 (`atomFamilies`, `pairedPayoffFamily`, family-scoped `scopeKey` — `vocab.py`'s `load_family_ids` /
 `load_pairing_keys` / `load_family_map_keys`) are hard-wired to the REAL repo paths, so entries in
 these fixtures use real, live ids for the "valid" cases (`atom.searing-strike` / `atom.volley` from
-`gk-data/packs/fusion/data/seed/items/affix-families/g-on-hit.json` — the same two ids the spec's own envelope example
+`gk-data/packs/sunpetal/data/seed/items/affix-families/g-on-hit.json` — the same two ids the spec's own envelope example
 uses; `atom.chill-punisher` / `atom.rot-punisher` from the live `pairings.json`; `cherry` from the
 live `family-map.json`) and planted-violation examples for the "invalid" cases (`"economy"`,
 `"rot"`). The one exception is the family-scoped `scopeKey` probe, which is DERIVED at call time
@@ -425,7 +425,7 @@ class ConfigFilesSurviveTests(unittest.TestCase):
 
     @unittest.skipUnless(LIVE_ACTIONS_ROOT.is_dir(), "live data/seed/actions not present in this checkout")
     def test_loading_the_live_corpus_raises_no_findings_today(self) -> None:
-        # Today `gk-data/packs/fusion/data/seed/actions/` holds only the two config files and A-S0's family-map.json,
+        # Today `gk-data/packs/sunpetal/data/seed/actions/` holds only the two config files and A-S0's family-map.json,
         # all three declared in `_manifest.json` -- no action-seed content exists yet (A-S6 hasn't
         # run), so a clean load should report zero entries and zero findings.
         result = load_committed(LIVE_ACTIONS_ROOT)

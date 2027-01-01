@@ -1,5 +1,5 @@
 """seedsmith.adapters.items.affixfamgen.emit — validated answer -> real family JSON, matching the
-shipped shape in `gk-data/packs/fusion/data/seed/items/affix-families/*.json`.
+shipped shape in `gk-data/packs/sunpetal/data/seed/items/affix-families/*.json`.
 
 Two independent things happen here, and they are kept in two functions on purpose:
 
@@ -90,7 +90,7 @@ def family_id(stem: str, word: str) -> str:
 def assemble_entry(answer: "Mapping[str, Any]", partition: PartitionContext,
                    kind_id: str) -> "dict[str, Any]":
     """Validates `answer` against real, current partition state and returns one entry dict shaped
-    like a real `gk-data/packs/fusion/data/seed/items/affix-families/*.json` entry. Raises on the first violation found
+    like a real `gk-data/packs/sunpetal/data/seed/items/affix-families/*.json` entry. Raises on the first violation found
     (id collision, illegal op, duplicate channel/op pair, illegal role, illegal tag) rather than
     silently coercing — a model or caller bug should fail loudly here, at assembly, not ship a
     corrupt family."""
@@ -140,7 +140,7 @@ def emit_document(entries: "list[dict[str, Any]]", *, batch: str, partition: str
                   source_ref: str, model: str,
                   authored_utc: str = "") -> "dict[str, Any]":
     """The full family JSON document wrapper — `schemaVersion`/`kind`/`_meta`/`entries`, matching
-    every real file under `gk-data/packs/fusion/data/seed/items/affix-families/`."""
+    every real file under `gk-data/packs/sunpetal/data/seed/items/affix-families/`."""
     return {
         "schemaVersion": 1,
         "kind": "affix-family",

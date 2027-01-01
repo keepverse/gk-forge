@@ -8,7 +8,7 @@ staging, so a file written with CRLF is committed as LF, `git status` reports it
 byte-comparison test against the committed blob fails for a reason that carries no meaning.
 
 Measured on the live corpus while writing this guard: 34 tracked files under
-`packs/fusion/data/seed/creatures/` were `w/crlf` in the working tree and `i/lf` in the blob, with
+`packs/sunpetal/data/seed/creatures/` were `w/crlf` in the working tree and `i/lf` in the blob, with
 `git status --porcelain` on all 34 returning empty. Two writers produced every one of them, and both
 were `path.write_text(json.dumps(...), encoding="utf-8")` with no `newline=`.
 

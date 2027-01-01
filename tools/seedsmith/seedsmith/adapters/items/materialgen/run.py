@@ -2,7 +2,7 @@
 `pipeline.run_ledger.RunLedger` (`generator-harness`, spec-generator-harness.md).
 
 ⛔ **Two different "already exists" questions, and the ledger only answers one of them.** The corpus
-file (`gk-data/packs/fusion/data/seed/items/materials/materials.json`) already carries hand-authored content for 17 of
+file (`gk-data/packs/sunpetal/data/seed/items/materials/materials.json`) already carries hand-authored content for 17 of
 the 27 issuable ids — content this generator did not produce and has no ledger record of. Those are
 never touched: `plan_run` only ever proposes an id that is EITHER missing from the corpus entirely,
 OR present but ledger-managed and no longer valid (a hand edit broke a row this generator produced —

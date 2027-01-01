@@ -12,7 +12,7 @@ namespace FusionRpg.ElementEnumGen.Tests;
 
 /// <summary>
 /// E23 (completeness-audit.md B2): does the hand-written <c>TraitAtomSource.Shipped()</c> still agree
-/// with the migrated trait containers under <c>gk-data/packs/fusion/data/seed/</c>? <see cref="TraitSourceCheck"/> is the
+/// with the migrated trait containers under <c>gk-data/packs/sunpetal/data/seed/</c>? <see cref="TraitSourceCheck"/> is the
 /// checker; this is its own test plus the seam proof against the real shipped content.
 /// </summary>
 public class TraitSourceCheckTests

@@ -1,7 +1,7 @@
 """seedsmith.adapters.actions.load — the load algorithm (spec-corpus-loader.md §3).
 
 Deterministic, total, and pure: no network, no database, no mutation of anything under
-`gk-data/packs/fusion/data/seed/actions/` itself. Built entirely on `Corpus.load` / `Corpus.add` / `Corpus.discover_edges`
+`gk-data/packs/sunpetal/data/seed/actions/` itself. Built entirely on `Corpus.load` / `Corpus.add` / `Corpus.discover_edges`
 (`corpus/model.py`) — this module never reimplements or forks those primitives. The one place it
 comes close (`_load_committed_corpus`'s scratch copy, below) is explained at the point it happens,
 with the specific reason `Corpus.load`'s own signature cannot express what step 2b/2c need.
@@ -268,7 +268,7 @@ def _validate_entry(entry: Entry, family_ids: "frozenset[str]", pairing_keys: "f
 # ---------------------------------------------------------------------------------------------
 
 def load_committed(actions_root: Path) -> LoadResult:
-    """Load `gk-data/packs/fusion/data/seed/actions/` (or any tree shaped like it) as the committed action corpus.
+    """Load `gk-data/packs/sunpetal/data/seed/actions/` (or any tree shaped like it) as the committed action corpus.
 
     Excludes `_rounds/` (§3 step 2b/2c); loads `_generated/`, `_briefs/`, `_reports/` and
     `_exemplars/` into the same graph as the root-level committed content, so a cross-prefix

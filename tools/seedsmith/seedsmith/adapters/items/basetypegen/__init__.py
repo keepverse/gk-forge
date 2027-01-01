@@ -1,13 +1,13 @@
 """seedsmith.adapters.items.basetypegen — the base-type generator (`base-types-gen`, item-seedgen
 module 6/Phase 3, `docs/architecture/item-seedgen/spec-base-types-gen.md`).
 
-A brief-and-answer generator authoring NEW entries into `gk-data/packs/fusion/data/seed/items/base-types/*.json`, the
+A brief-and-answer generator authoring NEW entries into `gk-data/packs/sunpetal/data/seed/items/base-types/*.json`, the
 740 real, hand/LLM-session-authored base-type identities (`authoring-fleet-plan.md`'s own words:
 *"750 identities across 30 role-frames | W1 · 60 agents"*) that replace what was today a one-time
 authoring wave with no generator behind it.
 
 **The 30 role-frame taxonomy, found and cited (spec acceptance #4), never re-invented**:
-`gk-data/packs/fusion/data/seed/items/_registry/core.v1.json` → `roles.list`'s 15 body `roleId` rows × the two body
+`gk-data/packs/sunpetal/data/seed/items/_registry/core.v1.json` → `roles.list`'s 15 body `roleId` rows × the two body
 frames (`humanoid`, `plant`) = 30 role-frames, matching `naming.v1.json`'s own
 `idNamespaces.baseTypes.totalCombinations` ("15 roles × 2 frames × 2 bands = 60" — 60 partitions
 covering those 30 role-frames, two bands each). The commander-only `standard` role

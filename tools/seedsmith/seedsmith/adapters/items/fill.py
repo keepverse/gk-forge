@@ -24,7 +24,7 @@ from .defaults import FILL_KIND_ORDER, ITEM_SEED_ROOT
 
 DispatchFn = Callable[[list[str]], int]
 
-#: Kinds that write under gk-data/packs/fusion/data/seed/items/ via --out-dir (need allow-production).
+#: Kinds that write under gk-data/packs/sunpetal/data/seed/items/ via --out-dir (need allow-production).
 PRODUCTION_KINDS = frozenset({"set", "charm", "combination"})
 
 #: Closed grids that explode without --limit unless --full.

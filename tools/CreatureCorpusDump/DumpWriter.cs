@@ -809,7 +809,7 @@ public static class DumpWriter
 
     // --- type_base_stats: the game's own static table, committed so a generator never reads a DB ---
     // creature-seed R-CS1's own unnamed precondition: the measured stats live only in the local,
-    // uncommitted dist/FusionRpg.Server/data/rpg-hot.sqlite, while gk-data/packs/fusion/data/generated/creatures/** is
+    // uncommitted dist/FusionRpg.Server/data/rpg-hot.sqlite, while gk-data/packs/sunpetal/data/generated/creatures/** is
     // committed and CI byte-compares it. A generator reading the live DB would make a committed
     // artifact depend on uncommitted local state. This is the same committed-capture pattern the
     // four payload files above already established, kept in its OWN file with its OWN hash — see

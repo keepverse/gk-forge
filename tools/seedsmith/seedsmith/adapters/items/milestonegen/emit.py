@@ -2,7 +2,7 @@
 entry shape.
 
 **The `atom.<name>` id convention, read from the real corpus, not invented.** Every one of the ten
-real `gk-data/packs/fusion/data/seed/items/enhancement-milestones/milestones.json` entries follows
+real `gk-data/packs/sunpetal/data/seed/items/enhancement-milestones/milestones.json` entries follows
 `runtimeFamily = "atom.enhance-" + slug`, `nameKey = "enh.enhance-" + slug`, where `slug` is the
 kebab-case tail of the `name` field after its `"Enhancement "` prefix (`"Enhancement Vigor"` ->
 `vigor` -> `atom.enhance-vigor` / `enh.enhance-vigor`, `enh.001`). `slug_from_name` reproduces

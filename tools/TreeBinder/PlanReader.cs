@@ -6,7 +6,7 @@ using FusionRpg.Core.PassiveTree.State;
 namespace FusionRpg.Tools.TreeBinder;
 
 /// <summary>
-/// Reads one `tree-plan` output file (`gk-data/packs/fusion/data/seed/passive-tree/plan/&lt;treeId&gt;.v1.json`, B1) into
+/// Reads one `tree-plan` output file (`gk-data/packs/sunpetal/data/seed/passive-tree/plan/&lt;treeId&gt;.v1.json`, B1) into
 /// this module's own <see cref="BindInputNode"/> shape. `deliberateHole` is `tree-plan`'s own field
 /// (read here if present, defaulted otherwise — see <see cref="BindInputNode.DeliberateHole"/>'s own
 /// doc comment). `budgetShareMilli` is read as given (R4) — never recomputed from a tier weight.
@@ -142,7 +142,7 @@ public static class PlanReader
 
     /// <summary>seedsmith-content-standard, passive-tree-identity-content (2026-09-08): reads the
     /// tree's own real generated display name/description from its committed identity file
-    /// (`gk-data/packs/fusion/data/seed/passive-tree/identity/&lt;treeId&gt;.json`) — a SEPARATE per-tree file, matching
+    /// (`gk-data/packs/sunpetal/data/seed/passive-tree/identity/&lt;treeId&gt;.json`) — a SEPARATE per-tree file, matching
     /// this program's own existing `plan/&lt;treeId&gt;.v1.json`/`nodes/&lt;treeId&gt;.json`
     /// convention, since identity content is a genuinely different generation stage from either.
     /// `identityJson` is `null` for a tree the identity stage has not reached yet — returns

@@ -1,6 +1,6 @@
 """seedsmith.adapters.actions.type_weights.derive — spec-type-weights.md §3's seven steps.
 
-Reads ONLY `gk-data/packs/fusion/data/seed/actions/_generated/role-lean.json`'s already-derived fields
+Reads ONLY `gk-data/packs/sunpetal/data/seed/actions/_generated/role-lean.json`'s already-derived fields
 (`leanOrder`/`leanSource`/`separation`/`family`/`element`/`signals`) — never A-S0's own raw inputs
 (the catalog, the anchor tree, motif/family-assignments), matching spec §2's Reads table exactly.
 `RoleLeanRow` below is this module's own narrow view of one role-lean.json entry; the parser that

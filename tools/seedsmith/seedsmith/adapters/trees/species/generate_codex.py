@@ -6,7 +6,7 @@ result-producing, no persistence: matching
 `species/plan.py`'s own scope discipline (a DETERMINISTIC half exists with no file writer of its
 own), this module is the MODEL-CALLING half with the identical property — it returns results in
 memory and never decides where a committed per-species seed file lives, because that file does not
-exist yet. `gk-data/packs/fusion/data/seed/passive-tree/species/<speciesId>.json` (spec's own Project structure table:
+exist yet. `gk-data/packs/sunpetal/data/seed/passive-tree/species/<speciesId>.json` (spec's own Project structure table:
 "THE SEED — enums + prose + codexSummary") is written ALONGSIDE a species tree's own generated
 nodes, by the still-unbuilt full orchestration this task (J8) also owns — building a throwaway
 output path for this stage alone, ahead of that real writer, would just be work to redo.

@@ -34,7 +34,7 @@ class ActionCoverageCtx:
     "load once, hand to every metric" shape `CreatureDumpCtx` already established for T1.10.
 
     `accepted_rows`: the corpus this report measures — A-S3's survivors plus whatever is already
-    committed under `gk-data/packs/fusion/data/seed/actions/` (A-C1's own load). A partial smoke corpus is legal while
+    committed under `gk-data/packs/sunpetal/data/seed/actions/` (A-C1's own load). A partial smoke corpus is legal while
     the model stages are being proven — every metric below must degrade to an honest,
     non-alarming empty report rather than a spurious wall of GAP findings, and the coverage-report
     algorithm's own quota-vs-zero handling (mirroring `metrics/distribution.py:CellDeviation`'s

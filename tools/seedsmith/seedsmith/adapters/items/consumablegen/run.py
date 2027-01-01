@@ -4,7 +4,7 @@ Two separate jobs live here, and they read two different corpora:
 
 1. **Reconcile the real 60-entry corpus** (`load_corpus` / `reconcile_grants_and_cooldowns`) —
    acceptance criterion 2. This is a pure read: it never writes into
-   `gk-data/packs/fusion/data/seed/items/consumables/*.json` (out of scope per the spec's own Boundaries — "deciding
+   `gk-data/packs/sunpetal/data/seed/items/consumables/*.json` (out of scope per the spec's own Boundaries — "deciding
    whether/how those 60 specific rows should grant an action is a content decision... not this
    generator's to make unprompted").
 2. **Plan and persist newly generated rows** through `pipeline.run_ledger.RunLedger` — acceptance
@@ -208,7 +208,7 @@ def _current_registry_versions() -> "dict[str, int]":
 
 def write_partition_file(entries: "list[dict]", *, path: Path, partition: str, batch_name: str,
                           model: str, authored_utc: str, source_ref: str) -> Path:
-    """Writes ONE new `gk-data/packs/fusion/data/seed/items/consumables/*.json` file: same top-level shape as the shipped
+    """Writes ONE new `gk-data/packs/sunpetal/data/seed/items/consumables/*.json` file: same top-level shape as the shipped
     `k1.json`/`k2.json`/`k3.json` (`schemaVersion`, `kind`, `_meta`, `entries`), same atomic
     temp-file-then-`os.replace` discipline `RunLedger.write_done` and `gemgen/run.py`'s own
     `write_partition_file` both use — a killed process leaves either no file or a complete one, never

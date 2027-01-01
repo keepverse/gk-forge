@@ -7,7 +7,7 @@ using FusionRpg.Tools.ItemSeedValidator;
 //
 // Usage: dotnet run --project gk-forge/tools/ItemSeedValidator -- [seed root] [--warnings-as-errors]
 //        [--list-partitions] [--list-partitions-json] [--collision-groups] [--normalize-names] [--combo-budget-dump] [--check-names] [--findings-json [--codes=A,B,C]]
-//        default seed root: gk-data/packs/fusion/data/seed/items, found by walking up from the working directory.
+//        default seed root: gk-data/packs/sunpetal/data/seed/items, found by walking up from the working directory.
 
 var warningsAsErrors = args.Contains("--warnings-as-errors", StringComparer.Ordinal);
 // Briefs are generated from the allocation, and every partition-id defect this build has hit came

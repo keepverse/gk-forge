@@ -33,7 +33,7 @@ CODEX_SUMMARY_MAX_LENGTH = 140
 #: A conservative channel-id-shaped token: lowercase segments (each at least TWO characters, so a
 #: single-letter abbreviation like "e.g." can never match) joined by dots, e.g. `combat.power.fire`
 #: or `stat.modify` — the exact shape every real channel/atom kind id in this repo takes
-#: (`docs/architecture/power/ssot-power-scale.md`'s own registry, `gk-data/packs/fusion/data/seed/atoms/**`). Caught and
+#: (`docs/architecture/power/ssot-power-scale.md`'s own registry, `gk-data/packs/sunpetal/data/seed/atoms/**`). Caught and
 #: fixed while writing this module's own tests: the first draft required only one character per
 #: segment, so "e.g." false-positived as a channel id — `test_ordinary_punctuation_is_not_a_false_
 #: positive` is what found it.

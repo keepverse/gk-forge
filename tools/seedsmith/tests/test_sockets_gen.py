@@ -9,7 +9,7 @@ Two kinds of assertion here, deliberately kept apart:
   `reconcile`/`overwrite`/id-minting work in general, the same way `test_run_ledger.py` proves
   `RunLedger` works in general.
 - **Real-corpus tests** (`RealGemsCorpusTests`) run against the actual, committed
-  `gk-data/packs/fusion/data/seed/items/gems/*.json` — mirroring `test_set_charm_gen.py`'s own precedent ("almost every
+  `gk-data/packs/sunpetal/data/seed/items/gems/*.json` — mirroring `test_set_charm_gen.py`'s own precedent ("almost every
   assertion here runs against the REAL shipped corpus... that is what caught the two defects this
   module reports"). These are what prove the module's own acceptance criterion 2: the
   allocated-but-never-authored `gems/2` partition (confirmed empty by `allocated_partitions.json`

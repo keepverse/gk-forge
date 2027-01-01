@@ -25,7 +25,7 @@ public static class DropTableCheck
     };
 
     /// <summary>Kinds whose grant is a named thing rather than a category. `relic` names one
-    /// specific anchor (a `ref` into `gk-data/packs/fusion/data/seed/items/relics/`), exactly like `unique`/`charm`/
+    /// specific anchor (a `ref` into `gk-data/packs/sunpetal/data/seed/items/relics/`), exactly like `unique`/`charm`/
     /// `consumable` already do -- a relic entry without a `ref` grants nothing in particular.
     /// </summary>
     static readonly string[] NeedsRef =

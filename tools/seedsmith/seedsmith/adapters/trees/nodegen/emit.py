@@ -8,7 +8,7 @@ produces: `nameKey`. Same discipline as `items/setgen/emit.py`'s `IdRefused` —
 refused, never quietly repaired, because "silently repairing it teaches the next call nothing"
 (`setgen/distribute.py:143-144`, cited by this program's own Boundaries section).
 
-Owns writing `gk-data/packs/fusion/data/seed/passive-tree/nodes/<treeId>.json` (§6.4's middle arrow) — reusing
+Owns writing `gk-data/packs/sunpetal/data/seed/passive-tree/nodes/<treeId>.json` (§6.4's middle arrow) — reusing
 `tree-plan`'s own canonical-bytes writer (`plan.emit.canonical_json_bytes`) rather than a second
 serializer, so the byte-identical-rerun property (§7 gate 24 / H2's own acceptance bullet) holds
 for this file the same way it already holds for the plan.
@@ -234,7 +234,7 @@ def build_seed_document(tree_id: str, records: "Sequence[NodeSeedRecord]", *,
                         plan_hash: str, prompt_version: str, model: str,
                         confidence: "Mapping[str, float]" = (),
                         minority_values: "Mapping[str, Any]" = ()) -> dict:
-    """§6.4's `gk-data/packs/fusion/data/seed/passive-tree/nodes/<treeId>.json` shape: the seed's nodes plus its
+    """§6.4's `gk-data/packs/sunpetal/data/seed/passive-tree/nodes/<treeId>.json` shape: the seed's nodes plus its
     `_provenance` block (`planHash, promptVersion, model, confidence, minorityValues` — named
     verbatim in the spec's own §6.4 diagram). Refuses a duplicate `nameKey` within this tree
     BEFORE writing, per `assert_no_duplicate_name_keys`.

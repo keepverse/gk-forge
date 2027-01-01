@@ -1,13 +1,13 @@
 """seedsmith.adapters.actions.generate_type_weights — A-T1's entrypoint
 (spec-type-weights.md). Reads:
 
-    gk-data/packs/fusion/data/seed/actions/_generated/role-lean.json     (A-S0's own output; leanOrder, leanSource,
+    gk-data/packs/sunpetal/data/seed/actions/_generated/role-lean.json     (A-S0's own output; leanOrder, leanSource,
                                                        separation, family, element, signals)
     gk-core/data/tuning/action-type-weights.v1.json          (every coefficient the algorithm uses)
 
 and writes, through A-C1's envelope:
 
-    gk-data/packs/fusion/data/seed/actions/type-weights.json              kind: "action-type-weights"
+    gk-data/packs/sunpetal/data/seed/actions/type-weights.json              kind: "action-type-weights"
 
 Never touches A-S0's own raw inputs (the catalog, the anchor tree, motif/family-assignments) —
 spec §2's Reads table lists `role-lean.json` only, and this module holds to that boundary.
@@ -21,7 +21,7 @@ over `gk-forge/tools/seedsmith` returns nothing) — `seedsmith.corpus.model.Cor
 `*.json` under its root via `root.rglob("*.json")` regardless of subdirectory, so nothing downstream
 actually depends on this file's location for loading. `spec-type-weights.md` §2's own "Writes" row
 and §1's "Real gap" table both independently state the path with no `_generated/` segment
-(`gk-data/packs/fusion/data/seed/actions/type-weights.json`), matching `spec-action-seeding.md:173`'s own naming — that
+(`gk-data/packs/sunpetal/data/seed/actions/type-weights.json`), matching `spec-action-seeding.md:173`'s own naming — that
 is what this module follows, since two independently-stated, load-bearing spec citations outrank
 one unused metadata field on a KindSpec built for a different module (A-C1).
 """

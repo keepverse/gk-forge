@@ -11,7 +11,7 @@ refusal is traceable to source, not paraphrase): that function
   2. returns an EMPTY SET when `family-map.json` is absent, so a caller degrades to "nothing known"
      -- exactly wrong here, where an absent file must refuse the whole plan by name, never silently
      mint zero family trophies; and
-  3. UNIONS the legacy `gk-data/packs/fusion/data/seed/creatures/_registry/families.v1.json` compatibility registry into
+  3. UNIONS the legacy `gk-data/packs/sunpetal/data/seed/creatures/_registry/families.v1.json` compatibility registry into
      its result, which would mint `trophy.family.*` ids for families no LIVE species belongs to.
 
 Both conditions this module refuses instead (missing/unparsable file; a non-excluded species absent
@@ -21,11 +21,11 @@ from the map's key set) are exercised in `gk-forge/tools/seedsmith/tests/test_tr
 R-CS3/R-CS4: an excluded row is *"not a creature ... never counts as roster"*) has no C# runtime
 mirror yet (`creature-seed-ideal.md` header) -- `CreatureSpeciesCatalog` cannot answer "is this
 species excluded" today. The seed tree carries the mark directly, so this module reads
-`gk-data/packs/fusion/data/seed/creatures/species/**/*.json` rather than the runtime catalog.
+`gk-data/packs/sunpetal/data/seed/creatures/species/**/*.json` rather than the runtime catalog.
 
 **Casing.** `family-map.json`'s own keys are the LOWERCASED runtime id (confirmed 2026-09-19:
 `"abyssswordstar"`, `"acientsunnut"`, ...) -- the same casing `species_repair.py`'s own
-`speciesId` field already writes into `gk-data/packs/fusion/data/seed/items/sets/*.json` (task T28). This module
+`speciesId` field already writes into `gk-data/packs/sunpetal/data/seed/items/sets/*.json` (task T28). This module
 lower-cases every raw `speciesId` it reads from the seed tree at the one point it leaves the tree,
 so every id this package hands the planner (and every id the planner mints from it) matches that
 established casing -- never the tree's own mixed-case `speciesId` field verbatim.

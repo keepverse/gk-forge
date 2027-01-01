@@ -12,12 +12,12 @@ already structural. What this module adds is the REPORTED form the spec's Comman
 (`dependency_validator.py`'s own stated reason for a count, not a bool).
 
 `grants` is `EXTERNAL` (3b, resolved 2026-09-07): validated against the REAL PRODUCTION ATOM
-CATALOG — `gk-data/packs/fusion/data/seed/items/affix-families/**` expanded by `FamilyExpansion.Expand`
+CATALOG — `gk-data/packs/sunpetal/data/seed/items/affix-families/**` expanded by `FamilyExpansion.Expand`
 (`items.registries.load_authored_affix_family_ids()`), the same set the C# `ReferenceCheck`
 resolves a grant against. Identically to HARD, but never handed to `plan_backfill` — this program
 has no standing to author atom-family content that does not exist yet.
 
-⛔ **Not `load_atom_families()`.** That loader globs all of `gk-data/packs/fusion/data/seed/atoms/**`, which carries the
+⛔ **Not `load_atom_families()`.** That loader globs all of `gk-data/packs/sunpetal/data/seed/atoms/**`, which carries the
 expansion snapshot PLUS hand-authored atom sources (`aura-content.json`, `fx-*.json`,
 `patron-aura.json`, `trait-critical-hunter.json`, `extend-slot.json`) that no affix family carries.
 `GemContainerBuild`'s own doc says the runtime does NOT resolve against that directory. Using it

@@ -135,7 +135,7 @@ def derive_name_key(kind: str, name: str) -> str:
 def resolve_out_dir(out_dir: "str | Path", *, allow_production_tree: bool = False) -> Path:
     """Where rows land. Refuses the production kind directories unless explicitly authorised.
 
-    ⚠ Refuses anything under `gk-data/packs/fusion/data/seed/items/` outright when not authorised, not just the two kind
+    ⚠ Refuses anything under `gk-data/packs/sunpetal/data/seed/items/` outright when not authorised, not just the two kind
     directories: every metric in this program globs that tree recursively
     (`corpus/model.py`'s `rglob("*.json")`, `ItemSeedValidator`'s `SearchOption.AllDirectories`), so
     a sample dropped anywhere inside it moves finding counts another stream uses as a baseline.
@@ -247,7 +247,7 @@ def _base_types_dir(corpus_root: "Path | None") -> Path:
     """Resolve the base-type corpus root used by a set run.
 
     ``corpus_root`` is primarily a test/sample override. Accept both the item root and the
-    repository's ``gk-data/packs/fusion/data/seed`` root so callers cannot accidentally point the resolver at a sibling
+    repository's ``gk-data/packs/sunpetal/data/seed`` root so callers cannot accidentally point the resolver at a sibling
     kind and get an empty vocabulary.
     """
     if corpus_root is None:

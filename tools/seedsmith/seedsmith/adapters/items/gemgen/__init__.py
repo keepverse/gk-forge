@@ -1,7 +1,7 @@
 """seedsmith.adapters.items.gemgen — item module 4, `sockets-gen`
 (docs/architecture/item-seedgen/spec-sockets-gen.md).
 
-Authors the gem/insert corpus (`gk-data/packs/fusion/data/seed/items/gems/*.json`) — the fixed containers a socket
+Authors the gem/insert corpus (`gk-data/packs/sunpetal/data/seed/items/gems/*.json`) — the fixed containers a socket
 grants an existing effect family at, per `docs/architecture/item/entry-shapes.md` §1. This module
 does **not** touch the `sockets` tuning or a base type's own `socketMax` field; those are
 `base-types-gen`'s own territory (the spec's own boundary).

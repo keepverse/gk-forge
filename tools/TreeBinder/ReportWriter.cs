@@ -6,7 +6,7 @@ namespace FusionRpg.Tools.TreeBinder;
 
 /// <summary>
 /// Serializes one tree's <see cref="BinderRunReport"/> into the binder's own committed output
-/// (`gk-data/packs/fusion/data/generated/passive-tree/&lt;treeId&gt;.json`, task D2) — the REAL `tree-catalog`
+/// (`gk-data/packs/sunpetal/data/generated/passive-tree/&lt;treeId&gt;.json`, task D2) — the REAL `tree-catalog`
 /// `TreeRecord`/`NodeRecord` shape (spec-tree-catalog.md §2.1/§2.2), per `spec-tree-binder.md`'s own
 /// unambiguous Project structure table ("THIS is what ships") and its own line "`tree-catalog` owns
 /// the on-disk record shape; this module writes it and never redefines it."

@@ -1,5 +1,5 @@
 """Canonical dungeon anchor serialisation and emission (D1.11, spec-dungeon-seed-contract.md §6).
-**One object per file** — unlike the creatures anchor's per-family list — so `gk-data/packs/fusion/data/seed/dungeon/
+**One object per file** — unlike the creatures anchor's per-family list — so `gk-data/packs/sunpetal/data/seed/dungeon/
 <directory>/<id>.json` holds exactly one entry, plus one `_index.json` per directory
 (`id -> filename`) for O(1) lookup without a full-tree load.
 

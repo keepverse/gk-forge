@@ -76,7 +76,7 @@ _TUNING_FILES = ("passive-tree.v1.json", "passive-tree-targets.v2.json")
 def make_scratch_seed_and_tuning() -> "tuple[Path, Path]":
     """Copies just the real committed mirrors + tuning files C2's manifest machinery reads into a
     fresh scratch tree, so every manifest-level test is fully isolated from (and never writes into)
-    the real `gk-data/packs/fusion/data/seed`/`gk-core/data/tuning` — same isolation discipline
+    the real `gk-data/packs/sunpetal/data/seed`/`gk-core/data/tuning` — same isolation discipline
     `EmitCheckRoundTripTests` already uses for the single-tree path."""
     scratch = Path(tempfile.mkdtemp())
     seed_root = scratch / "seed"
@@ -255,7 +255,7 @@ class TreeContentHashTests(unittest.TestCase):
 
 
 class ManifestTests(unittest.TestCase):
-    """build_manifest / emit_manifest / check_manifest, fully isolated from the real gk-data/packs/fusion/data/seed."""
+    """build_manifest / emit_manifest / check_manifest, fully isolated from the real gk-data/packs/sunpetal/data/seed."""
 
     def setUp(self) -> None:
         self.seed_root, self.tuning_root = make_scratch_seed_and_tuning()

@@ -64,7 +64,7 @@ STRUCTURAL_NUMERIC_KEYS = frozenset({"ordinal", "schemaVersion", "registryVersio
 
 #: The generator-provenance keys `gk-core/scripts/guard-generated-seed.py` keys on. A file carrying any
 #: of them is generator OUTPUT, which is not what this file is: it is authored, like every other
-#: `gk-data/packs/fusion/data/seed/items/_registry/**` entry.
+#: `gk-data/packs/sunpetal/data/seed/items/_registry/**` entry.
 PROVENANCE_KEYS = ("model", "promptVersion", "batch")
 
 

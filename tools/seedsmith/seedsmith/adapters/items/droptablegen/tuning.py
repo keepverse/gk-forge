@@ -143,7 +143,7 @@ def load_curve_ids(path: "Path | None" = None) -> "frozenset[str]":
 
 def legal_role_frame_pairs(base_types_dir: "Path | None" = None) -> "frozenset[tuple[str, str]]":
     """Every `(role, frame)` pair that resolves to at least one real base-type entry today --
-    read from the actual `gk-data/packs/fusion/data/seed/items/base-types/*.json` files, never from `core.v1.json`'s
+    read from the actual `gk-data/packs/sunpetal/data/seed/items/base-types/*.json` files, never from `core.v1.json`'s
     15-role list alone, because a `(role, frame)` pair with zero authored base types (e.g.
     `standard`+`plant` before `plant-standard.json` shipped) is unresolved even though both the
     role and the frame are individually legal. `frame` here is deliberately narrower than the

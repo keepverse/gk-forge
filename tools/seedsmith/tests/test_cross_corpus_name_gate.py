@@ -60,7 +60,7 @@ def _answer(name: str) -> dict:
 class _TreeCase(unittest.TestCase):
     """A real `items/` tree, and a ledger of its OWN.
 
-    `run_batch` defaults its ledger to the REPO's `gk-data/packs/fusion/data/seed/items/_runs/materials-gen.ledger.json`. A test
+    `run_batch` defaults its ledger to the REPO's `gk-data/packs/sunpetal/data/seed/items/_runs/materials-gen.ledger.json`. A test
     that lets it would write the live 2,133-row ledger, so the temp ledger is not hygiene - it is the
     difference between a test and an incident.
     """

@@ -3,7 +3,7 @@ species (spec-content-completeness-creatures.md, `seedsmith-content-standard` Ta
 
 Two real, separate things this module does — both grounded in code already read, not assumed:
 
-1. **`corpus.model.Corpus.load()` cannot see `gk-data/packs/fusion/data/seed/creatures/species/**/*.json` at all.** It only
+1. **`corpus.model.Corpus.load()` cannot see `gk-data/packs/sunpetal/data/seed/creatures/species/**/*.json` at all.** It only
    recognises a file whose TOP-LEVEL JSON has both a `kind` string and an `entries` LIST
    (`corpus/model.py:183-186`). A species anchor file is a bare JSON ARRAY of rows
    (`anchor/emit.py`'s own `render_family_file`: `json.dumps(sorted_entries, ...)` — no wrapper at
@@ -20,7 +20,7 @@ Two real, separate things this module does — both grounded in code already rea
 
 2. **No creature-species entry, of the real, committed 904, carries any player-facing description or
    flavor field today** — confirmed by enumerating every key across every one of the 904 real
-   entries under `gk-data/packs/fusion/data/seed/creatures/species/`: the union is `_derived`, `_provenance`, `acquisition`,
+   entries under `gk-data/packs/sunpetal/data/seed/creatures/species/`: the union is `_derived`, `_provenance`, `acquisition`,
    `aptitudePrimary`, `aptitudeSecondary`, `attackTempo`, `basis`, `deployMode`, `elementPrimary`,
    `elementSecondary`, `family`, `gameTypeId`, `posture`, `pure`, `rarity`, `reach`, `reason`,
    `resourceProfile`, `side`, `speciesId`, `speciesKind`, `targetPreference`, `threatBand`, `traits`,
@@ -71,7 +71,7 @@ SPECIES_FLAVOR_FIELD = "flavor"
 
 
 def load_species_corpus(root: Path, *, into: "Corpus | None" = None) -> Corpus:
-    """Read every real species-anchor file under `root/species` (e.g. `gk-data/packs/fusion/data/seed/creatures/species`)
+    """Read every real species-anchor file under `root/species` (e.g. `gk-data/packs/sunpetal/data/seed/creatures/species`)
     into a `Corpus`, bridging the bare-array convention `Corpus.load()` cannot parse (module
     docstring, finding 1). `into` lets a caller add species entries on top of a corpus already
     built by the generic loader (which already sees `creature`/`commander-effect` correctly) instead

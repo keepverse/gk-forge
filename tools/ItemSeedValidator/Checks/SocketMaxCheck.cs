@@ -49,7 +49,7 @@ public static class SocketMaxCheck
 
     static Dictionary<string, int>? LoadCeilings(string registryDir)
     {
-        // registryDir is .../data/seed/items/_registry -- the tuning file is a sibling of gk-data/packs/fusion/data/seed.
+        // registryDir is .../data/seed/items/_registry -- the tuning file is a sibling of gk-data/packs/sunpetal/data/seed.
         var path = Path.GetFullPath(Path.Combine(registryDir, "..", "..", "..", "tuning", SocketTuningFiles.Current));
         if (!File.Exists(path)) return null;
 

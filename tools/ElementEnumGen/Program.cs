@@ -3,7 +3,7 @@ using FusionRpg.Core.Workspace;
 using FusionRpg.Tools.ElementEnumGen;
 
 // E23 content-codegen checks (completeness-audit.md B2): do the hand-written pieces that mirror
-// gk-data/packs/fusion/data/seed/** still agree with it?
+// gk-data/packs/sunpetal/data/seed/** still agree with it?
 //
 // Usage: dotnet run --project gk-forge/tools/ElementEnumGen -- [--check|--emit <path>|--trait-check|--trait-emit <path>] [seed root]
 //        --check        (default) ElementTypeId + its three companion switches vs roster.json

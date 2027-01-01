@@ -6,11 +6,11 @@ using FusionRpg.Data;
 
 // species-import (T4.6, spec-species-generator.md's downstream consumer, creature-seed module 13).
 // Re-derives every real classified anchor (the SAME way CreatureSpeciesGen does), refuses the WHOLE
-// import if the committed gk-data/packs/fusion/data/generated/creatures/** tree is stale against that re-derivation, then
+// import if the committed gk-data/packs/sunpetal/data/generated/creatures/** tree is stale against that re-derivation, then
 // writes the roster in one transaction via RpgStore.ImportSpecies — never raw SQL.
 //
 // Usage: dotnet run --project gk-forge/tools/CreatureSpeciesImport -- [--seed <dir>] [--db <dir>] [--diff-catalog]
-//        --seed   default: the content pack's data/seed/creatures/species (gk-data/packs/fusion/...),
+//        --seed   default: the content pack's data/seed/creatures/species (gk-data/packs/sunpetal/...),
 //                 else found by walking up from the working directory
 //        --out    default: the content pack's data/generated/creatures — read for the staleness check, not written
 //        --db     default: $FUSIONRPG_DATA, else dist/FusionRpg.Server/data beside the repo root
@@ -39,7 +39,7 @@ string? TakeOption(string flag)
 // WHY THE PACK IS ASKED FIRST, and why this is a fix rather than a preference. The walk-up below
 // looks for `data/seed/creatures/species` under each ancestor of the working directory, which is
 // correct only while every repository is one tree. After the split the species tree is the content
-// pack's, two segments further out: gk-data/packs/fusion/data/seed/creatures/species. Walking up
+// pack's, two segments further out: gk-data/packs/sunpetal/data/seed/creatures/species. Walking up
 // from gk-core therefore passed through `<workspace>/data/...` (absent) and kept going to the drive
 // root, so the documented default was UNREACHABLE and every run without an explicit --seed exited
 // 2 with "could not locate data/seed/creatures/species" — including the two tests that exercise this

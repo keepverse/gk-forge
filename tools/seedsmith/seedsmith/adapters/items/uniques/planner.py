@@ -30,7 +30,7 @@ from typing import Mapping
 #: (`registries.py`'s own `HYBRID_FRAME_CITATION`) a wearable unique never occupies.
 FRAMES: "tuple[str, ...]" = ("humanoid", "plant")
 
-#: axis (5) -- `gk-data/packs/fusion/data/seed/items/_registry/core.v1.json` `powerCategories.list`, the same
+#: axis (5) -- `gk-data/packs/sunpetal/data/seed/items/_registry/core.v1.json` `powerCategories.list`, the same
 #: vocabulary `unique.powerAxis` already reads in every real shipped anchor.
 AXES: "tuple[str, ...]" = ("control", "economy", "offense", "survivability", "utility")
 

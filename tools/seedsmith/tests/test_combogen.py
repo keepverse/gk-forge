@@ -222,7 +222,7 @@ class DepsTests(unittest.TestCase):
         """The offer set is the families BOTH consumers accept.
 
         SSH2.5's defect: `granted_family_vocabulary()` returned `registries.load_atom_families()` —
-        all of `gk-data/packs/fusion/data/seed/atoms/**`, which carries hand-authored atom sources (`atom.aura-*`,
+        all of `gk-data/packs/sunpetal/data/seed/atoms/**`, which carries hand-authored atom sources (`atom.aura-*`,
         `atom.fx-*`, `patron-aura`, `trait-critical-hunter`, `extend-slot`) that no affix family
         carries, so the C# `ReferenceCheck` refuses them.
 

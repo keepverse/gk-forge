@@ -6,7 +6,7 @@ Groups, mirroring `test_base_types_gen.py`'s own split:
 2. Schema / brief -- the closed answer schema and the deterministic row-slot plan.
 3. Emit -- id minting, slugging, and the assembled entry shape vs. the real shipped corpus.
 4. Harness integration -- `RunLedger` resume/reconcile/overwrite via `run.py`.
-5. Real-corpus tests -- run against the actual, committed `gk-data/packs/fusion/data/seed/items/drop-tables/*.json`,
+5. Real-corpus tests -- run against the actual, committed `gk-data/packs/sunpetal/data/seed/items/drop-tables/*.json`,
    including this module's own generated sample content (`droptable.d1-011..013`) and a REAL,
    pre-existing finding this module's own reference resolvers surface: 8 `frame: "hybrid"` rows in
    the shipped d1/d2/d3 corpus that base-types-gen never authors against (it only ever ships
@@ -102,7 +102,7 @@ class TestTuning:
 
     def test_legal_role_frame_pairs_excludes_hybrid(self):
         """base-types-gen only ever authors `humanoid`/`plant` (confirmed: zero `hybrid-*.json`
-        files under gk-data/packs/fusion/data/seed/items/base-types/) -- a `hybrid` frame never appears in the legal
+        files under gk-data/packs/sunpetal/data/seed/items/base-types/) -- a `hybrid` frame never appears in the legal
         pair set this module resolves equipment rows against, matching a real, pre-existing gap in
         the shipped drop-table corpus (see `TestRealCorpusFindings` below)."""
         pairs = tuning_mod.legal_role_frame_pairs()

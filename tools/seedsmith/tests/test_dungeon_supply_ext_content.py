@@ -1,4 +1,4 @@
-"""Validates the REAL shipped `dungeon-supply-ext` content (`gk-data/packs/fusion/data/seed/dungeon/supplies/*.json`)
+"""Validates the REAL shipped `dungeon-supply-ext` content (`gk-data/packs/sunpetal/data/seed/dungeon/supplies/*.json`)
 against the real item corpus and the real schema -- the authoritative gate for this kind, mirroring
 `test_dungeon_layouts.py`'s own "the real six shipped layouts round trip" pattern. No C# consumer
 exists yet for supply-ext content (`ConsumableCatalog.Load` takes no extension parameter --

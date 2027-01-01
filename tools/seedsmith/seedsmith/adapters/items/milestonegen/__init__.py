@@ -21,7 +21,7 @@ name via `emit.slug_from_name`, so two runs over an unchanged answer are byte-id
 kind (registered ~line 494-521, doc comment at line 517: "Ops are Flat|Increased|More — effects
 cannot emit Override") explicitly REJECTS `op == "Override"` at bind time (`Validate()`,
 line 349-357), case-insensitively. Three legal ops: `Flat`, `Increased`, `More` — PascalCase, the
-same casing the real, shipped `gk-data/packs/fusion/data/seed/items/enhancement-milestones/milestones.json` already uses
+same casing the real, shipped `gk-data/packs/sunpetal/data/seed/items/enhancement-milestones/milestones.json` already uses
 (`enh.001`: `"op": "Flat"`; `enh.004`: `"op": "Increased"`). `schema.STAT_MODIFY_OPS` transcribes
 this with the same citation discipline `affixfamgen.opvocab` uses for its own (different, sibling)
 corpus — copied independently here rather than imported, because the two modules are separate,

@@ -58,7 +58,7 @@ class RosterAndVocabularyTests(unittest.TestCase):
         self.assertEqual(vocab.counts["element"], 7)  # 6 + omni
         self.assertEqual(vocab.counts["status"], 24)  # D51: 21 -> 24, three nerve.* statuses accepted
         # `atomAttachPoint` and `atomKind` are NOT a closed vocabulary: they mirror the authored SSOT at
-        # `gk-data/packs/fusion/data/seed/passive-tree/vocabulary.json` and grow whenever the atom corpus ships a new attach
+        # `gk-data/packs/sunpetal/data/seed/passive-tree/vocabulary.json` and grow whenever the atom corpus ships a new attach
         # point. They were pinned `7` / `16` and broke when `Element` and `Siege` were added, with
         # `element.convert` and `structure.place` using them - the same class as `channelFamily` below,
         # and the fix is the same one: assert the axis MIRRORS its SSOT, never a literal. A literal here
@@ -76,7 +76,7 @@ class RosterAndVocabularyTests(unittest.TestCase):
         self.assertEqual(vocab.counts["atomTrigger"], 13)
         self.assertEqual(vocab.counts["atomTriggerAuthorable"], 11)
         # `channelFamily` is the INJECTED derived-stats catalog's own family set
-        # (`gk-data/packs/fusion/data/seed/derived-stats/catalog.json`, read by `plan/vocabulary.py:122`), so the contract is
+        # (`gk-data/packs/sunpetal/data/seed/derived-stats/catalog.json`, read by `plan/vocabulary.py:122`), so the contract is
         # that the axis MIRRORS that file — never a literal. It was pinned `55` and broke when SE1.5
         # (`325191c05`, "remove the retired channel from code and publish the catalog") published the
         # catalog at 54 entries, i.e. a deliberate retirement the pin turned into a red suite; the count
@@ -219,7 +219,7 @@ class SpeciesTreeSpecTests(unittest.TestCase):
 
 class EmitCheckRoundTripTests(unittest.TestCase):
     """Uses a scratch seed root so this suite never touches the real committed
-    gk-data/packs/fusion/data/seed/passive-tree/plan/might.v1.json."""
+    gk-data/packs/sunpetal/data/seed/passive-tree/plan/might.v1.json."""
 
     def setUp(self) -> None:
         self.scratch = Path(tempfile.mkdtemp())

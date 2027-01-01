@@ -1,5 +1,5 @@
 """seedsmith.adapters.dungeon — the party-dungeon feature (party-dungeon-map.md modules 1-2),
-wired to `gk-data/packs/fusion/data/seed/dungeon/`. spec-dungeon-registries.md, spec-dungeon-seed-contract.md.
+wired to `gk-data/packs/sunpetal/data/seed/dungeon/`. spec-dungeon-registries.md, spec-dungeon-seed-contract.md.
 
 D1.5 landed `registries.py`. D1.6-D1.8 land here: the seven `KindSpec`s (`kinds.py`), their
 schemas and ownership tables (`schema.py`), the §2 audit (`audit.py`), and this module's

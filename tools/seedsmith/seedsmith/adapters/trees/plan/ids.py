@@ -22,7 +22,7 @@ class IdMintError(ValueError):
 # J1 (2026-09-07): the first real ids to exercise this grammar that were never a plain aptitude name —
 # 5 of the 24 real status ids legitimately contain `_` or `.` (`charm_pulse`, `pact_mark`,
 # `nerve.afflicted`, `nerve.shaken`, `nerve.unsettled`, all confirmed live against
-# `gk-data/packs/fusion/data/seed/statuses/roster.json`) — `tree_id` itself must stay exactly the real id everywhere else
+# `gk-data/packs/sunpetal/data/seed/statuses/roster.json`) — `tree_id` itself must stay exactly the real id everywhere else
 # (gate quantities, file names, the roster lookup), so this maps ONLY the id-minting grammar's own
 # stricter, separator-free `tree_slug` onto it, never the id itself. Concatenation, not a hyphen:
 # a hyphen is already a structural separator in `skill.<treeSlug>-<branch>-t<tier>-<nodeKey>`, so

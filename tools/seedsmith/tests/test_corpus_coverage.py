@@ -104,7 +104,7 @@ def test_low_observed_or_stated_share_is_a_gap(tmp_path: Path):
 
 
 def test_real_committed_dump_meets_both_targets():
-    # No fixture — the real, live gk-data/packs/fusion/data/seed/creatures/_dump this program committed (T1.1/T1.2).
+    # No fixture — the real, live gk-data/packs/sunpetal/data/seed/creatures/_dump this program committed (T1.1/T1.2).
     from seedsmith.adapters.creatures.preflight import DEFAULT_DUMP_DIR
     creature_dump = load_creature_dump_ctx(DEFAULT_DUMP_DIR)
     assert creature_dump is not None

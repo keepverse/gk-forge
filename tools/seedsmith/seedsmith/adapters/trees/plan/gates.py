@@ -2,7 +2,7 @@
 §7.1, task C2).
 
 **The planner never resolves whether a `gateQuantity` has a production carrier.** It reads one
-committed file, `gk-data/packs/fusion/data/seed/passive-tree/gate-evidence.v1.json`, that names the state
+committed file, `gk-data/packs/sunpetal/data/seed/passive-tree/gate-evidence.v1.json`, that names the state
 (`carrier` | `pending`) per `gateIndexKind` — never per tree, never per individual `gateQuantity`
 instance. A tree's own `gateQuantity` string still varies per roster entry
 (`aptitude.Might@Commander` vs `aptitude.Ferocity@Commander`), but its STATE is shared by every

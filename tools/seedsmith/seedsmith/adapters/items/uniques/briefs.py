@@ -80,7 +80,7 @@ def role_for_cell(cell: Cell) -> str:
 
 def load_base_types_by_frame_and_role() -> "dict[tuple[str, str], frozenset[str]]":
     """`unique.baseType`'s real VALIDATED vocabulary, keyed by (frame, role) -- read fresh from
-    `gk-data/packs/fusion/data/seed/items/base-types/**/*.json` (62 files), restricted to `ALLOWED_ROLES` (every OTHER
+    `gk-data/packs/sunpetal/data/seed/items/base-types/**/*.json` (62 files), restricted to `ALLOWED_ROLES` (every OTHER
     role is a real `UniqueRoleQuota` refusal at import, `UniqueRuleCheck.cs`) -- measured
     2026-09-06: 24 real base types exist for every one of the 8 allowed roles, in both frames,
     uniformly."""
@@ -98,7 +98,7 @@ def acquisition_for_band(band: str) -> str:
     """ssot-uniques.md §4.5: "ordinal >= 90 is never plain drop." `firstseed` (80) is the only
     band `drop` is legal at; `sunwoven`/`almanac` (90/100) get `deterministic` instead of
     `source-locked` because `source-locked` requires a REAL domain table to bind to
-    (`dungeonBinding`, both fields refused `none`) and `gk-data/packs/fusion/data/seed/dungeon/domains/` is empty --
+    (`dungeonBinding`, both fields refused `none`) and `gk-data/packs/sunpetal/data/seed/dungeon/domains/` is empty --
     `deterministic` needs no table reference at all (it is claimed later by a domain anchor's
     `firstClearRef`, D4.28), so it is the only >= 90 acquisition this batch can ship without
     minting a dangling reference to content that does not exist yet."""
@@ -183,7 +183,7 @@ def build_unique_schema(
 
     **`fixedAtoms`/`varianceSlot` offer only families legal for `cell.frame`.** `atom_families`
     (from `load_atom_families()`) is the CATALOG question -- "does this family exist at all" --
-    with no frame information; `gk-data/packs/fusion/data/seed/items/affix-families/*.json`'s own `frames` list (read
+    with no frame information; `gk-data/packs/sunpetal/data/seed/items/affix-families/*.json`'s own `frames` list (read
     by `load_atom_family_frames()`) is the SEPARATE, real constraint `UniqueFrameCheck.cs` enforces
     after the fact (ssot-uniques.md §3.5: a family whose channel is zombie-only/plant-only on the
     other frame is "dead, not daring"). Previously the model chose from the WHOLE catalog

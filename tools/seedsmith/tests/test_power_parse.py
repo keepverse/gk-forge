@@ -17,7 +17,7 @@ FIXTURES = Path(__file__).parent / "fixtures" / "power_text"
 
 
 def fixture(name: str) -> str:
-    """Real captured text, copied verbatim from gk-data/packs/fusion/data/seed/creatures/_dump/almanac/*.json — never a
+    """Real captured text, copied verbatim from gk-data/packs/sunpetal/data/seed/creatures/_dump/almanac/*.json — never a
     hand-written approximation (spec's own testing-strategy rule)."""
     return (FIXTURES / name).read_text(encoding="utf-8")
 

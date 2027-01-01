@@ -1,6 +1,6 @@
 """Re-stamp a base-type file's `_meta.partition` to the name the registry actually allocates.
 
-⛔ **Why this is a generator verb and not a data edit.** `gk-data/packs/fusion/data/seed/items/base-types/**` is seedsmith
+⛔ **Why this is a generator verb and not a data edit.** `gk-data/packs/sunpetal/data/seed/items/base-types/**` is seedsmith
 OUTPUT - every file carries `_meta.model`, `_promptVersion` and `_batch` - so the repo rule is that a
 generated tree is repaired by changing the generator and re-running it, never by editing the JSON. This
 module is the re-run, and it is deliberately shaped like the two repairs this adapter has already shipped:

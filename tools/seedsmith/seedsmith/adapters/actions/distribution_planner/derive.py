@@ -583,8 +583,8 @@ def validate_no_family_widening(allowed_by_tier: "Mapping[str, Sequence[str]]") 
 
 
 def validate_atom_family_namespace(ids: "Sequence[str]", family_ids: "frozenset[str]") -> None:
-    """Every id must be one of the 98 authored affix families (`gk-data/packs/fusion/data/seed/items/affix-families/
-    *.json`, `entries[].id`) -- the 17 fixture rows under `gk-data/packs/fusion/data/seed/atoms/` are never eligible."""
+    """Every id must be one of the 98 authored affix families (`gk-data/packs/sunpetal/data/seed/items/affix-families/
+    *.json`, `entries[].id`) -- the 17 fixture rows under `gk-data/packs/sunpetal/data/seed/atoms/` are never eligible."""
     for fam_id in ids:
         if fam_id not in family_ids:
             raise ValueError(

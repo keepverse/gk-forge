@@ -500,7 +500,7 @@ class ProvenanceTests(unittest.TestCase):
 class PurityIntegrationTests(unittest.TestCase):
     """Spec §5 'Purity' over the real write path -- a tempfile-scoped scratch tree
     (`load._load_committed_corpus`'s own scratch-copy pattern), never the real
-    `gk-data/packs/fusion/data/seed/actions/_rounds/` tree with fabricated content (task scoping note)."""
+    `gk-data/packs/sunpetal/data/seed/actions/_rounds/` tree with fabricated content (task scoping note)."""
 
     def test_regenerate_twice_over_the_same_inputs_writes_byte_identical_files(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

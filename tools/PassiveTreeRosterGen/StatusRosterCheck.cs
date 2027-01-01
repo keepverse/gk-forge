@@ -6,7 +6,7 @@ namespace FusionRpg.Tools.PassiveTreeRosterGen;
 public sealed record StatusRosterRow(string Id, string Category, int Ordinal);
 
 /// <summary>
-/// Whether `gk-data/packs/fusion/data/seed/statuses/roster.json` still agrees with the shipped
+/// Whether `gk-data/packs/sunpetal/data/seed/statuses/roster.json` still agrees with the shipped
 /// <see cref="StatusCategoryRegistry"/> (task A3, spec-tree-plan.md §6/§9/§Reproducibility) — the
 /// mirror `tree-plan` reads so its property vocabulary never types "21" by hand. Same `--check`/
 /// `--emit` contract as `gk-forge/tools/ElementEnumGen`: the mirror is generated FROM the live registry, and

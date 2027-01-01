@@ -1,5 +1,5 @@
 """seedsmith.adapters.items.basetypegen.emit — ids, numeric resolution, and the final entry shape,
-matching the real shipped corpus (`gk-data/packs/fusion/data/seed/items/base-types/humanoid-armament-primary-a.json`)
+matching the real shipped corpus (`gk-data/packs/sunpetal/data/seed/items/base-types/humanoid-armament-primary-a.json`)
 field for field.
 
 Two independent things happen here, on purpose, the same split `affixfamgen.emit` documents for
@@ -107,7 +107,7 @@ def assemble_entry(answer: "Mapping[str, Any]", partition: PartitionContext, *, 
                    gen_tuning: "tuning.GenTuning | None" = None,
                    successor_edges_map: "Mapping[str, str] | None" = None) -> "dict[str, Any]":
     """Validates `answer` against the partition's real, current state and returns one entry dict
-    shaped exactly like a real `gk-data/packs/fusion/data/seed/items/base-types/*.json` entry. Raises on the first
+    shaped exactly like a real `gk-data/packs/sunpetal/data/seed/items/base-types/*.json` entry. Raises on the first
     violation found rather than silently coercing."""
     name = answer["name"]
     cls = answer["class"]

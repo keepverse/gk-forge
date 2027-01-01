@@ -3,7 +3,7 @@ dump tree instead of from a database.
 
 Why this module exists at all, stated plainly because it is the precondition creature-seed R-CS1
 never named: the measured stats live only in `dist/FusionRpg.Server/data/rpg-hot.sqlite`, which is
-**not committed**, while `gk-data/packs/fusion/data/generated/creatures/**` **is** committed and CI byte-compares it. A
+**not committed**, while `gk-data/packs/sunpetal/data/generated/creatures/**` **is** committed and CI byte-compares it. A
 generator that read the live database would make a committed artifact depend on uncommitted local
 state, so the capture is exported once by `gk-forge/tools/CreatureCorpusDump --base-stats` and read from
 disk here — the same committed-capture pattern the almanac/recipes/spawn-baseline files in the same

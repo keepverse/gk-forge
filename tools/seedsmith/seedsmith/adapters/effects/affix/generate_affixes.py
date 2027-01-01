@@ -6,7 +6,7 @@ precedent.
 spec nor any earlier task named where a run's own `eligibleAtoms` should come from — recorded as a
 genuine open question in `tasks/seed-to-concrete-todo.md` (T7.1's own evidence block). Resolved here
 the same way `commander_effect`'s own subjects come from a committed tree: the pool is every atom id
-the REAL shipped seed tree (`gk-data/packs/fusion/data/seed/atoms/**.json`) actually carries — not invented, not narrowed
+the REAL shipped seed tree (`gk-data/packs/sunpetal/data/seed/atoms/**.json`) actually carries — not invented, not narrowed
 by a guess at which atoms "should" be biddable, the whole shared library the model may pick from.
 `--only` narrows it to a themed subset for a smaller, more controllable run.
 
@@ -42,7 +42,7 @@ Usage:
 ⛔ **`--species-id` (task J7, spec-species-tree.md §5.2/§5.3 rule 3), added 2026-09-07.** Investigated
 against the real code before writing anything: as shipped, this tool could not target
 `affix.species.<speciesId>.*` at all — `ID_PREFIX`/`OUTPUT_DIR` were bare module constants, not
-parameters, and `gk-data/packs/fusion/data/seed/passive-tree/species/<speciesId>.json` (spec's own Project structure
+parameters, and `gk-data/packs/sunpetal/data/seed/passive-tree/species/<speciesId>.json` (spec's own Project structure
 table) is silent on where a species' OWN affix corpus should live. **Decision made and stated here,
 not left unresolved**: one file per species, `data/seed/effects/affixes/species/<speciesId>.json`,
 mirroring the identical per-species-file convention that table already uses for the tree's own
@@ -165,7 +165,7 @@ def load_slot_eligible_families(atoms_root: "Path | None" = None,
     else. A family whose variants are opaque discriminators (`a`/`b`/`c`) is structurally
     slot-shaped but semantically empty: asking a model to pick a domain for it would be asking it to
     invent a vocabulary, which is precisely the "plausible-looking guess" P1 forbids — the same
-    reason `gk-data/packs/fusion/data/seed/items/affix-families/g-armour.json`'s own authoring notes give for refusing to
+    reason `gk-data/packs/sunpetal/data/seed/items/affix-families/g-armour.json`'s own authoring notes give for refusing to
     invent a `variants.generate` vocabulary for channel-pairs.
 
     **Expected to be empty of groundable rows today, and that is the correct answer, not a bug.**

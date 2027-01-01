@@ -92,7 +92,7 @@ def _default_validator_project(root: Path) -> Path | None:
 
     ⛔ Fixed 2026-10-01. This was a stale pre-split copy of `name_repair`'s identical helper and
     carried only the walk, so `findings()` -- this module's ONLY door onto real data -- refused with
-    `ItemSeedValidator project not found near <gk-data>/packs/fusion/data/seed/items` while
+    `ItemSeedValidator project not found near <gk-data>/packs/sunpetal/data/seed/items` while
     `gk-forge/tools/ItemSeedValidator/ItemSeedValidator.csproj` sat present and resolvable.
 
     The walk alone is a pre-split shape: `ItemSeedValidator` lives in gk-forge, the corpus root is

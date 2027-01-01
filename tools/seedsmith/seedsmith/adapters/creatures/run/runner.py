@@ -825,7 +825,7 @@ def rederive_from_measured_capture(
 
     Re-fitting those boundaries is a `creature-threat.v2.json` publish through
     `gk-core/tools/tuning/publish.py` — a balance change that moves every species' `Theta`, therefore every
-    magnitude in `gk-data/packs/fusion/data/generated/creatures/**`, therefore the build plans and fusion eligibility
+    magnitude in `gk-data/packs/sunpetal/data/generated/creatures/**`, therefore the build plans and fusion eligibility
     downstream. That is an owner decision with a cascade, not a mechanical re-derivation, so this
     pass stops at the boundary and leaves the measurement visible rather than executing half of a
     balance change under the name of a data upgrade.

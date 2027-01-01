@@ -151,7 +151,7 @@ public static class KindCatalog
         // ledger were all built and proven this same day, but nothing here could validate a real
         // `combination` entry once written, since no SeedKind existed to recognize the directory
         // `combogen/authored.py`'s own `COMBINATIONS_DIR` already names
-        // (`gk-data/packs/fusion/data/seed/items/combinations/`). Field shape transcribed directly from `combogen/
+        // (`gk-data/packs/sunpetal/data/seed/items/combinations/`). Field shape transcribed directly from `combogen/
         // emit.py`'s `assemble_entry` — the one place a real entry is assembled — not guessed:
         // `shape` ("strain" or "splice", `grid.py`'s own `combination_kind`) and `aptitudes` are
         // unconditional; `archetype` (splices carry none), `hostRole` and `hostFrame` are optional,

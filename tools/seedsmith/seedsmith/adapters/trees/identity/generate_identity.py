@@ -2,7 +2,7 @@
 function (`seedsmith-content-standard`, Task 17, spec-passive-tree-identity-content.md §5). Mirrors
 `adapters.trees.species.generate_codex.resolve_codex_summaries` as closely as a two-field stage
 allows: pure result-producing, no persistence of its own — the caller decides where a committed
-per-tree identity file lives (`gk-data/packs/fusion/data/seed/passive-tree/identity/<treeId>.json`, per this module's
+per-tree identity file lives (`gk-data/packs/sunpetal/data/seed/passive-tree/identity/<treeId>.json`, per this module's
 own spec §6), the same "this module returns results in memory" boundary `generate_codex.py`
 states for itself.
 """
@@ -125,7 +125,7 @@ def resolve_tree_identities(
 
 
 def write_identity_file(identity_root: Path, tree_id: str, entry: "Mapping[str, Any]") -> Path:
-    """The real per-tree identity file writer (spec §6): `gk-data/packs/fusion/data/seed/passive-tree/identity/
+    """The real per-tree identity file writer (spec §6): `gk-data/packs/sunpetal/data/seed/passive-tree/identity/
     <treeId>.json`, matching the existing `nodes/<treeId>.json`/`plan/<treeId>.v1.json` per-tree
     convention. Canonical serialization (sorted keys, 2-space indent) matching this program's own
     established writer discipline elsewhere (`emit.py`, `run_ledger.py`)."""

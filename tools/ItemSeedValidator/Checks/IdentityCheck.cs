@@ -84,7 +84,7 @@ public static class IdentityCheck
 
     /// <summary>
     /// A NEW (not pre-existing) family whose id is nonetheless already claimed as a KEY in
-    /// `gk-data/packs/fusion/data/seed/actions/pairings.json` — `atom.chill-punisher`/`atom.rot-punisher` are the found
+    /// `gk-data/packs/sunpetal/data/seed/actions/pairings.json` — `atom.chill-punisher`/`atom.rot-punisher` are the found
     /// case (item-seed-regen coordinator item 3, 2026-09-20): genuinely minted in 2026-09-06, so
     /// <see cref="IsShippedFamilyId"/>'s "predates the partition namespaces" reasoning does not
     /// apply to them, and their body is hyphenated so its no-hyphen check would reject them anyway.

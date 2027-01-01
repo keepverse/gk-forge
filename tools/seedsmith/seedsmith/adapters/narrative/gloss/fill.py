@@ -12,7 +12,7 @@ Shape, and why it differs from the vote-based pipelines (`general-propose`, `aff
   substitution that would ship raw tokens (`spec-dungeon-generator-repair` §2).
 
 Nothing here writes the registry: `fill.py` returns a result and the commit step decides what reaches
-`gk-data/packs/fusion/data/seed/narrative/_registry/**`.
+`gk-data/packs/sunpetal/data/seed/narrative/_registry/**`.
 """
 from __future__ import annotations
 

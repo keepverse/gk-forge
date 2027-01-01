@@ -1,7 +1,7 @@
 """T7.1 (`affix-authoring`) — the real-run CLI entrypoint and its own eligible-atom-pool loader.
 Closes the "no CLI surface exists yet" / "input source unspecified" gaps T7.1's own todo evidence
 block named: the pool is now concretely "every atom id the real shipped seed tree carries," proven
-against the REAL `gk-data/packs/fusion/data/seed/atoms/**.json` files, not a synthetic fixture.
+against the REAL `gk-data/packs/sunpetal/data/seed/atoms/**.json` files, not a synthetic fixture.
 """
 from __future__ import annotations
 

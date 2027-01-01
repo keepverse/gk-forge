@@ -21,7 +21,7 @@ from seedsmith.ladders import RARITY_LADDER as _RARITY_LADDER
 # Real, shipped vocabularies — never invented here. Sources:
 #   REQUIRED_SLOT_KIND  gk-core/src/FusionRpg.Core/World/SlotTypeCatalog.cs:7-28 (SlotKind, 14 values)
 #   ELEMENT             gk-core/src/FusionRpg.Core/Combat/Element/ElementTable.cs (same 6 as the creature anchor)
-#   RARITY              gk-data/packs/fusion/data/seed/rarity/ladder.v1.json (ten-rung ladder, shared) — read via
+#   RARITY              gk-data/packs/sunpetal/data/seed/rarity/ladder.v1.json (ten-rung ladder, shared) — read via
 #                       seedsmith.ladders, never re-transcribed (tier-propagation-contract T-2)
 #   ACQUISITION_PATH    gk-core/src/FusionRpg.Core/World/Siege/Obstacles.cs:48-61 (AcquisitionPath, 4 values)
 #   REACH               reused verbatim from adapters/creatures/anchor/schema.py's own REACH tuple

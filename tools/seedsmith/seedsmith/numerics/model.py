@@ -1,6 +1,6 @@
 """seedsmith.numerics.model — locked shape constants, `ProgressionModel`, `TierBands`.
 
-Locked constants below are transcribed from `gk-data/packs/fusion/data/seed/items/_registry/bands.v1.json`'s
+Locked constants below are transcribed from `gk-data/packs/sunpetal/data/seed/items/_registry/bands.v1.json`'s
 `powerBand.tierScaling` block (read fresh 2026-08-23) — code, not data, per spec-numerics.md §3.1's
 own layering ("Shape — the formulas — code, versioned with the module — changes when a locked
 registry constant changes, rare, needs a registry bump"). `numerics` never opens that file at
@@ -56,7 +56,7 @@ class ProgressionModel(Protocol):
 class BattleRulesetProgression:
     """Implements `ProgressionModel` by reading the adapter's own `Channel.reference_base`
     callables (spec-foundation §7.1: numerics gets reference bases from `adapter.channels()`,
-    never from `gk-data/packs/fusion/data/seed/items/` directly). `content_ladder()` returns `None` — progression is a
+    never from `gk-data/packs/sunpetal/data/seed/items/` directly). `content_ladder()` returns `None` — progression is a
     stub (spec-numerics.md §6.2) — so `Balance/LadderInversion` must report `NOT_MEASURED`, never
     a pass, for as long as this is the active model.
     """

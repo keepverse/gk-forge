@@ -195,7 +195,7 @@ def schema_for_call(allowed_atom_families: Sequence[str], motifs_expressed_enum:
 # ---------------------------------------------------------------------------------------------
 
 #: A-S1's own species-scope anchor envelope (spec-distribution-planner.md SS3 step 2, measured
-#: 2026-09-04 against every `scope: "species"` entry of `gk-data/packs/fusion/data/seed/actions/_briefs/round-1.json`):
+#: 2026-09-04 against every `scope: "species"` entry of `gk-data/packs/sunpetal/data/seed/actions/_briefs/round-1.json`):
 #: `family` (nullable), `element`, `rarity`, `themeKey`, `motifs`, `antiMotifs` -- present as KEYS
 #: on every species-scope brief, `family` legally `None` for a family-less species.
 _REQUIRED_SPECIES_ANCHOR_KEYS: "tuple[str, ...]" = (
@@ -613,7 +613,7 @@ def differentiator_is_known(draft: Mapping[str, Any], context: Mapping[str, Any]
 def entry_for(draft: Mapping[str, Any], *, candidate_id: str, brief_id: str,
               provenance: "Mapping[str, Any] | None" = None) -> "dict[str, Any]":
     """The candidate's own action-shaped payload -- NOT a committed seed entry (spec SS3: "Never
-    write into `gk-data/packs/fusion/data/seed/actions/`. Acceptance is A-S3's; persistence is A-S6's."). `candidate_id`
+    write into `gk-data/packs/sunpetal/data/seed/actions/`. Acceptance is A-S3's; persistence is A-S6's."). `candidate_id`
     is a scratch identifier for this run, never a minted `action.species.NNNN` id -- those are
     assigned downstream, after acceptance. Also NEVER a promotion to `Innate` -- that is A-S6's
     job alone, model-free permanently (spec SS3), and nothing in this module ever reads or writes

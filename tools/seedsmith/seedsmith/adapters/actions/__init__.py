@@ -1,5 +1,5 @@
 """seedsmith.adapters.actions — the `action-corpus` program's adapter, wired to
-`gk-data/packs/fusion/data/seed/actions/` (spec-corpus-loader.md, module A-C1).
+`gk-data/packs/sunpetal/data/seed/actions/` (spec-corpus-loader.md, module A-C1).
 
 Structured the same way as `adapters/items` (the smaller of the two existing real adapters, per
 this module's own build instructions): `kinds.py` for the ten `KindSpec`s, `vocab.py` for the

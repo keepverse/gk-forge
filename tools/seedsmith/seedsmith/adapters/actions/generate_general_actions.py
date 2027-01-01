@@ -9,7 +9,7 @@ instead of calling once.
     python -m seedsmith.adapters.actions.generate_general_actions --count 5          # real calls
 
 **Where candidates land, decided here because no prior module decided it.** Spec SS3 forbids
-writing into `gk-data/packs/fusion/data/seed/actions/` in the sense that matters -- an ACCEPTED `kind: "action-seed"`
+writing into `gk-data/packs/sunpetal/data/seed/actions/` in the sense that matters -- an ACCEPTED `kind: "action-seed"`
 entry at the corpus root ("Acceptance is A-S3's; persistence is A-S6's"). It does not forbid the
 whole subtree: A-S1 already writes `_briefs/` and A-S4 already writes `_rounds/` there, both
 underscore-prefixed scratch directories a fellow module in this exact domain owns. Neither A-S1

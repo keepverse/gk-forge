@@ -6,7 +6,7 @@ Spec §5's eight named cases plus §6's seven acceptance criteria. Same fixture 
 prior module in this session established for an absent real upstream: A-P2 (`family-propose`) has
 never run for real, so every test below proves the assembly logic against synthetic, in-memory
 "accepted round" fixtures. The one thing that IS real here -- unlike A-P2's own output -- is A-S1's
-own plan: `gk-data/packs/fusion/data/seed/actions/_briefs/round-1.json` was generated for real earlier this session, and
+own plan: `gk-data/packs/sunpetal/data/seed/actions/_briefs/round-1.json` was generated for real earlier this session, and
 `ByteIdenticalToRealRound1Tests` reads it directly to prove non-`familyActions` fields are carried
 through untouched, rather than trusting a synthetic plan fixture to catch a re-derivation bug.
 """
@@ -231,7 +231,7 @@ class OnlyAcceptedActionsAppearTests(unittest.TestCase):
 # ---------------------------------------------------------------------------------------------
 
 class ByteIdenticalToRealRound1Tests(unittest.TestCase):
-    """Reads the REAL `gk-data/packs/fusion/data/seed/actions/_briefs/round-1.json` A-S1 wrote earlier this session --
+    """Reads the REAL `gk-data/packs/sunpetal/data/seed/actions/_briefs/round-1.json` A-S1 wrote earlier this session --
     never a synthetic plan fixture -- so a re-derivation bug in this module (recomputing a slot,
     an anchor field, a pairing role...) cannot hide behind a fixture that happens to match."""
 
@@ -355,7 +355,7 @@ class OfflineGuaranteeTests(unittest.TestCase):
 
 # ---------------------------------------------------------------------------------------------
 # Entrypoint integration -- real write path, always a tempfile-scoped tree, never the real
-# `gk-data/packs/fusion/data/seed/actions/` tree (A-P2 has not run for real; this module's spec explicitly forbids
+# `gk-data/packs/sunpetal/data/seed/actions/` tree (A-P2 has not run for real; this module's spec explicitly forbids
 # fabricating an "accepted round" file into the real corpus).
 # ---------------------------------------------------------------------------------------------
 

@@ -1,5 +1,5 @@
 """`anchor-emit` (creature-seed module 8, spec-anchor-emit.md) — writes classified anchors to
-`gk-data/packs/fusion/data/seed/creatures/species/**.json` as seed files (item/seed-contract.md's law): the seed is
+`gk-data/packs/sunpetal/data/seed/creatures/species/**.json` as seed files (item/seed-contract.md's law): the seed is
 generator input, never rows a runtime reads.
 """
 from __future__ import annotations

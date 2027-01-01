@@ -15,7 +15,7 @@ using AptitudeTuningLoader = FusionRpg.Core.Stats.Aptitudes.AptitudeTuningLoader
 // or any database — read-only end to end.
 //
 // Usage: dotnet run --project gk-forge/tools/CreatureQualityReport -- [--seed <dir>] [--trials N] [--json <path>]
-//        --seed    default: gk-data/packs/fusion/data/seed/creatures/species, found by walking up from the working directory
+//        --seed    default: gk-data/packs/sunpetal/data/seed/creatures/species, found by walking up from the working directory
 //        --trials  duels per species-vs-baseline fight (default 300 — enough to separate a real
 //                   stomp from noise without the tool taking minutes on a 900-species corpus)
 //        --json    also write the full report as machine-readable JSON, for diffing between runs

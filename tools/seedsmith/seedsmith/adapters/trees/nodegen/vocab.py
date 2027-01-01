@@ -4,7 +4,7 @@ spec-tree-language.md §3 rows 11-12, §5.1); `permitted_for_branch` is task H3'
 ⛔ Same standing rule `items/setgen/vocab.py` states for its own vocabulary: **never derive a
 design proportion from a snapshot of a generated corpus — count it, or don't quote it.** D22 (§3):
 "Every effect is an affix from the shipped catalog. No passive-specific effect vocabulary exists in
-this module" — so this module reads the SAME `gk-data/packs/fusion/data/seed/items/affix-families/*.json` the item
+this module" — so this module reads the SAME `gk-data/packs/sunpetal/data/seed/items/affix-families/*.json` the item
 program already ships, rather than authoring a tree-specific effect library.
 
 Counted 2026-09-12 (§3 row 11-12, §5.1): **125 families**, **seven** distinct `tags` values —
@@ -153,7 +153,7 @@ def load_affix_families(directory: "Path | None" = None) -> "list[dict]":
 
 
 def load_generated_rows(generated_dir: "Path | None" = None) -> "dict[str, list[dict]]":
-    """Emitted atom rows by family id, read fresh from `gk-data/packs/fusion/data/seed/atoms/generated/`. The P5.1
+    """Emitted atom rows by family id, read fresh from `gk-data/packs/sunpetal/data/seed/atoms/generated/`. The P5.1
     resolvability ground truth: only families with at least one bindable row may be offered."""
     from pathlib import Path as _Path
 

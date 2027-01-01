@@ -12,7 +12,7 @@ ledger is true. When it is not, the failure is silent and total, because every c
   * while `tasks/reports/ISG-gap-2-per-partition.json` independently counted the same partitions empty.
 
   Two views, flatly contradictory, and neither pointing at the ledger. Measured: **all 60**
-  `species-no-set-entry` subjects are claimed in `gk-data/packs/fusion/data/seed/items/sets/set-charm-gen.ledger.json` as
+  `species-no-set-entry` subjects are claimed in `gk-data/packs/sunpetal/data/seed/items/sets/set-charm-gen.ledger.json` as
   `set-species-creature.<slug>`, and **0** of their 60 entry ids (`set.cherrybomb-001` and 59 others)
   appear in any of the 885 shipped sets files, which hold 910 entry rows. So 60 real, themed species —
   `cherrybomb`, `cornpult`, `seashroom`, `sunflower` — were claimed and never written, permanently

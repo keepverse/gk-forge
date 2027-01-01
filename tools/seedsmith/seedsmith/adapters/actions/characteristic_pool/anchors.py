@@ -1,12 +1,12 @@
 """seedsmith.adapters.actions.characteristic_pool.anchors — the classified species anchor tree
-(spec §2's fifth "Reads" row: `gk-data/packs/fusion/data/seed/creatures/species/**/*.json`, the optional 19-species
+(spec §2's fifth "Reads" row: `gk-data/packs/sunpetal/data/seed/creatures/species/**/*.json`, the optional 19-species
 enrichment of posture/reach/targetPreference/attackTempo).
 
 **A live-data finding, not a defect in this module — read before trusting any specific count.**
-Spec §1 cites `gk-data/packs/fusion/data/seed/creatures/species/_index.json` at "28 entries" and a four-way join of "8"
+Spec §1 cites `gk-data/packs/sunpetal/data/seed/creatures/species/_index.json` at "28 entries" and a four-way join of "8"
 (measured 2026-09-03, the day the spec was written). As of this module's own build (same day,
 later), that file is **modified but uncommitted** (`git status`: `M
-gk-data/packs/fusion/data/seed/creatures/species/_index.json`, plus dozens of untracked `plant/*.json` anchor files) — a
+gk-data/packs/sunpetal/data/seed/creatures/species/_index.json`, plus dozens of untracked `plant/*.json` anchor files) — a
 concurrent, unrelated creature-species-classification pass is actively growing the tree WHILE this
 module was being written: three separate measurements taken minutes apart during this module's
 own build returned three different totals (28 -> 68 -> 87 unique anchor rows), and the

@@ -13,8 +13,8 @@ using FusionRpg.Core.Workspace;
 // Usage: dotnet run --project gk-forge/tools/CreatureSpeciesGen -- [--seed <dir>] [--out <dir>] [--check]
 //                                                       [--explain <speciesId>]
 //                                                       [--export-legacy <path>]
-//        --seed     default: gk-data/packs/fusion/data/seed/creatures/species, found by walking up from the working directory
-//        --out      default: gk-data/packs/fusion/data/generated/creatures
+//        --seed     default: gk-data/packs/sunpetal/data/seed/creatures/species, found by walking up from the working directory
+//        --out      default: gk-data/packs/sunpetal/data/generated/creatures
 //        --check    compare against what is on disk; write nothing; exit 1 if anything differs
 //        --explain  print the full derivation chain for one species; write nothing
 //        --export-legacy   write the SHIPPED, COMPILED 84-species catalog's own
@@ -199,8 +199,8 @@ static void Explain(
 /// roots before walking up from the working directory.
 ///
 /// <para><b>Why the roots come first.</b> Before the Keepverse split the walk alone was a complete
-/// answer, because <c>gk-core/data/tuning</c> and <c>gk-data/packs/fusion/data/seed</c> sat beside this tool. After the split
-/// <c>gk-core/data/tuning</c> is in gk-core and <c>gk-data/packs/fusion/data/seed</c> is in a gk-data pack, both siblings of
+/// answer, because <c>gk-core/data/tuning</c> and <c>gk-data/packs/sunpetal/data/seed</c> sat beside this tool. After the split
+/// <c>gk-core/data/tuning</c> is in gk-core and <c>gk-data/packs/sunpetal/data/seed</c> is in a gk-data pack, both siblings of
 /// gk-forge, so the walk from here reaches the workspace root and finds neither. That is why these
 /// generators exit 2 with "could not locate gk-core/data/tuning" in the split layout while the corpus they
 /// read is present and correct. <see cref="KeepverseRoots.Roots"/> is the single place that knows

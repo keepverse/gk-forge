@@ -6,7 +6,7 @@ it.** The capability vocabulary is the ceiling on how many genuinely different s
 (ssot-sets §3.2 puts exactly one capability atom on every set, at its lowest threshold), so a
 transcribed "60" that has drifted is a design conclusion drawn from a stale number.
 
-Counted fresh from `gk-data/packs/fusion/data/seed/items/affix-families/*.json` on every call. Measured 2026-09-04:
+Counted fresh from `gk-data/packs/sunpetal/data/seed/items/affix-families/*.json` on every call. Measured 2026-09-04:
 
     98 families = 42 capability + 56 stat
     capability picks : 39 element-free  +  3 x 7 variant                        =  60

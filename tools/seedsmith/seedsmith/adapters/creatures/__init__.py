@@ -1,5 +1,5 @@
 """seedsmith.adapters.creatures — the creatures feature (seedsmith-map.md §3b, feature 2), wired to
-`gk-data/packs/fusion/data/seed/creatures/`. spec-adapter-creatures.md.
+`gk-data/packs/sunpetal/data/seed/creatures/`. spec-adapter-creatures.md.
 
 **Done means:** `StubAdapter`-shaped, `ItemsAdapter`-sized. `channels()` is empty — creatures carry no
 magnitude (rarity is a band, Theta comes from the power ladder), so `numerics` stays inert for this

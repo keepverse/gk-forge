@@ -257,7 +257,7 @@ def plan_run(*, kind: str, population: str, tuning: SetCharmGenTuning, vocabular
 
     `reconcile=True` additionally requires the emitted entry to be **on disk** before a ledger row is
     believed, so a ledger that outlived its corpus rows re-plans them. Measured need: all 60
-    `species-no-set-entry` subjects are claimed done in `gk-data/packs/fusion/data/seed/items/sets/set-charm-gen.ledger.json`
+    `species-no-set-entry` subjects are claimed done in `gk-data/packs/sunpetal/data/seed/items/sets/set-charm-gen.ledger.json`
     as `set-species-creature.<slug>` while **0** of their 60 entry ids appear in any of the 885 shipped
     sets files — 60 real themed species, permanently unschedulable, reported as `complete: true`.
 

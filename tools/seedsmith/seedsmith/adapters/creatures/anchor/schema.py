@@ -19,7 +19,7 @@ from seedsmith.ladders import THREAT_BAND as _THREAT_BAND
 #   POSTURES      gk-core/src/FusionRpg.Core/Stats/Aptitudes/Aptitude.cs (enum Posture)
 #   DEPLOY_MODE   gk-core/src/FusionRpg.Core/Creatures/CreatureRarity.cs (enum CreatureDeployMode)
 #   ACQUISITION   gk-core/src/FusionRpg.Core/Creatures/CreatureRarity.cs (enum CreatureAcquisition, [Flags])
-#   RARITY        gk-data/packs/fusion/data/seed/rarity/ladder.v1.json (ten-rung ladder, creatures adopted 2026-09-01)
+#   RARITY        gk-data/packs/sunpetal/data/seed/rarity/ladder.v1.json (ten-rung ladder, creatures adopted 2026-09-01)
 #   THREAT_BAND   gk-core/data/tuning/creature-threat.v1.json (creature-seed module 4)
 # Both are READ from their declaring files via seedsmith.ladders (tier-propagation-contract
 # T-2) — never re-transcribed here.

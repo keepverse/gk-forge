@@ -79,9 +79,9 @@ class RunPlan:
 
 def granted_family_vocabulary() -> "tuple[str, ...]":
     """What a combination may GRANT: every family the REAL PRODUCTION ATOM CATALOG can actually
-    materialise — `gk-data/packs/fusion/data/seed/items/affix-families/**` that `FamilyExpansion.Expand` does NOT refuse,
+    materialise — `gk-data/packs/sunpetal/data/seed/items/affix-families/**` that `FamilyExpansion.Expand` does NOT refuse,
     i.e. `registries.load_materialised_affix_family_ids()` = `load_authored_affix_family_ids()` ∩ the
-    families in `gk-data/packs/fusion/data/seed/atoms/generated/**`.
+    families in `gk-data/packs/sunpetal/data/seed/atoms/generated/**`.
 
     strain-splice-host SSH2.1: a grant is never socketed — it resolves to an atom when the combination
     BINDS (module 4, `combo-bind`) — so unlike an ingredient it never needs to be gem-suppliable.
@@ -92,7 +92,7 @@ def granted_family_vocabulary() -> "tuple[str, ...]":
     container at boot — 69 grants over 63 shipped entries. The offer set is therefore the intersection,
     which is still strictly larger than the gem-suppliable ingredient set.
 
-    ⛔ **`load_atom_families()` is still the WRONG loader here.** It globs ALL of `gk-data/packs/fusion/data/seed/atoms/**`,
+    ⛔ **`load_atom_families()` is still the WRONG loader here.** It globs ALL of `gk-data/packs/sunpetal/data/seed/atoms/**`,
     which adds hand-authored atom sources (`aura-content.json`'s `atom.aura-*`, `fx-*.json`'s
     `atom.fx-*`, `patron-aura.json`'s, `trait-critical-hunter.json`'s, `extend-slot.json`'s) that no
     affix family carries and `ReferenceCheck` refuses — SSH2.5's own live defect (19

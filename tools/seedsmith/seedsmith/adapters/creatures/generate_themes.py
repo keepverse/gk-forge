@@ -38,7 +38,7 @@ FORWARD_MAP = {
 
 #: The current rung ids — the closed vocabulary a v2 rarity must belong to.
 #:
-#: Read from the declaring file (`gk-data/packs/fusion/data/seed/rarity/ladder.v1.json`, via `seedsmith.ladders`), never
+#: Read from the declaring file (`gk-data/packs/sunpetal/data/seed/rarity/ladder.v1.json`, via `seedsmith.ladders`), never
 #: restated here. It used to be a literal tuple of all ten ids, which is exactly what T-2 bans: a
 #: second copy of a ladder that a rung rename or insertion would silently desynchronise.
 #: `LadderRestatementGuardTests` existed to catch that and could not — it crashed enumerating an
@@ -165,7 +165,7 @@ def regenerate(root: Path = CREATURES_ROOT, *, rebuild: bool = False, write: boo
         # newline="\n": a text-mode write otherwise emits the OS line ending (CRLF on Windows) even
         # when the committed file is LF, rewriting every line of a corpus file the change meant to
         # touch once. Found by lane sgc-2 2026-09-21 (todo row T51): it made a FULL seedsmith run
-        # dirty gk-data/packs/fusion/data/seed/creatures/_registry/themes.v2.json, and made test_themes_v2.py's own
+        # dirty gk-data/packs/sunpetal/data/seed/creatures/_registry/themes.v2.json, and made test_themes_v2.py's own
         # byte-identity assertion pass or fail depending on which test ran first. Same fix and same
         # reason as `name_repair._atomic_json` and `setgen/species_repair.write_document`.
         reg.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8",

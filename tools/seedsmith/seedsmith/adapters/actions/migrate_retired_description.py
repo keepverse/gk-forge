@@ -180,7 +180,7 @@ def apply_to_action_file(path: Path) -> "list[RetiredDescriptionHit]":
 
 def apply_to_real_corpus(actions_root: "Path | None" = None) -> "dict[str, list[RetiredDescriptionHit]]":
     """Walks every committed `*.json` directly under `actions_root` (the real shipped
-    `gk-data/packs/fusion/data/seed/actions/`), fixing each in place. Returns
+    `gk-data/packs/sunpetal/data/seed/actions/`), fixing each in place. Returns
     `{filename: [hit, ...]}` for every file that had at least one retired field — a clean file is
     simply absent and left byte-for-byte untouched, the same guarantee `apply_to_action_file` gives.
 

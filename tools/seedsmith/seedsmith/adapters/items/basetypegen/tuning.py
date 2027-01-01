@@ -10,7 +10,7 @@ the live JSON on disk, the same "registry facts are read, never copied" discipli
 and all three read `gk-core/data/tuning/base-types-gen.v1.json`, never a private formula.
 
 **The 30 role-frame taxonomy, found and cited, not re-invented** (spec-base-types-gen.md
-acceptance #4): `gk-data/packs/fusion/data/seed/items/_registry/core.v1.json` → `roles.list` carries 15 `roleId` rows,
+acceptance #4): `gk-data/packs/sunpetal/data/seed/items/_registry/core.v1.json` → `roles.list` carries 15 `roleId` rows,
 each with a `humanoidName`/`plantName`; crossed with the two body frames (`humanoid`, `plant`)
 that is the 15 × 2 = 30 role-frames `authoring-fleet-plan.md` describes as *"750 identities across
 30 role-frames"* and `naming.v1.json`'s own `idNamespaces.baseTypes.totalCombinations` states
@@ -28,7 +28,7 @@ from ..combogen.tuning import SOCKETS_PATH as SOCKETS_TUNING
 
 from ....workspace_roots import owning_base  # noqa: E402
 
-# `data/seed/**` is the CONTENT PACK's tree - gk-data/packs/fusion/data/seed - and gk-forge owns the
+# `data/seed/**` is the CONTENT PACK's tree - gk-data/packs/sunpetal/data/seed - and gk-forge owns the
 # GENERATOR, not the corpus. The split left generator inputs beside their generator, so a path walked
 # up from this file lands on gk-forge and every registry read asked gk-forge/data/seed/items/_registry,
 # a directory that does not exist. Measured, not assumed: owning_base() answers for this relative path

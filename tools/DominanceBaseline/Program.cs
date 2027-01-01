@@ -57,7 +57,7 @@ PowerTuningHub.Configure(PowerTuningLoader.Parse(ReadPinned("power-scale.v2.json
 StatusPolicy.Configure(StatusTuningLoader.Parse(Read("status")));
 StatsTuningHub.Configure(StatsTuningLoader.Parse(Read("stats")));
 
-// The real roster's own 12 (gk-data/packs/fusion/data/seed/aptitudes/roster.json) and the exact spike/floor corner shape
+// The real roster's own 12 (gk-data/packs/sunpetal/data/seed/aptitudes/roster.json) and the exact spike/floor corner shape
 // BestResponse.DominanceMatrix uses -- verbatim from DominanceGuardTests.cs's own
 // Measure_theRealTwelveCornerShape_matchesTheCheckedInBaselinesEmptyDominantCorners (already green
 // against the live shipped config) and gk-core/tools/ResidualFitLoop's own identical roster -- kept identical
@@ -140,7 +140,7 @@ object payload = new
 if (wantGeared)
 {
     // The equipped payload is REAL SHIPPED CONTENT, read off disk -- never a literal in this file.
-    // Everything under gk-data/packs/fusion/data/seed/atoms is collected through the shipped Core-side reader
+    // Everything under gk-data/packs/sunpetal/data/seed/atoms is collected through the shipped Core-side reader
     // (AtomSeedFile, the same one the importer uses) and filtered to the one kind equipment
     // contributes through, exactly as EquipAtomSource itself filters.
     var atomsRoot = Path.Combine(KeepverseRoots.Content(), "data", "seed", "atoms");
@@ -211,7 +211,7 @@ if (wantGeared)
             seedFilesRefused = collected.Errors.Count,
             // Named, not hidden: every stat.derived AFFIX family is refused by E43 today because
             // tier-bands.v1.json authors a sharePermille for the 14 stat.modify primary-channel
-            // families only, so gk-data/packs/fusion/data/seed/atoms/generated/ carries no stat.derived row at all. The
+            // families only, so gk-data/packs/sunpetal/data/seed/atoms/generated/ carries no stat.derived row at all. The
             // corpus below is what genuinely ships. When that gap closes, this run gets richer with
             // no code change here.
             corpusNote = "data/seed/items/_tuning/tier-bands.v1.json authors sharePermille for the 14 stat.modify primary-channel families only, so FamilyExpansion (E43) refuses every stat.derived affix family and data/seed/atoms/generated/ holds no stat.derived row. The atoms above are the whole shipped stat.derived corpus.",

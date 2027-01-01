@@ -1,5 +1,5 @@
 """seedsmith.adapters.items.droptablegen.emit — ids, slugs, and the final drop-table entry shape,
-matching the real shipped corpus (`gk-data/packs/fusion/data/seed/items/drop-tables/d1.json`) field for field and row for
+matching the real shipped corpus (`gk-data/packs/sunpetal/data/seed/items/drop-tables/d1.json`) field for field and row for
 row.
 
 ⛔ **Always symbolic, never a concrete weight.** This module emits `dropBand` (a closed enum value)

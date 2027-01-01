@@ -149,7 +149,7 @@ def schema_for_call(allowed_atom_families: Sequence[str]) -> "dict[str, Any]":
 
 #: Group B, spec-distribution-planner.md SS2's own brief envelope. A key being PRESENT with every
 #: sub-value null/empty is A-S1's own shipped shape for a general-scope brief (measured against
-#: `gk-data/packs/fusion/data/seed/actions/_briefs/round-1.json` 2026-09-04) -- the absent-vs-empty discipline this
+#: `gk-data/packs/sunpetal/data/seed/actions/_briefs/round-1.json` 2026-09-04) -- the absent-vs-empty discipline this
 #: whole program already applies elsewhere (`spec-brief-assembly.md` SS3.2) means that is the
 #: NORMAL, legal shape for this scope, not a violation. Only non-empty CONTENT on one of these
 #: sub-fields means the brief was mis-routed from a family/signature scope, and that is what
@@ -185,7 +185,7 @@ def _assert_no_anchor(brief: Mapping[str, Any]) -> None:
     stage raises rather than ignoring the field." Read literally that would raise on `anchor`
     being a KEY at all -- but A-S1's own shipped output puts an `anchor` key on EVERY brief it
     emits, general scope included, with every sub-field null/empty (measured against
-    `gk-data/packs/fusion/data/seed/actions/_briefs/round-1.json`, entries at `scope: "general"`). A literal
+    `gk-data/packs/sunpetal/data/seed/actions/_briefs/round-1.json`, entries at `scope: "general"`). A literal
     key-presence check would therefore raise on 100% of real general-scope briefs, which cannot
     be the intended rule -- this repo's own absent-vs-empty discipline
     (`spec-brief-assembly.md` SS3.2: "Absent is a defect; empty is a value") is what resolves the
@@ -425,8 +425,8 @@ def build_brief(context: Mapping[str, Any]) -> str:
 # gitignored, so a fresh checkout had no answer file at all and this probe silently rendered empty
 # (the SGC5-F1 defect). Pinned by id, not by round number alone, so a later, unrelated regeneration
 # of either file cannot silently swap the illustration:
-#   brief:  gk-data/packs/fusion/data/seed/actions/_briefs/round-1.json, briefId "brief.general.general.004"
-#   answer: gk-data/packs/fusion/data/seed/actions/_fixtures/general/round-1.json, candidateId
+#   brief:  gk-data/packs/sunpetal/data/seed/actions/_briefs/round-1.json, briefId "brief.general.general.004"
+#   answer: gk-data/packs/sunpetal/data/seed/actions/_fixtures/general/round-1.json, candidateId
 #           "candidate.general.003" -- outcome "accepted", copied verbatim from the real accepted
 #           draft (confidence "split", 3/3 real-sample agreement via `healNotes: [{},{},{}]` --
 #           independently re-read 2026-09-05, a clean, well-formed accepted answer, not a borderline
@@ -541,7 +541,7 @@ def atom_families_not_forbidden(draft: Mapping[str, Any], context: Mapping[str, 
 def entry_for(draft: Mapping[str, Any], *, candidate_id: str, brief_id: str,
               provenance: "Mapping[str, Any] | None" = None) -> "dict[str, Any]":
     """The candidate's own action-shaped payload -- NOT a committed seed entry (spec SS3: "Never
-    write into `gk-data/packs/fusion/data/seed/actions/`. Acceptance is A-S3's; persistence is A-S6's."). `candidate_id`
+    write into `gk-data/packs/sunpetal/data/seed/actions/`. Acceptance is A-S3's; persistence is A-S6's."). `candidate_id`
     is a scratch identifier for this run, never a minted `action.general.NNNN` id -- those are
     assigned downstream, after acceptance."""
     entry: "dict[str, Any]" = {
