@@ -22,8 +22,7 @@ name: CI
 # solution, so a project that drops out of it stops the build rather than vanishing from it.
 
 on:
-  push:
-    branches: [main]
+  workflow_dispatch:
   pull_request:
 
 permissions:
